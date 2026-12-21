@@ -1,0 +1,702 @@
+{
+  "adobe-fonts": {
+    "status": "restricted",
+    "source": "https://www.adobe.com/legal/permissions/icons-web-logos.html",
+    "note": "Adobe bars third-party product icons in products and related material outside an applicable partner agreement. Check for a separate, product-specific authorization before display."
+  },
+  "angular": {
+    "status": "conditional",
+    "source": "https://angular.dev/press-kit",
+    "note": "Official downloadable logo graphics are CC BY 4.0. Trace this icon to the press kit, credit the source, link to the license, disclose changes and check permitted adaptations."
+  },
+  "apg": {
+    "status": "conditional",
+    "source": "https://www.w3.org/policies/logos/",
+    "note": "Use the official standalone W3C organization mark as an active link to https://www.w3.org/. A detail button or link to a specification alone does not meet that condition. Follow the trademark license and avoid endorsement."
+  },
+  "apollo-client": {
+    "status": "conditional",
+    "source": "https://www.apollographql.com/trademarks",
+    "note": "An accurate standalone product reference can use an unchanged logo without implying endorsement. Grouped displays that imply partnership require approval. Check the proposed layout against the guidance."
+  },
+  "astro": {
+    "status": "conditional",
+    "source": "https://astro.build/press/",
+    "note": "Use an unchanged, current official mark linking to Astro’s website or repository. Allow clear space and at least 24 px height. Check the exact small logomark variant and consent for illustrations."
+  },
+  "awwwards": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Awwwards mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "babylon": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Babylon.js mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "base-ui": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Base UI mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "behance": {
+    "status": "restricted",
+    "source": "https://www.adobe.com/legal/permissions/icons-web-logos.html",
+    "note": "Adobe bars third-party product icons in products and related material outside an applicable partner agreement. Check for a separate, product-specific authorization before display."
+  },
+  "biome": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Biome mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "blender": {
+    "status": "restricted",
+    "source": "https://www.blender.org/about/logo/",
+    "note": "The official guidelines require the complete unchanged logo with wordmark in original colors. Use only as a secondary credit or link to blender.org, subject to commercial restrictions. The standalone icon needs replacement or specific approval."
+  },
+  "bootstrap": {
+    "status": "conditional",
+    "source": "https://getbootstrap.com/docs/5.3/about/brand/",
+    "note": "Use an unchanged official mark for references to Bootstrap. Compare this derivative with the published color or monochrome variants. Keep it separate from project branding."
+  },
+  "bootstrap-icons": {
+    "status": "unverified",
+    "source": "https://getbootstrap.com/docs/5.3/about/brand/",
+    "note": "The Bootstrap style guide addresses the primary brand. Confirm that this separate Bootstrap Icons favicon is an approved asset for this use."
+  },
+  "canvas": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "cmdk": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "GitHub’s public-content grant covers viewing and forking through GitHub. Verify the repository owner’s license for this exact artwork, required notices and brand rights separately."
+  },
+  "codepen": {
+    "status": "unverified",
+    "source": "https://blog.codepen.io/legal/terms-of-service/",
+    "note": "CodePen explicitly excludes rights to its logos from its service terms. Check for separate permission for this asset."
+  },
+  "codesandbox": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the CodeSandbox mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "commons": {
+    "status": "conditional",
+    "source": "https://foundation.wikimedia.org/wiki/Trademark_Policy",
+    "note": "Use the mark to identify and link to Wikimedia Commons, follow visual identity rules, and include the applicable trademark notice or symbol. Avoid links to unrelated sites or implied endorsement."
+  },
+  "css": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "css-design-awards": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the CSS Design Awards mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "css-modules": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the CSS Modules mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "cypress": {
+    "status": "permission",
+    "source": "https://www.cypress.io/terms-of-use",
+    "note": "Public use of Cypress marks requires permission. Check whether a press kit authorization applies and provide the specified attribution for promotions."
+  },
+  "devtools": {
+    "status": "permission",
+    "source": "https://about.google/brand-resource-center/brand-elements/",
+    "note": "Google directs users of product icons to the Partner Marketing Hub to request approval. Confirm the current official artwork, including any Simple Icons rendition, and document an applicable exception or approval for this directory."
+  },
+  "dialog": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "draco": {
+    "status": "unverified",
+    "source": "https://about.google/brand-resource-center/brand-elements/",
+    "note": "Check which entity controls this project mark and whether Google’s product icon approval process applies. No directory-specific reuse right established."
+  },
+  "dribbble": {
+    "status": "restricted",
+    "source": "https://dribbble.com/terms",
+    "note": "The service terms reserve rights to logos and generally exclude public display of site content. Verify a separate branding authorization for this icon."
+  },
+  "echarts": {
+    "status": "unverified",
+    "source": "https://www.apache.org/foundation/marks/faq/index.html",
+    "note": "Apache imposes additional trademark rules even for licensed artwork. Check the use case, direct project link, unchanged asset and required attribution. Confirm directory use with the project."
+  },
+  "eslint": {
+    "status": "conditional",
+    "source": "https://eslint.org/branding/",
+    "note": "An isolated logomark is supported. Preserve the specified clear space, colors and contrast. Confirm the exact icon matches an approved version."
+  },
+  "figma": {
+    "status": "conditional",
+    "source": "https://www.figma.com/using-the-figma-brand/",
+    "note": "Informational references and links to Figma are permitted under its Brand Book. Confirm the favicon matches an approved version. Preserve the mark and avoid any implication of affiliation."
+  },
+  "firebase": {
+    "status": "unverified",
+    "source": "https://firebase.google.com/brand-guidelines/",
+    "note": "The guide permits a standalone logomark in limited space and restricts lockups in products. Confirm the actual favicon variant and directory use before publishing."
+  },
+  "flowbite": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "GitHub’s public-content grant covers viewing and forking through GitHub. Verify the repository owner’s license for this exact artwork, required notices and brand rights separately."
+  },
+  "framer": {
+    "status": "conditional",
+    "source": "https://www.framer.com/legal/trademark-guidelines",
+    "note": "An unmodified, current Framer logo may link to official Framer pages. Reviews and commentary must identify Framer accurately. Follow the brand rules and include a disclaimer when applicable."
+  },
+  "framer-gallery": {
+    "status": "conditional",
+    "source": "https://www.framer.com/legal/trademark-guidelines",
+    "note": "An unmodified, current Framer logo may link to official Framer pages. Reviews and commentary must identify Framer accurately. Follow the brand rules and include a disclaimer when applicable."
+  },
+  "glsl": {
+    "status": "unverified",
+    "source": "https://www.khronos.org/legal/trademarks/",
+    "note": "This entry uses the OpenGL mark. Khronos identifies Hewlett Packard Enterprise as the trademark holder. Confirm the mark is appropriate for GLSL and check the artwork and attribution rules."
+  },
+  "gltf": {
+    "status": "unverified",
+    "source": "https://www.khronos.org/legal/trademarks/",
+    "note": "Apply the Khronos logo and color guidelines and the listed project-specific trademark attribution. Permission to implement the standard does not clear the logo for this directory."
+  },
+  "google-fonts": {
+    "status": "permission",
+    "source": "https://about.google/brand-resource-center/brand-elements/",
+    "note": "Google directs users of product icons to the Partner Marketing Hub to request approval. Confirm the current official artwork, including any Simple Icons rendition, and document an applicable exception or approval for this directory."
+  },
+  "graphql": {
+    "status": "conditional",
+    "source": "https://www.graphql.org/brand/",
+    "note": "Factual references are pre-approved under the brand rules. Commercial uses require approval. Follow the LF Projects policy and use approved colors, arrangements and spacing."
+  },
+  "gsap": {
+    "status": "permission",
+    "source": "https://webflow.com/legal/trademark-usage-policy",
+    "note": "Webflow owns GSAP under https://gsap.com/standard-license/. Its general trademark policy limits the referential exception to non-stylized wording. Confirm a separate grant for the GSAP icon."
+  },
+  "gsap-scrolltrigger": {
+    "status": "permission",
+    "source": "https://webflow.com/legal/trademark-usage-policy",
+    "note": "Webflow owns GSAP under https://gsap.com/standard-license/. Its general trademark policy limits the referential exception to non-stylized wording. Confirm a separate grant for the GSAP icon."
+  },
+  "headless-ui": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Headless UI mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "hero-patterns": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "GitHub’s public-content grant covers viewing and forking through GitHub. Verify the repository owner’s license for this exact artwork, required notices and brand rights separately."
+  },
+  "html": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "chakra-ui": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Chakra UI mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "chartjs": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Chart.js mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "iconify": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Iconify mark. Its metadata lists MIT. Verify artwork provenance, notices and trademark conditions. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "intersection": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "konva": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Konva mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "ktx2": {
+    "status": "unverified",
+    "source": "https://www.khronos.org/legal/trademarks/",
+    "note": "Apply the Khronos logo and color guidelines and the listed project-specific trademark attribution. Permission to implement the standard does not clear the logo for this directory."
+  },
+  "landingfolio": {
+    "status": "unverified",
+    "source": "https://www.landingfolio.com/legal/licensing-agreement",
+    "note": "The item license covers particular downloads. No matching grant identified for the site's own promotional art or its mark."
+  },
+  "lighthouse": {
+    "status": "unverified",
+    "source": "https://about.google/brand-resource-center/brand-elements/",
+    "note": "Check which entity controls this project mark and whether Google’s product icon approval process applies. No directory-specific reuse right established."
+  },
+  "lit": {
+    "status": "unverified",
+    "source": "https://about.google/brand-resource-center/brand-elements/",
+    "note": "Check which entity controls this project mark and whether Google’s product icon approval process applies. No directory-specific reuse right established."
+  },
+  "lottie": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "GitHub’s public-content grant covers viewing and forking through GitHub. Verify the repository owner’s license for this exact artwork, required notices and brand rights separately."
+  },
+  "lottiefiles": {
+    "status": "permission",
+    "source": "https://lottiefiles.com/page/terms-and-conditions",
+    "note": "The trademark clause requires prior written permission. Follow https://lottiefiles.com/brand-assets for permitted variants, including black or white logos on other brands’ collateral."
+  },
+  "lucide": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Lucide mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "made-in-webflow": {
+    "status": "permission",
+    "source": "https://webflow.com/legal/trademark-usage-policy",
+    "note": "The policy’s referential exception covers non-stylized wording. Obtain permission for the Webflow icon or document a more specific applicable grant."
+  },
+  "mantine": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Mantine mark. Its metadata lists MIT. Verify artwork provenance, notices and trademark conditions. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "maplibre": {
+    "status": "unverified",
+    "source": "https://maplibre.org/brand-assets/",
+    "note": "MapLibre supplies square artwork and a palette. No express logo reuse license for a third-party directory is stated on the asset page."
+  },
+  "material-symbols": {
+    "status": "permission",
+    "source": "https://about.google/brand-resource-center/brand-elements/",
+    "note": "Google directs users of product icons to the Partner Marketing Hub to request approval. Confirm the current official artwork, including any Simple Icons rendition, and document an applicable exception or approval for this directory."
+  },
+  "matter": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Matter.js mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "mdn": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "midjourney": {
+    "status": "conditional",
+    "source": "https://docs.midjourney.com/hc/en-us/articles/32084281102349-Midjourney-Trademark-Policy",
+    "note": "Accurate references must respect the official form, trademark symbol and specified ownership and non-affiliation notice. Check the Commons copy against the published mark and verify copyright separately."
+  },
+  "model-viewer": {
+    "status": "unverified",
+    "source": "https://about.google/brand-resource-center/brand-elements/",
+    "note": "Check which entity controls this project mark and whether Google’s product icon approval process applies. No directory-specific reuse right established."
+  },
+  "motion": {
+    "status": "unverified",
+    "source": "https://motion.dev/terms",
+    "note": "Section 4 addresses ownership of Motion branding. The package license alone does not demonstrate a grant for this website artwork."
+  },
+  "nextjs": {
+    "status": "conditional",
+    "source": "https://vercel.com/geist/brands",
+    "note": "Vercel allows truthful descriptions using its marks. Verify that the derived icon matches an official Next.js variant, preserve its appearance and avoid implying endorsement."
+  },
+  "nuxt": {
+    "status": "conditional",
+    "source": "https://nuxt.com/design-kit",
+    "note": "The standalone mountains are permitted as an icon. Confirm this rendering uses the approved version and visual treatment. Keep wordmark and mountain placement consistent with the guide."
+  },
+  "ogl": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "GitHub’s public-content grant covers viewing and forking through GitHub. Verify the repository owner’s license for this exact artwork, required notices and brand rights separately."
+  },
+  "oklch": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "openverse": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Openverse mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "p5": {
+    "status": "permission",
+    "source": "https://p5js.org/terms-of-use/",
+    "note": "The Processing Foundation requires written consent for reuse of website content and marks beyond permitted uses. Obtain the applicable authorization for this favicon."
+  },
+  "pagespeed": {
+    "status": "permission",
+    "source": "https://about.google/brand-resource-center/brand-elements/",
+    "note": "Google directs users of product icons to the Partner Marketing Hub to request approval. Confirm the current official artwork, including any Simple Icons rendition, and document an applicable exception or approval for this directory."
+  },
+  "park-ui": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "GitHub’s public-content grant covers viewing and forking through GitHub. Verify the repository owner’s license for this exact artwork, required notices and brand rights separately."
+  },
+  "penpot": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Penpot mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "pexels": {
+    "status": "unverified",
+    "source": "https://www.pexels.com/terms-of-service/",
+    "note": "Pexels’ media license does not establish a grant for this brand icon. Verify trademark and artwork permissions separately."
+  },
+  "pixi": {
+    "status": "conditional",
+    "source": "https://pixijs.com/branding",
+    "note": "PixiJS expressly permits its listed assets on sites and apps. Use an official mark for audiences familiar with PixiJS or the full logo otherwise. Confirm the favicon matches a released asset."
+  },
+  "playwright": {
+    "status": "unverified",
+    "source": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+    "note": "Microsoft generally requires a license for product icons. Confirm any Playwright-specific permission for its masks logo before distribution."
+  },
+  "plot": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "GitHub’s public-content grant covers viewing and forking through GitHub. Verify the repository owner’s license for this exact artwork, required notices and brand rights separately."
+  },
+  "popmotion": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "GitHub’s public-content grant covers viewing and forking through GitHub. Verify the repository owner’s license for this exact artwork, required notices and brand rights separately."
+  },
+  "postcss": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the PostCSS mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "postprocessing": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "The source is a GitHub account avatar. Confirm the owner permits reuse on this external site and that the avatar actually represents this project."
+  },
+  "prettier": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Prettier mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "prisma": {
+    "status": "conditional",
+    "source": "https://www.prisma.io/brand-kit",
+    "note": "The standalone prism is supplied for small square contexts. Use at least 16 px and keep one symbol height clear around it. Confirm the directory treatment against the press kit."
+  },
+  "qwik": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Qwik mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "r3f": {
+    "status": "unverified",
+    "source": "https://github.com/mrdoob/three.js/blob/a567b810cfcb7f6a03e4faea99f03c53081da477/files/icon.svg",
+    "note": "This icon represents three.js. Check rights and avoid presenting its mark as the distinct identity of React Three Fiber."
+  },
+  "react": {
+    "status": "unverified",
+    "source": "https://react.foundation/terms",
+    "note": "The foundation identifies the React logo as a Meta mark used by permission. That statement grants DesignCore no independent reuse rights. Verify current logo ownership and terms."
+  },
+  "react-aria": {
+    "status": "unverified",
+    "source": "https://www.adobe.com/legal/permissions/icons-web-logos.html",
+    "note": "Verify whether the React Aria project favicon falls under Adobe’s product-icon restrictions. The icon’s presence on Adobe’s website alone gives no independent grant."
+  },
+  "react-rapier": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "The source is a GitHub account avatar. Confirm the owner permits reuse on this external site and that the avatar actually represents this project."
+  },
+  "react-spring": {
+    "status": "unverified",
+    "source": "https://react.foundation/terms",
+    "note": "This entry uses the React symbol from Simple Icons to represent React Spring. Verify rights and avoid presenting the ecosystem mark as the project’s own logo."
+  },
+  "reduced-motion": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "regl": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "The source is a GitHub account avatar. Confirm the owner permits reuse on this external site and that the avatar actually represents this project."
+  },
+  "remix": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Remix mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "responsive-images": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "rich-results": {
+    "status": "permission",
+    "source": "https://about.google/brand-resource-center/brand-elements/",
+    "note": "Google directs users of product icons to the Partner Marketing Hub to request approval. Confirm the current official artwork, including any Simple Icons rendition, and document an applicable exception or approval for this directory."
+  },
+  "rive": {
+    "status": "unverified",
+    "source": "https://rive.app/docs/legal/terms-of-service",
+    "note": "Rive retains rights in non-user content. Check whether these assets are included in a separate license for reuse outside the service."
+  },
+  "sanity": {
+    "status": "permission",
+    "source": "https://www.sanity.io/legal/tos",
+    "note": "Section 9.4 requires subscribers to obtain prior written consent. Check which terms apply to DesignCore and confirm authorization for this logo."
+  },
+  "sass": {
+    "status": "restricted",
+    "source": "https://sass-lang.com/styleguide/brand/",
+    "note": "CC BY-NC-SA 3.0. Credit the designer, link the license, respect share-alike and verify noncommercial use. Square applications need the official seal and approved colors."
+  },
+  "savee": {
+    "status": "unverified",
+    "source": "https://savee.com/terms/",
+    "note": "Check the separate trademark policy and get confirmation for the particular site icon."
+  },
+  "screaming-frog": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "The source is a GitHub account avatar. Confirm the owner permits reuse on this external site and that the avatar actually represents this project."
+  },
+  "scroll-driven": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "scroll-snap": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "scrollreveal": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the ScrollReveal mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "search-console": {
+    "status": "permission",
+    "source": "https://about.google/brand-resource-center/brand-elements/",
+    "note": "Google directs users of product icons to the Partner Marketing Hub to request approval. Confirm the current official artwork, including any Simple Icons rendition, and document an applicable exception or approval for this directory."
+  },
+  "seo": {
+    "status": "permission",
+    "source": "https://about.google/brand-resource-center/brand-elements/",
+    "note": "Google directs users of product icons to the Partner Marketing Hub to request approval. Confirm the current official artwork, including any Simple Icons rendition, and document an applicable exception or approval for this directory."
+  },
+  "simple-icons": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Simple Icons mark. Its metadata lists CC0-1.0. Verify artwork provenance, notices and trademark conditions. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "sketchfab": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Sketchfab mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "solid": {
+    "status": "conditional",
+    "source": "https://www.solidjs.com/media/",
+    "note": "Use an approved variant to write about Solid. Leave clear space of at least the mark’s height, use the right background and preserve geometry. Avoid implied sponsorship."
+  },
+  "spline": {
+    "status": "restricted",
+    "source": "https://spline.design/terms",
+    "note": "The site terms restrict use of Spline trademarks. Obtain a specific license for this favicon before public distribution."
+  },
+  "stackblitz": {
+    "status": "unverified",
+    "source": "https://stackblitz.com/terms-of-service",
+    "note": "The site terms protect StackBlitz brand assets. Verify separate rights to display the Simple Icons rendition outside the service."
+  },
+  "starlight": {
+    "status": "conditional",
+    "source": "https://astro.build/press/",
+    "note": "Use the appropriate official Starlight logo variant for its background to identify the documentation theme. Check the favicon against the released artwork."
+  },
+  "storybook": {
+    "status": "conditional",
+    "source": "https://github.com/storybookjs/brand",
+    "note": "The official brand artwork repository carries an MIT license. Confirm this derivative’s provenance and include the full required copyright and permission notice. Check trademark use separately."
+  },
+  "strapi": {
+    "status": "unverified",
+    "source": "https://handbook.strapi.io/strapi-brand-book-2022/strapi-logo",
+    "note": "The guidelines preserve the blue monogram container, clear space and geometry. A logo kit alone does not confirm permission for this directory use."
+  },
+  "supabase": {
+    "status": "conditional",
+    "source": "https://supabase.com/brand",
+    "note": "Use an official unaltered logo exclusively to identify Supabase. The green symbol suits small spaces. Compare the WebP conversion with the original and preserve colors."
+  },
+  "svg": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "svg-repo": {
+    "status": "unverified",
+    "source": "https://www.svgrepo.com/page/licensing/",
+    "note": "Individual downloads may have their own licenses. A license for a drawing in the library does not establish a grant for its own brand."
+  },
+  "swiper": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Swiper mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "swr": {
+    "status": "unverified",
+    "source": "https://vercel.com/geist/brands",
+    "note": "Vercel’s guidelines cover its marks. Confirm coverage of this SWR rendition and obtain clarification for any use outside the stated guidelines."
+  },
+  "tailwind": {
+    "status": "conditional",
+    "source": "https://tailwindcss.com/brand",
+    "note": "The supplied assets are for editorial uses such as articles and tutorials. Check the current official artwork, keep DesignCore distinct and avoid implied endorsement."
+  },
+  "tanstack-query": {
+    "status": "permission",
+    "source": "https://tanstack.com/terms",
+    "note": "Section 6 requires prior written consent to use the trademarks. Verify the exact graphic with TanStack."
+  },
+  "tanstack-table": {
+    "status": "permission",
+    "source": "https://tanstack.com/terms",
+    "note": "Section 6 requires prior written consent to use the trademarks. Verify the exact graphic with TanStack."
+  },
+  "testing-library": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Testing Library mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "three": {
+    "status": "unverified",
+    "source": "https://github.com/mrdoob/three.js/blob/a567b810cfcb7f6a03e4faea99f03c53081da477/files/icon.svg",
+    "note": "The artwork is traceable to the three.js repository. No separate brand authorization was verified for this Simple Icons version. Confirm coverage of the specific artwork and retain required notices."
+  },
+  "tsl": {
+    "status": "unverified",
+    "source": "https://github.com/mrdoob/three.js/blob/a567b810cfcb7f6a03e4faea99f03c53081da477/files/icon.svg",
+    "note": "The artwork is traceable to the three.js repository. No separate brand authorization was verified for this Simple Icons version. Confirm coverage of the specific artwork and retain required notices."
+  },
+  "typescript": {
+    "status": "conditional",
+    "source": "https://www.typescriptlang.org/branding/",
+    "note": "Use the official blue square with white letters for an editorial reference to TypeScript. Preserve its shape, color and background. Keep it separate from app branding."
+  },
+  "unocss": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the UnoCSS mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "unsplash": {
+    "status": "conditional",
+    "source": "https://unsplash.com/press",
+    "note": "Use the official symbol unchanged and follow the brand usage guide. No suggestion of endorsement or sponsorship. Check the supplied derivative against an authorized variant."
+  },
+  "vanilla-extract": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Vanilla Extract mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "variable-fonts": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "view-transitions": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "visx": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the visx mark. No individual icon license is listed in the reviewed package. Check the trademark owner’s terms. The collection’s CC0 dedication cannot establish these rights."
+  },
+  "vite": {
+    "status": "restricted",
+    "source": "https://github.com/voidzero-dev/community-design-resources",
+    "note": "VoidZero excludes logos and trademarks from the asset CC license. It welcomes noncommercial community use and disallows commercial, promotional or misleading trademark use."
+  },
+  "vue": {
+    "status": "restricted",
+    "source": "https://github.com/vuejs/art",
+    "note": "Evan You’s logo has CC BY-NC-SA 4.0 terms with specified exceptions. A commercial directory needs written consent unless an explicit exception applies. Credit and disclose changes."
+  },
+  "waapi": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "wave": {
+    "status": "unverified",
+    "source": "https://wave.webaim.org/terms",
+    "note": "The terms govern the accessibility service and restrict redistribution of reports. No express grant established here for the website design or brand."
+  },
+  "wcag": {
+    "status": "conditional",
+    "source": "https://www.w3.org/policies/logos/",
+    "note": "Use the official standalone W3C organization mark as an active link to https://www.w3.org/. A detail button or link to a specification alone does not meet that condition. Follow the trademark license and avoid endorsement."
+  },
+  "web-dev": {
+    "status": "unverified",
+    "source": "https://about.google/brand-resource-center/brand-elements/",
+    "note": "Check which entity controls this project mark and whether Google’s product icon approval process applies. No directory-specific reuse right established."
+  },
+  "webflow": {
+    "status": "permission",
+    "source": "https://webflow.com/legal/trademark-usage-policy",
+    "note": "The policy’s referential exception covers non-stylized wording. Obtain permission for the Webflow icon or document a more specific applicable grant."
+  },
+  "webgl": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "webgpu": {
+    "status": "conditional",
+    "source": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+    "note": "Use the unchanged MDN mark to identify the Mozilla-hosted reference. Keep clear space, provide visible trademark attribution, subordinate it to DesignCore and avoid any suggestion of sponsorship. The MDN article license excludes branding."
+  },
+  "webpagetest": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users",
+    "note": "GitHub’s public-content grant covers viewing and forking through GitHub. Verify the repository owner’s license for this exact artwork, required notices and brand rights separately."
+  },
+  "wgsl": {
+    "status": "conditional",
+    "source": "https://www.w3.org/policies/logos/",
+    "note": "Use the official standalone W3C organization mark as an active link to https://www.w3.org/. A detail button or link to a specification alone does not meet that condition. Follow the trademark license and avoid endorsement."
+  },
+  "zod": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons 16.41.0 indexes the Zod mark. Its metadata lists MIT. Verify artwork provenance, notices and trademark conditions. The collection’s CC0 dedication cannot establish these rights."
+  }
+}

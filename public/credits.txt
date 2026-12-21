@@ -1,0 +1,474 @@
+DesignCore | Image credits
+Project names and marks identify the resources listed. No endorsement is implied.
+Paths starting with / are relative to the root of this website.
+Examples are original demonstrations. See each entry for third-party components.
+
+GSAP | Preview | /previews/editorial/gsap.webp
+DesignCore original example. A staggered GSAP timeline with elastic easing. Rendered locally. The link identifies the tool.
+Source  https://gsap.com/
+Terms   /licenses/designcore.txt
+
+Framer | Logo | /logos/editorial/framer.webp
+Factual reference to Framer using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.
+Source  https://framerusercontent.com/images/IWSWAkpF5evn8F9z67GntQanjk.png
+Terms   https://www.framer.com/legal/trademark-guidelines
+
+Paper Shaders | Preview | /previews/editorial/paper-shaders.webp
+DesignCore original example. Mesh gradient with custom organic distortion. Powered by Paper Shaders, copyright 2026 Paper. See /licenses/paper.txt. Rendered locally. The link identifies the tool.
+Source  https://shaders.paper.design/
+Terms   /licenses/designcore.txt
+
+Three.js | Logo | /logos/editorial/three.webp
+Tabler Icons 3.60.0 by Paweł Kuna. MIT. Outline glyph on white. Product identification only.
+Source  https://github.com/tabler/tabler-icons/blob/v3.60.0/icons/outline/brand-threejs.svg
+Terms   /licenses/tabler.txt
+
+Three.js | Preview | /previews/editorial/three.webp
+DesignCore original example. Torus knot lit by three directional lights in Three.js. Rendered locally. The link identifies the tool.
+Source  https://threejs.org/
+Terms   /licenses/designcore.txt
+
+Lucide | Preview | /previews/editorial/lucide.webp
+Lucide contributors. ISC and MIT. Original selection, color and layout by DesignCore. Rendered as WebP.
+Source  https://github.com/lucide-icons/lucide
+Terms   /licenses/lucide.txt
+
+Phosphor Icons | Logo | /logos/editorial/phosphor.webp
+Phosphor Icons. MIT. Single-color icon rendered as WebP.
+Source  https://github.com/phosphor-icons/core/blob/main/assets/regular/phosphor-logo.svg
+Terms   /licenses/phosphor.txt
+
+Phosphor Icons | Preview | /previews/editorial/phosphor.webp
+Phosphor Icons. MIT. Original selection, color and layout by DesignCore. Rendered as WebP.
+Source  https://github.com/phosphor-icons/core
+Terms   /licenses/phosphor.txt
+
+Figma | Logo | /logos/editorial/figma.webp
+Factual reference to Figma using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.
+Source  https://static.figma.com/app/icon/2/favicon.png
+Terms   https://www.figma.com/using-the-figma-brand/
+
+React | Logo | /logos/editorial/react.webp
+Font Awesome Free 7.3.1 by @fontawesome, copyright 2026 Fonticons, Inc. CC BY 4.0. Black glyph on white converted to WebP. Product identification only. https://fontawesome.com/license/free
+Source  https://github.com/FortAwesome/Font-Awesome/blob/7.3.1/svgs/brands/react.svg
+Terms   https://creativecommons.org/licenses/by/4.0/
+
+Tailwind CSS | Logo | /logos/editorial/tailwind.webp
+Factual reference to Tailwind CSS using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.
+Source  https://tailwindcss.com/favicons/apple-touch-icon.png?v=4
+Terms   https://tailwindcss.com/brand
+
+Storybook | Logo | /logos/editorial/storybook.webp
+Storybook brand artwork. MIT, copyright 2017 Storybooks. Via Simple Icons. See /licenses/storybook.txt.
+Source  https://simpleicons.org/?q=storybook
+Terms   https://github.com/storybookjs/brand
+
+Chart.js | Preview | /previews/editorial/chartjs.webp
+DesignCore original example. Doughnut series with sample proportions. Rendered locally. The link identifies the tool.
+Source  https://www.chartjs.org/
+Terms   /licenses/designcore.txt
+
+Heroicons | Preview | /previews/editorial/heroicons.webp
+Tailwind Labs. MIT. Original selection, color and layout by DesignCore. Rendered as WebP.
+Source  https://github.com/tailwindlabs/heroicons/tree/v2.2.0/optimized/24/outline
+Terms   /licenses/heroicons.txt
+
+Next.js | Logo | /logos/editorial/nextjs.webp
+Devicon 2.17.0 by Konpa and contributors. MIT for the collection. Original symbol resized to WebP for editorial identification. Brand rules https://vercel.com/geist/brands
+Source  https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/nextjs/nextjs-original.svg
+Terms   /licenses/devicon.txt
+
+Svelte | Logo | /logos/editorial/svelte.webp
+Font Awesome Free 7.3.1 by @fontawesome, copyright 2026 Fonticons, Inc. CC BY 4.0. Black glyph on white converted to WebP. Product identification only. https://fontawesome.com/license/free
+Source  https://github.com/FortAwesome/Font-Awesome/blob/7.3.1/svgs/brands/svelte.svg
+Terms   https://creativecommons.org/licenses/by/4.0/
+
+PixiJS | Logo | /logos/editorial/pixi.webp
+Devicon 2.17.0 by Konpa and contributors. MIT for the collection. Original symbol resized to WebP for editorial identification. Brand rules https://pixijs.com/branding
+Source  https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/pixijs/pixijs-original.svg
+Terms   /licenses/devicon.txt
+
+ambientCG | Preview | /previews/editorial/ambientcg.webp
+Paving Stones 036 by ambientCG, CC0. Cropped color map.
+Source  https://ambientcg.com/view?id=PavingStones036
+Terms   https://docs.ambientcg.com/license/
+
+Blender | Preview | /previews/editorial/blender.webp
+Material channels figure by Blender Documentation Team. CC BY-SA 4.0. Resized to WebP under the same license. https://docs.blender.org/manual/en/latest/copyright.html
+Source  https://docs.blender.org/manual/en/latest/addons/scene_gltf2.html#id5
+Terms   https://creativecommons.org/licenses/by-sa/4.0/
+
+glTF | Preview | /previews/editorial/gltf.webp
+WaterBottle sample model by Microsoft, CC0. Resized WebP.
+Source  https://github.com/KhronosGroup/glTF-Sample-Models/tree/main/2.0/WaterBottle
+Terms   https://creativecommons.org/publicdomain/zero/1.0/
+
+Poly Haven | Preview | /previews/editorial/poly-haven.webp
+Rock Face 03, Poly Haven. CC0. Cropped diffuse map.
+Source  https://polyhaven.com/a/rock_face_03
+Terms   https://polyhaven.com/license
+
+WebGL | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+WebGPU | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+WGSL | Preview | /previews/editorial/wgsl.webp
+W3C website screenshot, resized and converted to WebP. W3C has not endorsed this project.
+Source  https://www.w3.org/TR/WGSL/
+Terms   https://www.w3.org/copyright/intellectual-rights/
+
+Wikimedia Commons | Logo | /logos/editorial/commons.webp
+Wikimedia Foundation. Wikimedia Commons logo, converted to WebP, remains CC BY-SA 3.0. Wikimedia Commons is a trademark of the Wikimedia Foundation. DesignCore is independent of the Foundation.
+Source  https://commons.wikimedia.org/wiki/File:Commons-logo.svg
+Terms   https://creativecommons.org/licenses/by-sa/3.0/
+
+Hero Patterns | Preview | /previews/editorial/hero-patterns.webp
+Jigsaw by Steve Schoger from https://heropatterns.com/ . CC BY 4.0. Recolored, tiled and converted to WebP.
+Source  https://heropatterns.com/svg/jigsaw.zip
+Terms   https://creativecommons.org/licenses/by/4.0/
+
+OKLCH | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+OKLCH | Preview | /previews/editorial/oklch.webp
+Original DesignCore illustration. A CSS OKLCH palette varying hue and lightness. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklch
+Terms   /licenses/designcore.txt
+
+HTML dialog | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+HTML dialog | Preview | /previews/editorial/dialog.webp
+Original DesignCore illustration. An HTML dialog for archiving a sketch. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog
+Terms   /licenses/designcore.txt
+
+Mantine | Logo | /logos/editorial/mantine.webp
+Tabler Icons 3.60.0 by Paweł Kuna. MIT. Outline glyph on white. Product identification only.
+Source  https://github.com/tabler/tabler-icons/blob/v3.60.0/icons/outline/brand-mantine.svg
+Terms   /licenses/tabler.txt
+
+Canvas API | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+Canvas API | Preview | /previews/editorial/canvas.webp
+Original DesignCore illustration. Phyllotaxis drawn on a 2D canvas. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
+Terms   /licenses/designcore.txt
+
+D3.js | Logo | /logos/editorial/d3.webp
+Tabler Icons 3.60.0 by Paweł Kuna. MIT. Outline glyph on white. Product identification only.
+Source  https://github.com/tabler/tabler-icons/blob/v3.60.0/icons/outline/brand-d3.svg
+Terms   /licenses/tabler.txt
+
+D3.js | Preview | /previews/editorial/d3.webp
+DesignCore original example. An area chart built with D3 scales and basis curves. Data are illustrative. Rendered locally. The link identifies the tool.
+Source  https://d3js.org/
+Terms   /licenses/designcore.txt
+
+Matter.js | Preview | /previews/editorial/matter.webp
+DesignCore original example. A gravity simulation of rigid bodies in Matter.js. Rendered locally. The link identifies the tool.
+Source  https://brm.io/matter-js/
+Terms   /licenses/designcore.txt
+
+Rough.js | Preview | /previews/editorial/rough.webp
+DesignCore original example. A hand-drawn isometric study in Rough.js. Rendered locally. The link identifies the tool.
+Source  https://roughjs.com
+Terms   /licenses/designcore.txt
+
+SVG | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+SVG | Preview | /previews/editorial/svg.webp
+Original DesignCore illustration. Cubic Bézier curves drawn in SVG. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/SVG
+Terms   /licenses/designcore.txt
+
+Modern CSS | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+Modern CSS | Preview | /previews/editorial/css.webp
+Original DesignCore illustration. A CSS Grid poster assembled from clipped circles. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/CSS
+Terms   /licenses/designcore.txt
+
+HTML | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+HTML | Preview | /previews/editorial/html.webp
+Original DesignCore illustration. A native HTML details and summary disclosure list. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/HTML
+Terms   /licenses/designcore.txt
+
+Nuxt | Logo | /logos/editorial/nuxt.webp
+Factual reference to Nuxt using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.
+Source  https://simpleicons.org/?q=nuxt
+Terms   https://nuxt.com/design-kit
+
+PostCSS | Logo | /logos/editorial/postcss.webp
+The Simple Icons rendering matches the PostCSS Brand symbol. Credit PostCSS Brand, link https://github.com/postcss/brand/blob/a07ead1904a641cc06ad233235290de2ecf33ea1/dist/postcss-logo-symbol.svg and https://creativecommons.org/licenses/by/4.0/ and identify the redrawn, recolored and resized WebP. Avoid implying endorsement.
+Source  https://simpleicons.org/?q=postcss
+Terms   https://github.com/postcss/brand
+
+PostCSS | Preview | /previews/editorial/postcss.webp
+PostCSS Brand. CC BY 4.0. Resized, placed on white and converted to WebP.
+Source  https://github.com/postcss/brand/blob/a07ead1904a641cc06ad233235290de2ecf33ea1/postcss-brand-spec.png
+Terms   https://creativecommons.org/licenses/by/4.0/
+
+Responsive images | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+Responsive images | Preview | /previews/editorial/responsive-images.webp
+Original DesignCore illustration. Art direction through aspect ratios. The same landscape is cropped for three viewport shapes. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images
+Terms   /licenses/designcore.txt
+
+SvelteKit | Logo | /logos/editorial/sveltekit.webp
+Devicon 2.17.0 by Konpa and contributors. MIT for the collection. Original symbol resized to WebP for editorial identification. Brand rules https://github.com/sveltejs/branding
+Source  https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/svelte/svelte-original.svg
+Terms   /licenses/devicon.txt
+
+TypeScript | Logo | /logos/editorial/typescript.webp
+Factual reference to TypeScript using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.
+Source  https://www.typescriptlang.org/favicon.ico
+Terms   https://www.typescriptlang.org/branding/
+
+Bootstrap Icons | Logo | /logos/editorial/bootstrap-icons.webp
+The Bootstrap Authors. MIT. Monochrome reference glyph.
+Source  https://github.com/twbs/icons/tree/6cfbca3118744b2f112eec7620aaf6fd0ec11465/icons
+Terms   /licenses/bootstrap-icons.txt
+
+Bootstrap Icons | Preview | /previews/editorial/bootstrap-icons.webp
+Sample grid using the MIT icon collection. Colors, scale and layout by DesignCore.
+Source  https://github.com/twbs/icons/tree/6cfbca3118744b2f112eec7620aaf6fd0ec11465/icons
+Terms   /licenses/bootstrap-icons.txt
+
+Open Doodles | Preview | /previews/editorial/open-doodles.webp
+Open Doodles illustrations by Pablo Stanley. CC0. Resized WebP.
+Source  https://cdn.prod.website-files.com/5d5d5904f8a21bfe5ff69367/5da4cb5454976755fcac7930_seo-doodles.jpg
+Terms   https://www.opendoodles.com/about
+
+Radix Icons | Preview | /previews/editorial/radix-icons.webp
+WorkOS. MIT. Original selection, color and layout by DesignCore. Rendered as WebP.
+Source  https://github.com/radix-ui/icons
+Terms   /licenses/radix-icons.txt
+
+Simple Icons | Logo | /logos/editorial/simple-icons.webp
+The project lists CC0-1.0 specifically for its own Simple Icons mark, also verified in package 16.41.0. The black WebP matches icons/simpleicons.svg with added padding. Use only to identify the project. This finding excludes third-party icons.
+Source  https://simpleicons.org/?q=simpleicons
+Terms   https://github.com/simple-icons/simple-icons/blob/develop/data/simple-icons.json
+
+Tabler Icons | Logo | /logos/editorial/tabler.webp
+Paweł Kuna. MIT. Filled Tabler glyph rendered in blue.
+Source  https://github.com/tabler/tabler-icons/blob/62682a5124e8b38c14378f07d3410b9b59ecda65/icons/filled/brand-tabler.svg
+Terms   /licenses/tabler.txt
+
+Tabler Icons | Preview | /previews/editorial/tabler.webp
+Sample grid using the MIT icon collection. Colors, scale and layout by DesignCore.
+Source  https://github.com/tabler/tabler-icons/tree/62682a5124e8b38c14378f07d3410b9b59ecda65/icons/outline
+Terms   /licenses/tabler.txt
+
+Framer Gallery | Logo | /logos/editorial/framer.webp
+Factual reference to Framer using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.
+Source  https://framerusercontent.com/images/IWSWAkpF5evn8F9z67GntQanjk.png
+Terms   https://www.framer.com/legal/trademark-guidelines
+
+Intersection Observer | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+Intersection Observer | Preview | /previews/editorial/intersection.webp
+Original DesignCore illustration. Viewport intersection illustrated with a clipped target. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API
+Terms   /licenses/designcore.txt
+
+Reduced motion | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+Reduced motion | Preview | /previews/editorial/reduced-motion.webp
+Original DesignCore illustration. Still and moving states illustrated as a motion trail. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+Terms   /licenses/designcore.txt
+
+CSS scroll-driven animations | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+CSS scroll-driven animations | Preview | /previews/editorial/scroll-driven.webp
+Original DesignCore illustration. Illustration of the relationship between scroll position and a progress bar. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations
+Terms   /licenses/designcore.txt
+
+CSS Scroll Snap | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+CSS Scroll Snap | Preview | /previews/editorial/scroll-snap.webp
+Original DesignCore illustration. A horizontal CSS snap carousel. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll_snap
+Terms   /licenses/designcore.txt
+
+View Transition API | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+View Transition API | Preview | /previews/editorial/view-transitions.webp
+Original DesignCore illustration. Two states of a shared element layout transition. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API
+Terms   /licenses/designcore.txt
+
+Web Animations API | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+Web Animations API | Preview | /previews/editorial/waapi.webp
+Original DesignCore illustration. A paused sequence of rotations using the Web Animations API. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API
+Terms   /licenses/designcore.txt
+
+ARIA Authoring Practices | Preview | /previews/editorial/apg.webp
+W3C website screenshot, resized and converted to WebP. W3C has not endorsed this project.
+Source  https://www.w3.org/WAI/ARIA/apg/patterns/
+Terms   https://www.w3.org/copyright/intellectual-rights/
+
+Biome | Logo | /logos/editorial/biome.webp
+Blue WebP adaptation via Simple Icons of https://github.com/biomejs/resources/blob/551f36498dfe34b24bc7755fcdd0fa501b757cf4/svg/icon-light-mono.svg . Biome by Alexandru-Ștefan Gârleanu, Biome Core Contributors and Maintainers. Retain the source link and credit, mark changes and distribute the adapted artwork under https://creativecommons.org/licenses/by-sa/4.0/ without implying endorsement.
+Source  https://simpleicons.org/?q=biome
+Terms   https://github.com/biomejs/resources/blob/main/LICENSE.md
+
+Biome | Preview | /previews/editorial/biome.webp
+The resized WebP matches https://github.com/biomejs/resources/blob/8829f6bb708d202ea6e796a0077503a0a35552ff/png/banner-16-9-dark-x1.png . Biome by Alexandru-Ștefan Gârleanu, Biome Core Contributors and Maintainers. Retain the source link and credit, mark changes and distribute the adapted artwork under https://creativecommons.org/licenses/by-sa/4.0/ without implying endorsement.
+Source  https://biomejs.dev/img/og.png?v=2
+Terms   https://github.com/biomejs/resources/blob/main/LICENSE.md
+
+MDN | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+Prettier | Logo | /logos/editorial/prettier.webp
+Recolored, resized WebP via Simple Icons of https://github.com/prettier/prettier-logo/blob/06997b307e0608ebee2044dafa0b9429d6b5a103/images/prettier-icon-clean-centred.svg . Include Copyright 2017 James Long and the complete MIT notice with both distributions.
+Source  https://simpleicons.org/?q=prettier
+Terms   https://github.com/prettier/prettier-logo/blob/master/LICENSE
+
+Prettier | Preview | /previews/editorial/prettier.webp
+James Long, 2017. MIT. Rendered with a dark background.
+Source  https://github.com/prettier/prettier-logo/blob/master/images/prettier-banner-dark.svg
+Terms   /licenses/prettier.txt
+
+Vitest | Logo | /logos/editorial/vitest.webp
+Skill Icons by tandpfun, via @iconify-json/skill-icons 1.2.4, vitest-light. MIT. Rendered as WebP for product identification only.
+Source  https://github.com/tandpfun/skill-icons
+Terms   /licenses/skill-icons.txt
+
+WCAG 2.2 | Preview | /previews/editorial/wcag.webp
+W3C website screenshot, resized and converted to WebP. W3C has not endorsed this project.
+Source  https://www.w3.org/TR/WCAG22/
+Terms   https://www.w3.org/copyright/intellectual-rights/
+
+Variable Fonts | Logo | /logos/editorial/mdn.ico
+Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.
+Source  https://developer.mozilla.org/favicon.ico
+Terms   https://www.mozilla.org/en-US/foundation/trademarks/policy/
+
+Variable Fonts | Preview | /previews/editorial/variable-fonts.webp
+Original DesignCore illustration. Geist variable font weight specimen. See /licenses/geist.txt. The linked reference describes the subject.
+Source  https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/Variable_fonts
+Terms   /licenses/designcore.txt
+
+Apache ECharts | Preview | /previews/editorial/echarts.webp
+DesignCore original example. A radial bar chart in Apache ECharts. Data are illustrative. Rendered locally. The link identifies the tool.
+Source  https://echarts.apache.org/en/index.html
+Terms   /licenses/designcore.txt
+
+Angular | Logo | /logos/editorial/angular.webp
+Devicon 2.17.0 by Konpa and contributors. MIT for the collection. Original symbol resized to WebP for editorial identification. Brand rules https://angular.dev/press-kit Angular by Google, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ .
+Source  https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/angular/angular-original.svg
+Terms   /licenses/devicon.txt
+
+Bootstrap | Logo | /logos/editorial/bootstrap.webp
+Devicon 2.17.0 by Konpa and contributors. MIT for the collection. Original symbol resized to WebP for editorial identification. Brand rules https://getbootstrap.com/docs/5.3/about/brand/
+Source  https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/bootstrap/bootstrap-original.svg
+Terms   /licenses/devicon.txt
+
+CodePen | Logo | /logos/editorial/codepen.webp
+Font Awesome Free 7.3.1 by @fontawesome, copyright 2026 Fonticons, Inc. CC BY 4.0. Black glyph on white converted to WebP. Product identification only. https://fontawesome.com/license/free
+Source  https://github.com/FortAwesome/Font-Awesome/blob/7.3.1/svgs/brands/codepen.svg
+Terms   https://creativecommons.org/licenses/by/4.0/
+
+CodeSandbox | Logo | /logos/editorial/codesandbox.webp
+Tabler Icons 3.60.0 by Paweł Kuna. MIT. Outline glyph on white. Product identification only.
+Source  https://github.com/tabler/tabler-icons/blob/v3.60.0/icons/outline/brand-codesandbox.svg
+Terms   /licenses/tabler.txt
+
+Supabase | Logo | /logos/editorial/supabase.webp
+Factual reference to Supabase using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.
+Source  https://supabase.com/favicon/apple-icon-180x180.png
+Terms   https://supabase.com/brand
+
+Lit | Logo | /logos/editorial/lit.webp
+Skill Icons by tandpfun, via @iconify-json/skill-icons 1.2.4, lit-light. MIT. Rendered as WebP for product identification only.
+Source  https://github.com/tandpfun/skill-icons
+Terms   /licenses/skill-icons.txt
+
+Alpine.js | Logo | /logos/editorial/alpine.webp
+Tabler Icons 3.60.0 by Paweł Kuna. MIT. Outline glyph on white. Product identification only.
+Source  https://github.com/tabler/tabler-icons/blob/v3.60.0/icons/outline/brand-alpine-js.svg
+Terms   /licenses/tabler.txt
+
+htmx | Logo | /logos/editorial/htmx.webp
+Skill Icons by tandpfun, via @iconify-json/skill-icons 1.2.4, htmx-light. MIT. Rendered as WebP for product identification only.
+Source  https://github.com/tandpfun/skill-icons
+Terms   /licenses/skill-icons.txt
+
+Eleventy | Logo | /logos/editorial/eleventy.webp
+Font Awesome Free 7.3.1 by @fontawesome, copyright 2026 Fonticons, Inc. CC BY 4.0. Black glyph on white converted to WebP. Product identification only. https://fontawesome.com/license/free
+Source  https://github.com/FortAwesome/Font-Awesome/blob/7.3.1/svgs/brands/eleventy.svg
+Terms   https://creativecommons.org/licenses/by/4.0/
+
+Pinia | Logo | /logos/editorial/pinia.webp
+Skill Icons by tandpfun, via @iconify-json/skill-icons 1.2.4, pinia-light. MIT. Rendered as WebP for product identification only.
+Source  https://github.com/tandpfun/skill-icons
+Terms   /licenses/skill-icons.txt
+
+Redux Toolkit | Logo | /logos/editorial/redux-toolkit.webp
+Redux logo by Matthew Johnston, CC0. Resized WebP.
+Source  https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.png
+Terms   https://github.com/reduxjs/redux/blob/master/logo/README.md
+
+Redux Toolkit | Preview | /previews/editorial/redux-toolkit.webp
+Redux logo by Matthew Johnston, CC0. Resized WebP.
+Source  https://redux.js.org/img/redux-logo-landscape.png
+Terms   https://github.com/reduxjs/redux/blob/master/logo/README.md
+
+Apollo Client | Logo | /logos/editorial/apollo-client.webp
+Factual reference to Apollo Client using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.
+Source  https://www.apollographql.com/docs/favicon.svg
+Terms   https://www.apollographql.com/trademarks

@@ -1,0 +1,267 @@
+{
+  "hover": {
+    "logo": {
+      "source": "https://www.hover.dev/terms.html",
+      "status": "permission",
+      "note": "Hover reserves rights to site graphics, marks and design. A component license does not establish a right to redistribute this media."
+    },
+    "previewImage": {
+      "source": "https://www.hover.dev/terms.html",
+      "status": "permission",
+      "note": "Hover reserves rights to site graphics, marks and design. A component license does not establish a right to redistribute this media."
+    }
+  },
+  "tremor": {
+    "logo": {
+      "source": "https://www.tremor.so/terms",
+      "status": "permission",
+      "note": "Tremor reserves site content and marks. Obtain clearance for the image independently of the component license."
+    },
+    "previewImage": {
+      "source": "https://www.tremor.so/terms",
+      "status": "permission",
+      "note": "Tremor reserves site content and marks. Obtain clearance for the image independently of the component license."
+    }
+  },
+  "strapi": {
+    "logo": {
+      "source": "https://strapi.io/terms-of-use",
+      "status": "permission",
+      "note": "The intellectual property clause reserves the website, logo, interface and photos to Strapi or its licensors."
+    },
+    "previewImage": {
+      "source": "https://strapi.io/terms-of-use",
+      "status": "permission",
+      "note": "The intellectual property clause reserves the website, logo, interface and photos to Strapi or its licensors."
+    }
+  },
+  "aceternity": {
+    "logo": {
+      "source": "https://ui.aceternity.com/terms",
+      "status": "restricted",
+      "note": "Site terms restrict redistribution of site material. No exception for this directory file was established."
+    },
+    "previewImage": {
+      "source": "https://ui.aceternity.com/terms",
+      "status": "restricted",
+      "note": "Site terms restrict redistribution of site material. No exception for this directory file was established."
+    }
+  },
+  "fonts-in-use": {
+    "logo": {
+      "source": "https://fontsinuse.com/terms-and-conditions-of-use/",
+      "status": "permission",
+      "note": "The site distinguishes permission to make a text link from permission to use a logo or reproduce visual material."
+    },
+    "previewImage": {
+      "source": "https://fontsinuse.com/terms-and-conditions-of-use/",
+      "status": "permission",
+      "note": "The site distinguishes permission to make a text link from permission to use a logo or reproduce visual material."
+    }
+  },
+  "horizonx": {
+    "logo": {
+      "source": "https://horizonx.so/terms",
+      "status": "permission",
+      "note": "Section 6 reserves platform graphics and logos. Confirm the right to redistribute the actual file."
+    },
+    "previewImage": {
+      "source": "https://horizonx.so/terms",
+      "status": "permission",
+      "note": "Section 6 reserves platform graphics and logos. Confirm the right to redistribute the actual file."
+    }
+  },
+  "tiptap": {
+    "logo": {
+      "source": "https://tiptap.dev/terms-of-service",
+      "status": "permission",
+      "note": "The specific reference provision for customers and licensors does not establish permission for an independent directory."
+    }
+  },
+  "sanity": {
+    "previewImage": {
+      "source": "https://www.sanity.io/legal/tos",
+      "status": "permission",
+      "note": "The ownership clause does not establish a license for distributing a site image with this directory."
+    }
+  },
+  "21st-dev": {
+    "logo": {
+      "source": "https://21st.dev/terms",
+      "status": "unverified",
+      "note": "Marketplace redistribution rules cover components. No separate grant was located for this particular site image or mark."
+    },
+    "previewImage": {
+      "source": "https://21st.dev/terms",
+      "status": "unverified",
+      "note": "Marketplace redistribution rules cover components. No separate grant was located for this particular site image or mark."
+    }
+  },
+  "boardui": {
+    "logo": {
+      "source": "https://www.boardui.com/terms",
+      "status": "unverified",
+      "note": "The product license distinguishes use from ownership of the name and mark. No general directory redistribution grant was established."
+    },
+    "previewImage": {
+      "source": "https://www.boardui.com/terms",
+      "status": "unverified",
+      "note": "The product license distinguishes use from ownership of the name and mark. No general directory redistribution grant was established."
+    }
+  },
+  "layers": {
+    "logo": {
+      "source": "https://layers.to/legal/terms-and-conditions",
+      "status": "unverified",
+      "note": "Submission permissions concern hosting work on Layers. The directory cannot infer an independent reuse grant from them."
+    },
+    "previewImage": {
+      "source": "https://layers.to/legal/terms-and-conditions",
+      "status": "unverified",
+      "note": "Submission permissions concern hosting work on Layers. The directory cannot infer an independent reuse grant from them."
+    }
+  },
+  "site-of-sites": {
+    "logo": {
+      "source": "https://www.siteofsites.co/termsandconditions",
+      "status": "unverified",
+      "note": "Submission terms about third-party marks do not authorize copying site graphics into a directory."
+    },
+    "previewImage": {
+      "source": "https://www.siteofsites.co/termsandconditions",
+      "status": "unverified",
+      "note": "Submission terms about third-party marks do not authorize copying site graphics into a directory."
+    }
+  },
+  "modulify": {
+    "logo": {
+      "source": "https://modulify.ai/legal/terms",
+      "status": "unverified",
+      "note": "Platform redistribution restrictions do not provide asset-specific evidence for using this file."
+    },
+    "previewImage": {
+      "source": "https://modulify.ai/legal/terms",
+      "status": "unverified",
+      "note": "Platform redistribution restrictions do not provide asset-specific evidence for using this file."
+    }
+  },
+  "webgl": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "webgpu": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "oklch": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "dialog": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "canvas": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "svg": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "css": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "html": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "responsive-images": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "intersection": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "reduced-motion": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "scroll-driven": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "scroll-snap": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "view-transitions": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "waapi": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "mdn": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "variable-fonts": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  }
+}

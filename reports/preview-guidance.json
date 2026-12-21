@@ -1,0 +1,532 @@
+{
+  "adobe-fonts": {
+    "status": "unverified",
+    "source": "https://www.adobe.com/legal/permissions/images-user-guides.html",
+    "note": "This is Adobe-hosted web artwork. Confirm specific reuse rights, including any external contributors. Adobe’s product screenshot exceptions do not automatically cover web graphics."
+  },
+  "ambientcg": {
+    "status": "unverified",
+    "source": "https://ambientcg.com/",
+    "note": "The CC0 notice covers downloadable assets. Verify that the generated site preview qualifies, or substitute an original render using confirmed CC0 assets."
+  },
+  "apg": {
+    "status": "conditional",
+    "source": "https://www.w3.org/copyright/intellectual-rights/",
+    "note": "W3C expressly permits screenshots of its site without implying endorsement or evading its logo rules. Notification is appreciated, optional. Clear any separately owned content."
+  },
+  "astro": {
+    "status": "restricted",
+    "source": "https://astro.build/press/",
+    "note": "The current social card includes the Houston mascot. Astro excludes this character from use in third-party materials. Replace the image or obtain approval."
+  },
+  "awwwards": {
+    "status": "permission",
+    "source": "https://www.awwwards.com/terms/",
+    "note": "Awwwards prohibits unauthorized use and requires express authorization for commercial use of site material. Obtain permission for the photo and any displayed third-party work."
+  },
+  "behance": {
+    "status": "unverified",
+    "source": "https://www.adobe.com/legal/permissions/images-user-guides.html",
+    "note": "This is Adobe-hosted web artwork. Confirm specific reuse rights, including any external contributors. Adobe’s product screenshot exceptions do not automatically cover web graphics."
+  },
+  "blender": {
+    "status": "unverified",
+    "source": "https://docs.blender.org/manual/en/dev/copyright.html",
+    "note": "The manual uses CC BY-SA 4.0 or later with exclusions for logos, marks and icons. Verify excluded elements, edition and credit requirements before displaying the capture."
+  },
+  "book-of-shaders": {
+    "status": "unverified",
+    "source": "https://thebookofshaders.com/",
+    "note": "The book’s license section reserves rights to the author. Obtain approval for this page capture or establish a specific exception."
+  },
+  "bootstrap": {
+    "status": "unverified",
+    "source": "https://getbootstrap.com/docs/5.3/about/brand/",
+    "note": "Bootstrap permits referencing the project using its unmodified logo. Verify the surrounding artwork in this social card separately and follow any documentation attribution terms."
+  },
+  "bootstrap-icons": {
+    "status": "unverified",
+    "source": "https://getbootstrap.com/docs/5.3/about/brand/",
+    "note": "Bootstrap permits referencing the project using its unmodified logo. Verify the surrounding artwork in this social card separately and follow any documentation attribution terms."
+  },
+  "bundlephobia": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "caniuse": {
+    "status": "unverified",
+    "source": "https://caniuse.com/ciu/about",
+    "note": "CC BY 4.0 applies to browser support data. It does not settle reuse of the website interface in this capture."
+  },
+  "canvas": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "cmdk": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content",
+    "note": "This is a repository social card. GitHub’s public repository rules do not establish an off-platform image license. Verify the uploader’s artwork rights and any included marks."
+  },
+  "codepen": {
+    "status": "unverified",
+    "source": "https://blog.codepen.io/legal/terms-of-service/",
+    "note": "The license for user-submitted work does not settle rights to CodePen’s own documentation website, layout or marks. Check the captured page separately."
+  },
+  "commons": {
+    "status": "unverified",
+    "source": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+    "note": "A Commons homepage capture combines multiple works. Identify the displayed files, follow each license and credit requirement, and check Wikimedia marks separately."
+  },
+  "css": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "css-modules": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "devtools": {
+    "status": "unverified",
+    "source": "https://developers.google.com/terms/site-policies",
+    "note": "Google’s CC BY notice applies to covered documentation. Brand elements are excluded and images may need separate permission. Confirm the full screenshot and credit licensed content."
+  },
+  "dialog": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "drei": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "dribbble": {
+    "status": "conditional",
+    "source": "https://developer.dribbble.com/",
+    "note": "This capture is from the developer site, whose footer licenses covered content under CC BY 3.0 US. Credit Dribbble, link to the original and the license, disclose edits and clear any excluded marks."
+  },
+  "figma": {
+    "status": "unverified",
+    "source": "https://www.figma.com/using-the-figma-brand/",
+    "note": "Figma permits linking with its marks and educational product captures in specified contexts. Verify rights to the composed advertising image, including embedded photography."
+  },
+  "firebase": {
+    "status": "unverified",
+    "source": "https://about.google/brand-resource-center/guidance/",
+    "note": "Public Google sharing artwork is separate from the product’s license. Check approval for its brand elements and this off-platform use."
+  },
+  "flowbite": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content",
+    "note": "This is a repository social card. GitHub’s public repository rules do not establish an off-platform image license. Verify the uploader’s artwork rights and any included marks."
+  },
+  "framer": {
+    "status": "unverified",
+    "source": "https://www.framer.com/legal/terms-of-service",
+    "note": "Sections 7–8 distinguish Framer’s rights from customer content. Confirm a license for these marketing images and any featured third-party designs."
+  },
+  "framer-gallery": {
+    "status": "unverified",
+    "source": "https://www.framer.com/legal/terms-of-service",
+    "note": "Sections 7–8 distinguish Framer’s rights from customer content. Confirm a license for these marketing images and any featured third-party designs."
+  },
+  "gifenc": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "glsl": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "gltf": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "google-fonts": {
+    "status": "unverified",
+    "source": "https://about.google/brand-resource-center/guidance/",
+    "note": "Public Google sharing artwork is separate from the product’s license. Check approval for its brand elements and this off-platform use."
+  },
+  "gsap": {
+    "status": "unverified",
+    "source": "https://gsap.com/standard-license/",
+    "note": "The GSAP license addresses animation software. It does not establish reuse rights for website artwork, branding or captured documentation."
+  },
+  "gsap-scrolltrigger": {
+    "status": "unverified",
+    "source": "https://gsap.com/standard-license/",
+    "note": "The GSAP license addresses animation software. It does not establish reuse rights for website artwork, branding or captured documentation."
+  },
+  "html": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "intersection": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "ktx2": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "landingfolio": {
+    "status": "unverified",
+    "source": "https://www.landingfolio.com/legal/licensing-agreement",
+    "note": "The item license covers particular downloads. No matching grant identified for the site's own promotional art or its mark."
+  },
+  "leaflet": {
+    "status": "unverified",
+    "source": "https://leafletjs.com/examples/quick-start/",
+    "note": "Only tutorial code is marked CC0. The cropped map lacks visible credit. Add © OpenStreetMap contributors with the OpenStreetMap copyright link and check rights for the surrounding page."
+  },
+  "lighthouse": {
+    "status": "unverified",
+    "source": "https://developers.google.com/terms/site-policies",
+    "note": "Google’s CC BY notice applies to covered documentation. Brand elements are excluded and images may need separate permission. Confirm the full screenshot and credit licensed content."
+  },
+  "lottiefiles": {
+    "status": "restricted",
+    "source": "https://lottiefiles.com/page/terms-and-conditions",
+    "note": "The terms restrict public display and reproduction of site content outside explicit exceptions. Confirm an exception or direct permission for this homepage graphic."
+  },
+  "lummi": {
+    "status": "unverified",
+    "source": "https://www.lummi.ai/terms",
+    "note": "A content license for end products does not establish a grant for Lummi’s assembled homepage graphic. Check the exact file and any third-party imagery."
+  },
+  "made-in-webflow": {
+    "status": "unverified",
+    "source": "https://webflow.com/legal/terms",
+    "note": "A creator’s grant to Webflow for hosting and promotion does not establish a license for this directory. Identify the designer and verify permission for the work shown."
+  },
+  "mantine": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content",
+    "note": "An image committed to a public repository may have its own license. Confirm that the project’s license covers this artwork and any embedded third-party material."
+  },
+  "maplibre": {
+    "status": "unverified",
+    "source": "https://github.com/maplibre/demotiles",
+    "note": "The example references MapLibre demo tiles. Verify map attribution, page graphics and brand rights separately from the demo repository’s BSD terms."
+  },
+  "material-symbols": {
+    "status": "unverified",
+    "source": "https://developers.google.com/terms/site-policies",
+    "note": "Google’s CC BY notice applies to covered documentation. Brand elements are excluded and images may need separate permission. Confirm the full screenshot and credit licensed content."
+  },
+  "mdn": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "midjourney": {
+    "status": "unverified",
+    "source": "https://docs.midjourney.com/hc/en-us/articles/27870375276557-Using-Images-Videos-Commercially",
+    "note": "The guidance concerns users’ generated works. Verify the creator and reuse rights to the specific help-center attachment."
+  },
+  "mobbin": {
+    "status": "restricted",
+    "source": "https://mobbin.com/terms",
+    "note": "Mobbin restricts copying platform materials. Verify separate rights to its marketing card and any third-party UI shown before publication."
+  },
+  "motion": {
+    "status": "unverified",
+    "source": "https://motion.dev/terms",
+    "note": "Section 4 addresses ownership of Motion branding. The package license alone does not demonstrate a grant for this website artwork."
+  },
+  "ogl": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content",
+    "note": "This is a repository social card. GitHub’s public repository rules do not establish an off-platform image license. Verify the uploader’s artwork rights and any included marks."
+  },
+  "oklch": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "ola": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content",
+    "note": "This is a repository social card. GitHub’s public repository rules do not establish an off-platform image license. Verify the uploader’s artwork rights and any included marks."
+  },
+  "open-doodles": {
+    "status": "conditional",
+    "source": "https://www.opendoodles.com/about",
+    "note": "The preview depicts the author’s Open Doodles drawings. They are released under CC0 and may be reused without attribution. Retain the source record."
+  },
+  "openverse": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "pagespeed": {
+    "status": "unverified",
+    "source": "https://about.google/brand-resource-center/guidance/",
+    "note": "Google permits certain unaltered teaching screenshots. Verify whether this directory and the edited image qualify, or use a plain text link."
+  },
+  "park-ui": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "penpot": {
+    "status": "unverified",
+    "source": "https://penpot.app/terms",
+    "note": "The product terms distinguish uploaded work and service rights. Confirm permission for the marketing image independently of the editor’s code license."
+  },
+  "pexels": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "playwright": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content",
+    "note": "This is a repository social card. GitHub’s public repository rules do not establish an off-platform image license. Verify the uploader’s artwork rights and any included marks."
+  },
+  "poly-haven": {
+    "status": "permission",
+    "source": "https://polyhaven.com/license",
+    "note": "The saved image is a site render. Section 4 distinguishes renders from CC0 downloads and requires written permission for non-CC0 site content."
+  },
+  "popmotion": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "postprocessing": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "prisma": {
+    "status": "unverified",
+    "source": "https://www.prisma.io/legal/terms",
+    "note": "The service agreement limits copying of the service. Establish a separate right for Prisma’s marketing card."
+  },
+  "react": {
+    "status": "unverified",
+    "source": "https://github.com/reactjs/react.dev",
+    "note": "React’s documentation repository lists CC BY 4.0 for submitted content. This card depicts the React logo, so confirm trademark guidance and the scope of the documentation license."
+  },
+  "react-aria": {
+    "status": "unverified",
+    "source": "https://www.adobe.com/legal/permissions/images-user-guides.html",
+    "note": "This is Adobe-hosted web artwork. Confirm specific reuse rights, including any external contributors. Adobe’s product screenshot exceptions do not automatically cover web graphics."
+  },
+  "react-postprocessing": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "react-rapier": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "reduced-motion": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "responsive-images": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "rich-results": {
+    "status": "unverified",
+    "source": "https://about.google/brand-resource-center/guidance/",
+    "note": "Google permits certain unaltered teaching screenshots. Verify whether this directory and the edited image qualify, or use a plain text link."
+  },
+  "rive": {
+    "status": "unverified",
+    "source": "https://rive.app/docs/legal/terms-of-service",
+    "note": "Rive retains rights in non-user content. Check whether these assets are included in a separate license for reuse outside the service."
+  },
+  "savee": {
+    "status": "restricted",
+    "source": "https://savee.com/terms/",
+    "note": "The restrictions on storing and redistributing Savee Content raise concerns for this hosted preview. Confirm the scope and any exceptions with the owner before reuse."
+  },
+  "screaming-frog": {
+    "status": "permission",
+    "source": "https://www.youtube.com/static?template=terms",
+    "note": "YouTube’s service permissions do not generally cover rehosting a video thumbnail. Use an authorized embed or link, or establish written permission from YouTube and applicable owners unless another authorization applies."
+  },
+  "scroll-driven": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "scroll-snap": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "search-console": {
+    "status": "unverified",
+    "source": "https://about.google/brand-resource-center/guidance/",
+    "note": "Google permits certain unaltered teaching screenshots. Verify whether this directory and the edited image qualify, or use a plain text link."
+  },
+  "seo": {
+    "status": "unverified",
+    "source": "https://developers.google.com/terms/site-policies",
+    "note": "Google’s CC BY notice applies to covered documentation. Brand elements are excluded and images may need separate permission. Confirm the full screenshot and credit licensed content."
+  },
+  "shadertoy": {
+    "status": "permission",
+    "source": "https://ars.electronica.art/about/en/imprint/",
+    "note": "Ars Electronica requires explicit consent for reuse of its own graphics. Confirm the actual rights holder of this award image and the rights to the displayed shaders."
+  },
+  "schema-org": {
+    "status": "unverified",
+    "source": "https://schema.org/docs/terms.html",
+    "note": "Schema.org licenses the vocabulary under CC BY-SA 3.0. Confirm separate rights for the design and any graphics in this screenshot."
+  },
+  "simple-icons": {
+    "status": "unverified",
+    "source": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+    "note": "Simple Icons identifies per-brand restrictions. Check marks in the specific sharing graphic and rights to the composition before display."
+  },
+  "split-type": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "stackblitz": {
+    "status": "unverified",
+    "source": "https://stackblitz.com/terms-of-service",
+    "note": "StackBlitz permits links and defined SDK embeds. Confirm separate rights for a rehosted website screenshot and any marks."
+  },
+  "starlight": {
+    "status": "unverified",
+    "source": "https://astro.build/press/",
+    "note": "Astro supplies approved press assets under brand-specific conditions. Confirm the separate Starlight artwork is included before reuse."
+  },
+  "storyset": {
+    "status": "restricted",
+    "source": "https://storyset.com/terms",
+    "note": "Section 5 forbids reuse of website components except as expressly authorized. Illustration licensing alone does not clear a homepage screenshot."
+  },
+  "svg": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "svg-repo": {
+    "status": "unverified",
+    "source": "https://www.svgrepo.com/page/licensing/",
+    "note": "Individual icon licenses vary. Confirm rights to the combined social graphic separately from the downloadable icons."
+  },
+  "tabler": {
+    "status": "unverified",
+    "source": "https://tabler.io/license",
+    "note": "Tabler lists licenses by product. Verify which grant covers the icon sharing image and whether copyright and license notices are needed."
+  },
+  "tailwind": {
+    "status": "unverified",
+    "source": "https://tailwindcss.com/brand",
+    "note": "The trademark policy prohibits misleading affiliation. Check copyright permission separately for the complete social graphic."
+  },
+  "tanstack-query": {
+    "status": "permission",
+    "source": "https://tanstack.com/terms",
+    "note": "Section 6 requires prior written permission to reproduce, distribute or publicly display site content, including these sharing images."
+  },
+  "tanstack-table": {
+    "status": "permission",
+    "source": "https://tanstack.com/terms",
+    "note": "Section 6 requires prior written permission to reproduce, distribute or publicly display site content, including these sharing images."
+  },
+  "tsl": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "typescript": {
+    "status": "unverified",
+    "source": "https://www.microsoft.com/en-us/legal/intellectualproperty/copyright/permissions",
+    "note": "Microsoft’s screenshot rules limit editing, partial captures, third-party content and use in product interfaces. Confirm that the TypeScript site capture and its directory placement qualify."
+  },
+  "undraw": {
+    "status": "unverified",
+    "source": "https://undraw.co/license",
+    "note": "The illustration license limits distribution, automated collection and integrations. Confirm permission for the branded social card and local directory display."
+  },
+  "unsplash": {
+    "status": "restricted",
+    "source": "https://unsplash.com/terms",
+    "note": "The image license covers contributed photographs. This capture shows the help website, whose publication and reproduction are restricted under the service terms."
+  },
+  "variable-fonts": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "view-transitions": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "visx": {
+    "status": "unverified",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content",
+    "note": "An image committed to a public repository may have its own license. Confirm that the project’s license covers this artwork and any embedded third-party material."
+  },
+  "waapi": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "wave": {
+    "status": "unverified",
+    "source": "https://wave.webaim.org/terms",
+    "note": "The terms govern the accessibility service and restrict redistribution of reports. No express grant established here for the website design or brand."
+  },
+  "wcag": {
+    "status": "conditional",
+    "source": "https://www.w3.org/copyright/intellectual-rights/",
+    "note": "W3C expressly permits screenshots of its site without implying endorsement or evading its logo rules. Notification is appreciated, optional. Clear any separately owned content."
+  },
+  "web-dev": {
+    "status": "unverified",
+    "source": "https://developers.google.com/terms/site-policies",
+    "note": "The documentation license does not establish reuse rights for this branded social image. Verify permission for the artwork and marks."
+  },
+  "webflow": {
+    "status": "restricted",
+    "source": "https://webflow.com/legal/terms",
+    "note": "Section 6.1 limits public reproduction and display of Webflow graphics and interfaces except as expressly allowed. Confirm an exception or request authorization for this marketing image."
+  },
+  "webgl": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "webgpu": {
+    "status": "unverified",
+    "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "note": "MDN licenses most documentation under CC BY-SA 2.5 or later, excluding site design and Mozilla marks. For this full-page capture, confirm separate rights or replace it with an attributed text excerpt."
+  },
+  "webpagetest": {
+    "status": "permission",
+    "source": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#g-intellectual-property-notice",
+    "note": "GitHub §G.1 reserves its interface design and requires written permission for reuse. Check the project’s displayed material separately, or link directly to the repository."
+  },
+  "wgsl": {
+    "status": "conditional",
+    "source": "https://www.w3.org/copyright/intellectual-rights/",
+    "note": "W3C expressly permits screenshots of its site without implying endorsement or evading its logo rules. Notification is appreciated, optional. Clear any separately owned content."
+  }
+}

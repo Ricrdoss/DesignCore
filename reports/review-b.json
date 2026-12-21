@@ -1,0 +1,98 @@
+{
+  "biome": {
+    "logo": {
+      "status": "conditional",
+      "source": "https://github.com/biomejs/resources/blob/main/LICENSE.md",
+      "note": "Blue WebP adaptation via Simple Icons of https://github.com/biomejs/resources/blob/551f36498dfe34b24bc7755fcdd0fa501b757cf4/svg/icon-light-mono.svg . Biome by Alexandru-Ștefan Gârleanu, Biome Core Contributors and Maintainers. Retain the source link and credit, mark changes and distribute the adapted artwork under https://creativecommons.org/licenses/by-sa/4.0/ without implying endorsement.",
+      "candidate": true
+    },
+    "previewImage": {
+      "status": "conditional",
+      "source": "https://github.com/biomejs/resources/blob/main/LICENSE.md",
+      "note": "The resized WebP matches https://github.com/biomejs/resources/blob/8829f6bb708d202ea6e796a0077503a0a35552ff/png/banner-16-9-dark-x1.png . Biome by Alexandru-Ștefan Gârleanu, Biome Core Contributors and Maintainers. Retain the source link and credit, mark changes and distribute the adapted artwork under https://creativecommons.org/licenses/by-sa/4.0/ without implying endorsement.",
+      "candidate": true
+    }
+  },
+  "postcss": {
+    "logo": {
+      "status": "conditional",
+      "source": "https://github.com/postcss/brand",
+      "note": "The Simple Icons rendering matches the PostCSS Brand symbol. Credit PostCSS Brand, link https://github.com/postcss/brand/blob/a07ead1904a641cc06ad233235290de2ecf33ea1/dist/postcss-logo-symbol.svg and https://creativecommons.org/licenses/by/4.0/ and identify the redrawn, recolored and resized WebP. Avoid implying endorsement.",
+      "candidate": true
+    },
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://github.com/postcss/brand",
+      "note": "The CC BY 4.0 brand repository covers the logo. The historical illustration behind it in the social image has separate, unconfirmed provenance."
+    }
+  },
+  "prettier": {
+    "logo": {
+      "status": "conditional",
+      "source": "https://github.com/prettier/prettier-logo/blob/master/LICENSE",
+      "note": "Recolored, resized WebP via Simple Icons of https://github.com/prettier/prettier-logo/blob/06997b307e0608ebee2044dafa0b9429d6b5a103/images/prettier-icon-clean-centred.svg . Include Copyright 2017 James Long and the complete MIT notice with both distributions.",
+      "candidate": true
+    },
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://github.com/prettier/prettier-logo",
+      "note": "The dedicated MIT logo repository includes banners. It does not establish a license for the captured homepage and its other content."
+    }
+  },
+  "simple-icons": {
+    "logo": {
+      "status": "conditional",
+      "source": "https://github.com/simple-icons/simple-icons/blob/develop/data/simple-icons.json",
+      "note": "The project lists CC0-1.0 specifically for its own Simple Icons mark, also verified in package 16.41.0. The black WebP matches icons/simpleicons.svg with added padding. Use only to identify the project. This finding excludes third-party icons.",
+      "candidate": true
+    }
+  },
+  "open-doodles": {
+    "previewImage": {
+      "status": "conditional",
+      "source": "https://www.opendoodles.com/about",
+      "note": "The social image is a collage of Pablo Stanley’s Open Doodles illustrations. The author releases these drawings under CC0, permitting copying and redistribution without mandatory credit.",
+      "candidate": true
+    },
+    "logo": {
+      "status": "unverified",
+      "source": "https://www.opendoodles.com/about",
+      "note": "The CC0 grant covers the illustration set. Confirm that the standalone face in the favicon belongs to that set before treating it as licensed artwork."
+    }
+  },
+  "testing-library": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://raw.githubusercontent.com/testing-library/dom-testing-library/main/README.md",
+      "note": "The project credits EmojiOne U+1F419. The red octopus differs from the purple v2.2.7 asset. https://github.com/joypixels/emojione distinguishes CC BY 4.0 version 2 from later licenses. Confirm the exact version and redistribution terms for this adaptation."
+    }
+  },
+  "sveltekit": {
+    "logo": {
+      "status": "conditional",
+      "source": "https://github.com/sveltejs/branding",
+      "note": "The favicon matches the orange Svelte artwork. Identify SvelteKit accurately and avoid suggesting endorsement. The guidelines do not expressly license redistribution of the standalone file in a public repository."
+    }
+  },
+  "d3": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://github.com/d3/d3-logo",
+      "note": "The official logo repository supplies PNG and SVG variants but gives no explicit redistribution license. The separate D3 code license is insufficient evidence."
+    }
+  },
+  "css-modules": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://github.com/css-modules/logos/tree/32e4717062e4328ed861fa92d5d9cfd47859362f",
+      "note": "Simple Icons identifies css-modules-logo.svg from this artwork repository. No explicit license accompanies the supplied artwork in that revision."
+    }
+  },
+  "tabler": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://github.com/tabler/tabler-icons/blob/main/icons/filled/brand-tabler.svg",
+      "note": "The MIT icon set includes brand-tabler. The favicon has visibly different corners and prompt strokes. Use the licensed SVG with the complete MIT notice instead."
+    }
+  }
+}

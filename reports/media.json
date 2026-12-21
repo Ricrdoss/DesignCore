@@ -1,0 +1,1473 @@
+{
+  "gsap": {
+    "icon": "https://gsap.com/apple-touch-icon.png",
+    "preview": "https://gsap.com/GSAP-share-image.png"
+  },
+  "framer": {
+    "icon": "https://framerusercontent.com/images/IWSWAkpF5evn8F9z67GntQanjk.png",
+    "preview": "https://framerusercontent.com/images/vt65Mbfi3w8ymfTyRfbmgM4Tyo.png"
+  },
+  "paper-shaders": {
+    "icon": "https://shaders.paper.design/apple-touch-icon.png",
+    "preview": "https://shaders.paper.design/_next/static/media/opengraph-image.c9e07dce.jpg"
+  },
+  "lenis": {
+    "icon": "https://lenis.dev/apple-touch-icon.png",
+    "preview": "https://lenis.dev/og.png?v=1"
+  },
+  "shadcn": {
+    "icon": "https://ui.shadcn.com/apple-touch-icon.png",
+    "preview": "https://ui.shadcn.com/og?title=The%20Foundation%20for%20your%20Design%20System&description=Composable%2C%20accessible%20components%20with%20thoughtful%20defaults.%20Build%20your%20own%20component%20library%20with%20code%20you%20can%20customize%2C%20extend%2C%20and%20make%20your%20own."
+  },
+  "three": {
+    "icon": "https://simpleicons.org/?q=threedotjs",
+    "preview": "https://threejs.org/files/share.png"
+  },
+  "lucide": {
+    "icon": "https://simpleicons.org/?q=lucide",
+    "preview": "https://lucide.dev/og.png"
+  },
+  "fonts-in-use": {
+    "icon": "https://assets.fontsinuse.com/images/icons/apple-touch-icon-120x120.png",
+    "preview": "https://cards.fontsinuse.com/cardshot?s=twitter&t=gallery&url=https://fontsinuse.com/&k=fea3b3b2f54abc640c7705b62dd465bd&v=dd1944f2"
+  },
+  "spline": {
+    "icon": "https://spline.design/images/icon_favicon32x32.png",
+    "preview": "https://spline.design/_next/static/immutable/media/spline_og.41onuyn8l-00s.png"
+  },
+  "motion": {
+    "icon": "https://motion.dev/apple-touch-icon.png",
+    "preview": "https://motion.dev/brand-lab/home-og.png"
+  },
+  "phosphor": {
+    "icon": "https://phosphoricons.com/favicon-16.png",
+    "preview": "https://phosphoricons.com/phosphor-opengraph.png?v=2.0.2"
+  },
+  "land-book": {
+    "icon": "https://land-book.com/images/favicon.png",
+    "preview": "https://cdn.land-book.com/assets/og-image.webp"
+  },
+  "react-bits": {
+    "icon": "https://reactbits.dev/apple-touch-icon.png",
+    "preview": "https://reactbits.dev/og.jpg"
+  },
+  "astro": {
+    "icon": "https://simpleicons.org/?q=astro",
+    "preview": "https://astro.build/og/astro.jpg"
+  },
+  "figma": {
+    "icon": "https://static.figma.com/app/icon/2/favicon.png",
+    "preview": "https://cdn.sanity.io/images/599r6htc/regionalized/b08d37520f7d5ad8d6562975b5932dd2d9a862bb-1200x630.gif?w=1200&q=70&fit=max&auto=format",
+    "kind": "social"
+  },
+  "codrops": {
+    "icon": "https://tympanus.net/codrops/wp-content/themes/codropstheme03/favicons/apple-touch-icon.png?x58265",
+    "preview": "https://tympanus.net/codrops/wp-content/uploads/2024/04/codrops_social_graph.jpg"
+  },
+  "react": {
+    "icon": "https://react.dev/apple-touch-icon.png",
+    "preview": "https://react.dev/images/og-home.png"
+  },
+  "anime": {
+    "icon": "https://animejs.com/assets/images/favicon.png",
+    "preview": "https://animejs.com/media/pages/home/92ed4c3715-1797414369/generated-og-image.en.png"
+  },
+  "webflow": {
+    "icon": "https://cdn.prod.website-files.com/686294e263eb7e215bd232f7/686d53ceda66a40cb6b6d546_favicon.png",
+    "preview": "https://cdn.prod.website-files.com/686294e263eb7e215bd232f7/6a048234cec10a58c38e1758_webflow-og.jpg"
+  },
+  "tailwind": {
+    "icon": "https://tailwindcss.com/favicons/apple-touch-icon.png?v=4",
+    "preview": "https://tailwindcss.com/opengraph-image.jpg?opengraph-image.0jwfhnd690..4.jpg"
+  },
+  "radix-colors": {
+    "icon": "https://www.radix-ui.com/favicon.png",
+    "preview": "https://www.radix-ui.com/colors/opengraph-image.png?opengraph-image.3oqi0y1czcw-9.png"
+  },
+  "component-gallery": {
+    "icon": "https://component.gallery/apple-touch-icon.png",
+    "preview": "https://component.gallery/open-graph/default.png"
+  },
+  "layers": {
+    "icon": "https://layers.to/build/icons/apple-icon.png?v=2",
+    "preview": "https://layers.to/images/meta.jpg?v=2"
+  },
+  "locomotive-scroll": {
+    "icon": "https://scroll.locomotive.ca/assets/images/favicons/apple-touch-icon.png",
+    "preview": "https://scroll.locomotive.ca/assets/images/og-image.png"
+  },
+  "storybook": {
+    "icon": "https://simpleicons.org/?q=storybook",
+    "preview": "https://storybook.js.org/opengraph-image.jpg?841db310ba5a3a1e"
+  },
+  "minimal-gallery": {
+    "icon": "https://21ef0880.delivery.rocketcdn.me/wp-content/themes/minimalgallery/assets/favicon/apple-touch-icon.png",
+    "preview": "https://21ef0880.delivery.rocketcdn.me/wp-content/themes/minimalgallery/assets/img/meta/twitter.jpg"
+  },
+  "vite": {
+    "icon": "https://simpleicons.org/?q=vite",
+    "preview": "https://vite.dev/og-image.jpg"
+  },
+  "typewolf": {
+    "preview": "https://www.typewolf.com/assets/img/typewolf-og.png",
+    "icon": "https://www.typewolf.com/favicon.ico"
+  },
+  "rive": {
+    "icon": "https://framerusercontent.com/images/FSsYG2seqqLjyfBuDVWltK1xYs.png",
+    "preview": "https://framerusercontent.com/assets/DkWNj6EOquY1ZxbQbIDUXP3BZE.jpg"
+  },
+  "open-props": {
+    "preview": "https://open-props.style/open-props-social.jpg",
+    "icon": "https://open-props.style/favicon.ico"
+  },
+  "chartjs": {
+    "icon": "https://simpleicons.org/?q=chartdotjs",
+    "preview": "https://www.chartjs.org/img/cover.png"
+  },
+  "mobbin": {
+    "icon": "https://mobbin.com/mobbin-marketing-pages/images/apple-touch-icon.png",
+    "preview": "https://mobbin.com/mobbin-marketing-pages/images/og/mobbin.png"
+  },
+  "heroicons": {
+    "icon": "https://heroicons.com/_next/static/media/apple-touch-icon.822687be.png",
+    "preview": "https://heroicons.com/_next/static/media/social-card.fefc68e0.jpg"
+  },
+  "nextjs": {
+    "icon": "https://simpleicons.org/?q=nextdotjs",
+    "preview": "https://h8dxkfmaphn8o0p3.public.blob.vercel-storage.com/nextjs/twitter-card.png"
+  },
+  "svg-backgrounds": {
+    "icon": "https://www.svgbackgrounds.com/apple-touch-icon.png",
+    "preview": "https://www.svgbackgrounds.com/img/svg-backgrounds-preview.png"
+  },
+  "lapa-ninja": {
+    "icon": "https://www.lapa.ninja/apple-touch-icon.png",
+    "preview": "https://cdn.lapa.ninja/assets/og-lapa/og-image.jpg"
+  },
+  "magic-ui": {
+    "icon": "https://magicui.design/favicon.ico",
+    "preview": "https://magicui.design/og"
+  },
+  "svelte": {
+    "icon": "https://svelte.dev/favicon.png",
+    "preview": "https://svelte.dev/images/twitter-thumbnail.jpg"
+  },
+  "coolors": {
+    "icon": "https://coolors.co/assets/img/favicon.png",
+    "preview": "https://coolors.co/assets/img/og_image.png"
+  },
+  "hyperui": {
+    "icon": "https://www.hyperui.dev/favicon.ico",
+    "preview": "https://hyperui.dev/_astro/og.BbsA6RH6.jpg"
+  },
+  "refero": {
+    "icon": "https://refero.design/apple-icon-114x114.png",
+    "preview": "https://refero.design/open-graph-5-1200x630.png"
+  },
+  "fontshare": {
+    "icon": "https://www.fontshare.com/static/favicon.png",
+    "preview": "https://www.fontshare.com/assets/images/share.f415a558.jpg"
+  },
+  "fontsource": {
+    "icon": "https://fontsource.org/apple-touch-icon.png",
+    "preview": "https://fontsource.org/og-image.png"
+  },
+  "hugeicons": {
+    "preview": "https://hugeicons.com/og_preview.png",
+    "icon": "https://hugeicons.com/favicon.ico?favicon.b96070e4.ico"
+  },
+  "p5": {
+    "icon": "https://p5js.org/favicon.ico",
+    "preview": "https://p5js.org/_astro/hero.Bs2hPNEZ.webp"
+  },
+  "daisyui": {
+    "icon": "https://img.daisyui.com/images/daisyui/daisyui-logo-180.png",
+    "preview": "https://img.daisyui.com/images/default.webp"
+  },
+  "theatre": {
+    "icon": "https://www.theatrejs.com/logo_square.png",
+    "preview": "https://www.theatrejs.com/images/op.jpg"
+  },
+  "one-page-love": {
+    "icon": "https://onepagelove.com/wp-content/themes/onepagelove/frontend/img/favicon/favicon-32x32.png",
+    "preview": "https://onepagelove.com/wp-content/uploads/opl-social-covers/9a7fb3cfd3600506c915228672eda5153de3000bd9e673f813164d5c64d347b3.jpg"
+  },
+  "haikei": {
+    "icon": "https://haikei.app/favicon.ico",
+    "preview": "https://haikei.app/haikei-cover.png"
+  },
+  "pixi": {
+    "icon": "https://pixijs.com/images/favicon.png",
+    "preview": "https://pixijs.com/images/ogimage.jpg"
+  },
+  "vue": {
+    "icon": "https://simpleicons.org/?q=vuedotjs",
+    "preview": "https://vuejs.org/",
+    "kind": "screenshot"
+  },
+  "realtime-colors": {
+    "icon": "https://www.realtimecolors.com/favicon.png",
+    "preview": "https://www.realtimecolors.com/preview.png"
+  },
+  "unocss": {
+    "icon": "https://simpleicons.org/?q=unocss",
+    "preview": "https://unocss.dev/og.png#1"
+  },
+  "aceternity": {
+    "icon": "https://ui.aceternity.com/apple-icon.png?2deb28af3ac52d4d",
+    "preview": "https://ui.aceternity.com/banner.png"
+  },
+  "konva": {
+    "icon": "https://simpleicons.org/?q=konva",
+    "preview": "https://konvajs.org/img/social.jpeg"
+  },
+  "babylon": {
+    "icon": "https://simpleicons.org/?q=babylondotjs",
+    "preview": "https://www.babylonjs.com/",
+    "kind": "screenshot"
+  },
+  "blender": {
+    "icon": "https://simpleicons.org/?q=blender",
+    "preview": "https://docs.blender.org/manual/en/latest/addons/scene_gltf2.html",
+    "kind": "screenshot"
+  },
+  "gltf": {
+    "icon": "https://simpleicons.org/?q=gltf",
+    "preview": "https://github.com/KhronosGroup/glTF#readme",
+    "kind": "screenshot"
+  },
+  "r3f": {
+    "icon": "https://simpleicons.org/?q=threedotjs",
+    "preview": "https://r3f.docs.pmnd.rs/getting-started/introduction",
+    "kind": "screenshot"
+  },
+  "sketchfab": {
+    "icon": "https://simpleicons.org/?q=sketchfab",
+    "preview": "https://sketchfab.com/developers/viewer/examples",
+    "kind": "screenshot"
+  },
+  "webgl": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API",
+    "kind": "screenshot"
+  },
+  "webgpu": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API",
+    "kind": "screenshot"
+  },
+  "commons": {
+    "icon": "https://commons.wikimedia.org/favicon.ico",
+    "preview": "https://commons.wikimedia.org/wiki/Main_Page",
+    "kind": "screenshot"
+  },
+  "openverse": {
+    "icon": "https://simpleicons.org/?q=openverse",
+    "preview": "https://github.com/WordPress/openverse#readme",
+    "kind": "screenshot"
+  },
+  "pexels": {
+    "icon": "https://simpleicons.org/?q=pexels",
+    "preview": "https://github.com/pexels/pexels-javascript#readme",
+    "kind": "screenshot"
+  },
+  "unsplash": {
+    "icon": "https://simpleicons.org/?q=unsplash",
+    "preview": "https://help.unsplash.com/en/articles/2612315-can-i-use-unsplash-images-for-personal-or-commercial-projects",
+    "kind": "screenshot"
+  },
+  "oklch": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklch",
+    "kind": "screenshot"
+  },
+  "21st-dev": {
+    "icon": "https://21st.dev/favicon.ico",
+    "preview": "https://21st.dev/opengraph-image.png"
+  },
+  "affect-ui": {
+    "icon": "https://www.affectui.com/favicon.ico",
+    "preview": "https://www.affectui.com/og.jpg?v=3"
+  },
+  "base-ui": {
+    "icon": "https://simpleicons.org/?q=baseui",
+    "preview": "https://base-ui.com/opengraph-image-j8qpfc.png?b1b9e0366e512854"
+  },
+  "bencho": {
+    "icon": "https://bencho.dev/favicon.ico",
+    "preview": "https://bencho.dev/share-cover-ring.png"
+  },
+  "chakra-ui": {
+    "icon": "https://simpleicons.org/?q=chakraui",
+    "preview": "https://chakra-ui.com/og-image.png"
+  },
+  "dialog": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog",
+    "kind": "screenshot"
+  },
+  "headless-ui": {
+    "icon": "https://simpleicons.org/?q=headlessui",
+    "preview": "https://headlessui.com/_next/static/media/social-card.46834755.jpg"
+  },
+  "mantine": {
+    "icon": "https://simpleicons.org/?q=mantine",
+    "preview": "https://raw.githubusercontent.com/mantinedev/mantine/master/.demo/social-preview.png"
+  },
+  "orbui": {
+    "icon": "https://orbui.dev/favicon.ico",
+    "preview": "https://orbui.dev/opengraph-image.png?opengraph-image.0l3x14iilk_re.png"
+  },
+  "originkit": {
+    "icon": "https://www.originkit.dev/favicon.ico",
+    "preview": "https://www.originkit.dev/og-image.png?v=4"
+  },
+  "oversight": {
+    "icon": "https://supply.madebyoversight.com/favicon.ico",
+    "preview": "https://supply.madebyoversight.com/opengraph-image.jpg?opengraph-image.1l52gdu766nhy.jpg"
+  },
+  "radix": {
+    "icon": "https://www.radix-ui.com/favicon.png",
+    "preview": "https://www.radix-ui.com/",
+    "kind": "screenshot"
+  },
+  "canvas": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+    "kind": "screenshot"
+  },
+  "d3": {
+    "icon": "https://d3js.org/logo.png",
+    "preview": "https://d3js.org/",
+    "kind": "screenshot"
+  },
+  "matter": {
+    "icon": "https://simpleicons.org/?q=matterdotjs",
+    "preview": "https://brm.io/matter-js/",
+    "kind": "screenshot"
+  },
+  "svg": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/SVG",
+    "kind": "screenshot"
+  },
+  "css": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+    "kind": "screenshot"
+  },
+  "css-modules": {
+    "icon": "https://simpleicons.org/?q=cssmodules",
+    "preview": "https://github.com/css-modules/css-modules#readme",
+    "kind": "screenshot"
+  },
+  "html": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+    "kind": "screenshot"
+  },
+  "nuxt": {
+    "icon": "https://simpleicons.org/?q=nuxt",
+    "preview": "https://nuxt.com/_og/d/c_Landing.takumi%2Cs_L8oSJhHqFZ27GSiA.jpeg"
+  },
+  "postcss": {
+    "icon": "https://simpleicons.org/?q=postcss",
+    "preview": "https://postcss.org/assets/og-BNZI3-Qu.jpg"
+  },
+  "responsive-images": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
+    "kind": "screenshot"
+  },
+  "typescript": {
+    "icon": "https://www.typescriptlang.org/favicon.ico",
+    "preview": "https://www.typescriptlang.org/",
+    "kind": "screenshot"
+  },
+  "vanilla-extract": {
+    "icon": "https://simpleicons.org/?q=vanillaextract",
+    "preview": "https://vanilla-extract.style/og-image.png"
+  },
+  "iconify": {
+    "icon": "https://simpleicons.org/?q=iconify",
+    "preview": "https://iconify.design/assets/og/iconify.png"
+  },
+  "neaticons": {
+    "icon": "https://neaticons.com/favicon.ico",
+    "preview": "https://neaticons.com/opengraph-image.png?opengraph-image.0o88ufb-9ttx9.png"
+  },
+  "simple-icons": {
+    "icon": "https://simpleicons.org/?q=simpleicons",
+    "preview": "https://simpleicons.org/og.png"
+  },
+  "awwwards": {
+    "icon": "https://simpleicons.org/?q=awwwards",
+    "preview": "https://assets.awwwards.com/assets/images/pages/about-certificates/awwwards.jpg",
+    "kind": "social"
+  },
+  "behance": {
+    "icon": "https://simpleicons.org/?q=behance",
+    "preview": "https://blog.adobe.com/en/publish/2021/10/26/media_1b058fedb69f7db594acb9521b16327decfaaa0fd.png?width=1200&format=pjpg&optimize=medium",
+    "kind": "social"
+  },
+  "css-design-awards": {
+    "icon": "https://simpleicons.org/?q=cssdesignawards",
+    "preview": "https://www.cssdesignawards.com/",
+    "kind": "screenshot"
+  },
+  "designbookmark": {
+    "icon": "https://designbookmark.com/favicon.ico",
+    "preview": "https://designbookmark.com/opengraph-image.png?opengraph-image.24xbbcv7nq2a0.png"
+  },
+  "dribbble": {
+    "icon": "https://simpleicons.org/?q=dribbble",
+    "preview": "https://developer.dribbble.com/",
+    "kind": "screenshot"
+  },
+  "fwa": {
+    "icon": "https://thefwa.com/favicon.ico",
+    "preview": "https://thefwa.com/og-default.png"
+  },
+  "landingfolio": {
+    "icon": "https://www.landingfolio.com/favicon.ico",
+    "preview": "https://landingfolio.com/og-home.jpg"
+  },
+  "navbar-gallery": {
+    "icon": "https://www.navbar.gallery/favicon.ico",
+    "preview": "https://cdn.navbar.gallery/legacy/3c73aa94-ogimage-2.webp"
+  },
+  "site-of-sites": {
+    "icon": "https://www.siteofsites.co/favicon.ico",
+    "preview": "https://static.wixstatic.com/media/b58e39_a4a9f04a13324bd2ab2c17ef600e5546%7Emv2.png/v1/fit/w_2500,h_1330,al_c/b58e39_a4a9f04a13324bd2ab2c17ef600e5546%7Emv2.png"
+  },
+  "embla": {
+    "icon": "https://www.embla-carousel.com/favicon.ico",
+    "preview": "https://www.embla-carousel.com/",
+    "kind": "screenshot"
+  },
+  "intersection": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API",
+    "kind": "screenshot"
+  },
+  "react-spring": {
+    "icon": "https://simpleicons.org/?q=react",
+    "preview": "https://www.react-spring.dev/",
+    "kind": "screenshot"
+  },
+  "reduced-motion": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion",
+    "kind": "screenshot"
+  },
+  "scroll-driven": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations",
+    "kind": "screenshot"
+  },
+  "scroll-snap": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll_snap",
+    "kind": "screenshot"
+  },
+  "swiper": {
+    "icon": "https://simpleicons.org/?q=swiper",
+    "preview": "https://swiperjs.com/images/share-banner.jpg"
+  },
+  "view-transitions": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API",
+    "kind": "screenshot"
+  },
+  "waapi": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API",
+    "kind": "screenshot"
+  },
+  "biome": {
+    "icon": "https://simpleicons.org/?q=biome",
+    "preview": "https://biomejs.dev/img/og.png?v=2"
+  },
+  "eslint": {
+    "icon": "https://simpleicons.org/?q=eslint",
+    "preview": "https://eslint.org/",
+    "kind": "screenshot"
+  },
+  "lighthouse": {
+    "icon": "https://simpleicons.org/?q=lighthouse",
+    "preview": "https://developer.chrome.com/docs/lighthouse/",
+    "kind": "screenshot"
+  },
+  "mdn": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web",
+    "kind": "screenshot"
+  },
+  "pagespeed": {
+    "icon": "https://simpleicons.org/?q=pagespeedinsights",
+    "preview": "https://pagespeed.web.dev/",
+    "kind": "screenshot"
+  },
+  "prettier": {
+    "icon": "https://simpleicons.org/?q=prettier",
+    "preview": "https://prettier.io/",
+    "kind": "screenshot"
+  },
+  "testing-library": {
+    "icon": "https://simpleicons.org/?q=testinglibrary",
+    "preview": "https://testing-library.com/docs/",
+    "kind": "screenshot"
+  },
+  "vitest": {
+    "icon": "https://vitest.dev/favicon.ico",
+    "preview": "https://vitest.dev/og.jpg"
+  },
+  "google-fonts": {
+    "icon": "https://simpleicons.org/?q=googlefonts",
+    "preview": "https://www.gstatic.com/images/icons/material/apps/fonts/1x/catalog/v5/opengraph_color.png",
+    "kind": "social"
+  },
+  "open-foundry": {
+    "icon": "https://open-foundry.com/favicon.ico",
+    "preview": "https://open-foundry.com/",
+    "kind": "screenshot"
+  },
+  "variable-fonts": {
+    "icon": "https://developer.mozilla.org/favicon.ico",
+    "preview": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/Variable_fonts",
+    "kind": "screenshot"
+  },
+  "echarts": {
+    "icon": "https://simpleicons.org/?q=apacheecharts",
+    "preview": "https://echarts.apache.org/en/index.html",
+    "kind": "screenshot"
+  },
+  "nivo": {
+    "icon": "https://nivo.rocks/favicon.ico",
+    "preview": "https://nivo.rocks/static/01da9e2cb279ff984065284dfe0c1e9a/2b65e/home.png"
+  },
+  "visx": {
+    "icon": "https://simpleicons.org/?q=visx",
+    "preview": "https://raw.githubusercontent.com/airbnb/visx/master/assets/x-hero.png",
+    "kind": "social"
+  },
+  "angular": {
+    "icon": "https://simpleicons.org/?q=angular",
+    "preview": "https://angular.dev/assets/images/ng-image.jpg"
+  },
+  "solid": {
+    "icon": "https://simpleicons.org/?q=solid",
+    "preview": "https://www.solidjs.com/og/home.png"
+  },
+  "qwik": {
+    "icon": "https://simpleicons.org/?q=qwik",
+    "preview": "https://qwik.dev/logos/social-card.jpg"
+  },
+  "remix": {
+    "icon": "https://simpleicons.org/?q=remix",
+    "preview": "https://remix.run/marketing/remix-run-share-thumbnail.jpg"
+  },
+  "bootstrap": {
+    "icon": "https://simpleicons.org/?q=bootstrap",
+    "preview": "https://getbootstrap.com/docs/6.0/assets/brand/bootstrap-social.png"
+  },
+  "sass": {
+    "icon": "https://simpleicons.org/?q=sass",
+    "preview": "https://sass-lang.com/",
+    "kind": "screenshot"
+  },
+  "scrollreveal": {
+    "icon": "https://simpleicons.org/?q=scrollreveal",
+    "preview": "https://scrollrevealjs.org/",
+    "kind": "screenshot"
+  },
+  "penpot": {
+    "icon": "https://simpleicons.org/?q=penpot",
+    "preview": "https://site-assets.plasmic.app/bd5cdab7f749bba987c8de1f2cbdff60.webp"
+  },
+  "stackblitz": {
+    "icon": "https://simpleicons.org/?q=stackblitz",
+    "preview": "https://stackblitz.com/",
+    "kind": "screenshot"
+  },
+  "codesandbox": {
+    "icon": "https://simpleicons.org/?q=codesandbox",
+    "preview": "https://codesandbox.io/",
+    "kind": "screenshot"
+  },
+  "zod": {
+    "icon": "https://simpleicons.org/?q=zod",
+    "preview": "https://zod.dev/og.png?title=Intro&description=Introduction%20to%20Zod%20-%20TypeScript-first%20schema%20validation%20library%20with%20static%20type%20inference&path=zod.dev"
+  },
+  "search-console": {
+    "icon": "https://simpleicons.org/?q=googlesearchconsole",
+    "preview": "https://search.google.com/search-console/about",
+    "kind": "screenshot"
+  },
+  "ambientcg": {
+    "preview": "https://ambientcg.com/api/metaimage-list",
+    "icon": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/icon/apple-touch-icon.png"
+  },
+  "poly-haven": {
+    "preview": "https://cdn.polyhaven.com/site_images/home/window_rend.jpg?width=630&quality=95&v=61684774",
+    "icon": "https://polyhaven.com/apple-touch-icon.png"
+  },
+  "three-journey": {
+    "preview": "https://threejs-journey.com/assets/social/share-image.png?cb=b",
+    "icon": "https://threejs-journey.com/assets/favicons/apple-touch-icon.png"
+  },
+  "webgl-fundamentals": {
+    "preview": "https://webglfundamentals.org/webgl/lessons/resources/webglfundamentals.jpg",
+    "icon": "https://webglfundamentals.org/webgl/lessons/resources/webglfundamentals-icon.png"
+  },
+  "horizonx": {
+    "preview": "https://horizonx.so/static/media/og-default-v6.jpg",
+    "icon": "https://horizonx.so/static/media/favicon-180.png?v=hx10"
+  },
+  "ideogram": {
+    "preview": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg",
+    "icon": "https://ideogram.ai/favicon.ico?v=new-brand-20261020"
+  },
+  "lummi": {
+    "preview": "https://api.lummi.ai/api/og/home",
+    "icon": "https://www.lummi.ai/apple-icon.png?ecde11f55b11e587"
+  },
+  "whirrls": {
+    "preview": "https://framerusercontent.com/assets/c0a81oGYvzHZ8hxJbo8CM28PAp4.png",
+    "icon": "https://framerusercontent.com/images/u2P3olZXMSMjpcX60yFsXuxiFM.png"
+  },
+  "backgrounds": {
+    "preview": "https://backgrounds.supply/home/og-2026-11.jpg",
+    "icon": "https://backgrounds.supply/apple-icon.png?apple-icon.3lo5s9d01h4uu.png"
+  },
+  "color-hunt": {
+    "preview": "https://colorhunt.co/img/color-hunt-og.png",
+    "icon": "https://colorhunt.co/img/color-hunt-icon-ios.png"
+  },
+  "css-doodle": {
+    "preview": "https://css-doodle.com/css-doodle-og.png",
+    "icon": "https://css-doodle.com/apple-touch-icon.png"
+  },
+  "css-gradient": {
+    "preview": "https://cssgradient.imgix.net/2bJFIYjQAMqSz44evG5Pel/f973f26f3b70726a8e1aed05da781625/css-gradient.png",
+    "icon": "https://cssgradient.io/apple-icon.png?d16ad86f908a69b7"
+  },
+  "happy-hues": {
+    "preview": "https://cdn.prod.website-files.com/5dd40aa8049df8748c72d0ee/5ddd471cbe5e6601554a2a4d_happy-hues.jpeg",
+    "icon": "https://cdn.prod.website-files.com/5dd40aa8049df8748c72d0ee/5dd9b92056a2d6ed5e537c61_happy-hues-apple-icon.png"
+  },
+  "pattern-monster": {
+    "preview": "https://pattern.monster/images/TwitterBG.png",
+    "icon": "https://pattern.monster/favicon.png"
+  },
+  "transparent-textures": {
+    "icon": "https://www.transparenttextures.com/favicon.png",
+    "preview": "https://www.transparenttextures.com/",
+    "kind": "screenshot"
+  },
+  "animate-ui": {
+    "preview": "https://animate-ui.com/og-image.png?v=2",
+    "icon": "https://animate-ui.com/apple-touch-icon.png"
+  },
+  "ark-ui": {
+    "preview": "https://ark-ui.com/og-image.png",
+    "icon": "https://ark-ui.com/apple-icon.png?776ad6aa09920de2"
+  },
+  "awesmos": {
+    "preview": "https://awesmos.com/awesmos-social.jpg",
+    "icon": "https://awesmos.com/apple-touch-icon.png"
+  },
+  "boardui": {
+    "preview": "https://www.boardui.com/og_image.png?v=2",
+    "icon": "https://www.boardui.com/apple-icon.png?apple-icon.2erihqgywh-7h.png"
+  },
+  "cult-ui": {
+    "preview": "https://www.cult-ui.com/og",
+    "icon": "https://www.cult-ui.com/apple-touch-icon.png"
+  },
+  "material-ui": {
+    "preview": "https://mui.com/static/social-previews/materialui-preview.jpg",
+    "icon": "https://mui.com/static/apple-touch-icon.png"
+  },
+  "modulify": {
+    "preview": "https://modulify.ai/og.png",
+    "icon": "https://modulify.ai/apple-touch-icon.png"
+  },
+  "motion-primitives": {
+    "icon": "https://motion-primitives.com/icon.ico?71bbcdb60d31e7d3",
+    "preview": "https://motion-primitives.com/",
+    "kind": "screenshot"
+  },
+  "origin-ui": {
+    "preview": "https://coss.com/ui/opengraph-image.png?opengraph-image.1ugkjktwqlc9_.png",
+    "icon": "https://coss.com/ui/favicon.ico?favicon.0zdn-ua_ugtmj.ico"
+  },
+  "preline": {
+    "preview": "https://preline.co/assets/img/og-image.png",
+    "icon": "https://preline.co/favicon.ico"
+  },
+  "react-aria": {
+    "preview": "https://react-aria.adobe.com/server/ReactAriaOpenGraph.c58014f0.webp",
+    "icon": "https://react-aria.adobe.com/server/react-aria-favicon.0d52b4c6.svg"
+  },
+  "ui-layouts": {
+    "preview": "https://www.ui-layouts.com/og.jpg",
+    "icon": "https://www.ui-layouts.com/apple-touch-icon.png"
+  },
+  "uiverse": {
+    "preview": "https://imagedelivery.net/KMb5EadhEKC1gAE0LkjL1g/c802e23e-4d13-44ef-a2fe-46c467571900/public",
+    "icon": "https://uiverse.io/apple-touch-icon.png"
+  },
+  "ascii-magic": {
+    "preview": "https://www.ascii-magic.com/og.jpg",
+    "icon": "https://www.ascii-magic.com/favicon.svg"
+  },
+  "dotforge": {
+    "preview": "https://dotforge.vercel.app/og-image.png?v=2",
+    "icon": "https://dotforge.vercel.app/"
+  },
+  "hydra": {
+    "preview": "https://hydra.ojack.xyz/images/hydra-landing.png",
+    "icon": "https://hydra.ojack.xyz/docs/favicon.png"
+  },
+  "paper": {
+    "icon": "https://paperjs.org/assets/favicon.ico",
+    "preview": "https://paperjs.org/",
+    "kind": "screenshot"
+  },
+  "rapier": {
+    "icon": "https://rapier.rs/img/favicon.png",
+    "preview": "https://rapier.rs/",
+    "kind": "screenshot"
+  },
+  "rough": {
+    "preview": "https://roughjs.com/images/social.png",
+    "icon": "https://roughjs.com/images/fav.png"
+  },
+  "sdf": {
+    "icon": "https://iquilezles.org/favicon.png",
+    "preview": "https://iquilezles.org/articles/distfunctions2d/",
+    "kind": "screenshot"
+  },
+  "readymag": {
+    "preview": "https://c-p.rmcdn.net/50dad5df6b52d70000000006/Image-225a879c-f8dd-4155-a14b-e0b0e4f1c5e7.jpg",
+    "icon": "https://readymag.com/dist/img/favicons/apple-touch-icon-114x114-precomposed.png"
+  },
+  "bootstrap-icons": {
+    "preview": "https://icons.getbootstrap.com/assets/img/bootstrap-icons-social.png",
+    "icon": "https://icons.getbootstrap.com/assets/img/favicons/apple-touch-icon.png"
+  },
+  "iconly": {
+    "preview": "https://iconly.design/og.jpg",
+    "icon": "https://iconly.design/apple-touch-icon.png"
+  },
+  "isocons": {
+    "preview": "https://isocons.app/og.jpg",
+    "icon": "https://isocons.app/apple-touch-icon-dark.png"
+  },
+  "open-doodles": {
+    "preview": "https://cdn.prod.website-files.com/5d5d5904f8a21bfe5ff69367/5da4cb5454976755fcac7930_seo-doodles.jpg",
+    "icon": "https://cdn.prod.website-files.com/5d5d5904f8a21bfe5ff69367/5da4e9a054896ed6d830e869_icon-32w.png"
+  },
+  "radix-icons": {
+    "preview": "https://www.radix-ui.com/icons/opengraph-image.png?opengraph-image.3ksnf9bqqwt8y.png",
+    "icon": "https://www.radix-ui.com/favicon.png"
+  },
+  "storyset": {
+    "icon": "https://storyset.com/apple-touch-icon.png",
+    "preview": "https://storyset.com/",
+    "kind": "screenshot"
+  },
+  "svg-repo": {
+    "preview": "https://www.svgrepo.com/social.png",
+    "icon": "https://www.svgrepo.com/apple-touch-icon.png"
+  },
+  "tabler": {
+    "preview": "https://tabler.io/icons/opengraph-image-1v9qf3.png?opengraph-image.29_80an5dvt7r.png",
+    "icon": "https://tabler.io/favicon.ico?favicon.1wwitlnk8ws_k.ico"
+  },
+  "undraw": {
+    "preview": "https://cdn.undraw.co/static/ud24ogimage.png",
+    "icon": "https://undraw.co/apple-touch-icon.png"
+  },
+  "cta-gallery": {
+    "preview": "https://framerusercontent.com/images/yXhxFS3RMgsD2U3vLGvsjBaE4Q.jpg",
+    "icon": "https://framerusercontent.com/images/Ch27BmKkG8ts2y37A6yAuyRdiw.png"
+  },
+  "designspiration": {
+    "preview": "https://s.dspncdn.com/a1/webapp/img/content/meta/default_meta_display.jpg",
+    "icon": "https://s.dspncdn.com/a1/webapp/img/favicons/apple-touch-icon-144x144.png"
+  },
+  "framer-gallery": {
+    "preview": "https://www.framer.com/creators/seo/community-og.jpg",
+    "icon": "https://www.framer.com/creators/seo/community-install-ios-180.png"
+  },
+  "inspora": {
+    "preview": "https://www.inspora.design/brand/inspora-og.png",
+    "icon": "https://www.inspora.design/brand/inspora-og.png"
+  },
+  "motion-in-design": {
+    "preview": "https://www.motionin.design/assets/og/motion-og.jpg",
+    "icon": "https://motionin.design/motion-favicon.png"
+  },
+  "recent-design": {
+    "preview": "https://recent.design/og.png",
+    "icon": "https://recent.design/favicon.svg"
+  },
+  "savee": {
+    "preview": "https://m.savee-cdn.com/img/new-home/og-image.jpg?1797724371492",
+    "icon": "https://st.savee-cdn.com/favicons/apple-icon-114x114.png"
+  },
+  "vibrant": {
+    "preview": "https://vibrant.design/banner.jpg",
+    "icon": "https://vibrant.design/apple-touch-icon.png"
+  },
+  "autoanimate": {
+    "preview": "https://cdn.formk.it/web-assets/auto-animate-og.png",
+    "icon": "https://auto-animate.formkit.com/assets/favicon-vrVmGPPs.png"
+  },
+  "dialkit": {
+    "preview": "https://dialkit.dev/og.png",
+    "icon": "https://www.dialkit.dev/favicon.ico?favicon.3gtz3-2jelvj0.ico"
+  },
+  "transitions": {
+    "preview": "https://transitions.dev/assets/og-main.jpg",
+    "icon": "https://transitions.dev/assets/favicon-darkmode.png?v=4"
+  },
+  "tweenjs": {
+    "icon": "https://createjs.com/assets/favicons/apple-touch-icon-114x114.png",
+    "preview": "https://createjs.com/tweenjs",
+    "kind": "screenshot"
+  },
+  "playwright": {
+    "preview": "https://repository-images.githubusercontent.com/221981891/8c5c6942-c91f-4df1-825f-4cf474056bd7",
+    "icon": "https://playwright.dev/img/playwright-logo.ico"
+  },
+  "web-dev": {
+    "preview": "https://web.dev/images/social-wide.jpg",
+    "icon": "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/web/images/favicon.png"
+  },
+  "adobe-fonts": {
+    "preview": "https://fonts.adobe.com/adobe-fonts-social.jpg",
+    "icon": "https://afwebcdn.fonts.adobe.com/assets/apple-touch-icon-6bb8816ebcdf01e54fa23f0cff07714f8296cd5d31ce185fdc3c1d643a253670.png"
+  },
+  "modern-font-stacks": {
+    "preview": "https://modernfontstacks.com/img/og-modernfontstacks.png",
+    "icon": "https://modernfontstacks.com/favicon.png"
+  },
+  "typescale": {
+    "preview": "https://typescale.com/wp-content/uploads/2023/11/og-image.png",
+    "icon": "https://typescale.com/wp-content/themes/typescale/favicon/favicon-32x32.png?ver=1.2.49"
+  },
+  "evil-charts": {
+    "preview": "https://evilcharts.com/og/og-image.png",
+    "icon": "https://evilcharts.com/web/favicon.svg"
+  },
+  "tremor": {
+    "preview": "https://tremor.so/opengraph-image.png?f5bbf8e00be369e2",
+    "icon": "https://www.tremor.so/favicon.ico"
+  },
+  "panda-css": {
+    "preview": "https://panda-css.com/og?title=Panda+CSS+-+Build+modern+websites+using+build+time+and+type-safe+CSS-in-JS&description=Build+modern+websites+using+build+time+and+type-safe+CSS-in-JS",
+    "icon": "https://panda-css.com/apple-touch-icon.png"
+  },
+  "model-viewer": {
+    "icon": "https://modelviewer.dev/assets/favicon.png",
+    "preview": "https://modelviewer.dev/",
+    "kind": "screenshot"
+  },
+  "caniuse": {
+    "icon": "https://caniuse.com/img/favicon-128.png",
+    "preview": "https://caniuse.com/",
+    "kind": "screenshot"
+  },
+  "bundlephobia": {
+    "icon": "https://bundlephobia.com/android-chrome-256x256.png",
+    "preview": "https://github.com/pastelsky/bundlephobia#readme",
+    "kind": "screenshot"
+  },
+  "fusejs": {
+    "icon": "https://www.fusejs.io/assets/img/logo.png",
+    "preview": "https://www.fusejs.io/",
+    "kind": "screenshot"
+  },
+  "schema-org": {
+    "icon": "https://schema.org/docs/favicon.ico",
+    "preview": "https://schema.org/",
+    "kind": "screenshot"
+  },
+  "gsap-scrolltrigger": {
+    "icon": "https://gsap.com/apple-touch-icon.png",
+    "preview": "https://gsap.com/docs/v3/Plugins/ScrollTrigger/",
+    "kind": "screenshot"
+  },
+  "drei": {
+    "icon": "https://drei.docs.pmnd.rs/favicon.ico",
+    "preview": "https://github.com/pmndrs/drei#readme",
+    "kind": "screenshot"
+  },
+  "hover": {
+    "icon": "https://www.hover.dev/favicon.ico",
+    "preview": "https://www.hover.dev/",
+    "kind": "screenshot"
+  },
+  "fabric": {
+    "icon": "https://www.fabricjs.com/favicon.ico",
+    "preview": "https://www.fabricjs.com/docs/",
+    "kind": "screenshot"
+  },
+  "sveltekit": {
+    "preview": "https://svelte.dev/docs/kit/introduction/card.png",
+    "icon": "https://svelte.dev/favicon.png"
+  },
+  "remix-icon": {
+    "icon": "https://remixicon.com/favicon.ico",
+    "preview": "https://remixicon.com/",
+    "kind": "screenshot"
+  },
+  "scrolltide": {
+    "preview": "https://www.scrolltide.co/og/home-v2.jpg",
+    "icon": "https://www.scrolltide.co/apple-icon.png?apple-icon.13lqs_1v70q0y.png"
+  },
+  "wave": {
+    "icon": "https://wave.webaim.org/favicon.ico",
+    "preview": "https://wave.webaim.org/",
+    "kind": "screenshot"
+  },
+  "jitter": {
+    "preview": "https://jitter.video/assets/homepage-2026-DXrOP74Y.png",
+    "icon": "https://jitter.video/favicon-32x32.png?v=21d28f330028d89e8d5b84bbf64c7c6a"
+  },
+  "toolcraft": {
+    "preview": "https://toolcraft.sh/social-previews/og-toolcraft-v2.jpg",
+    "icon": "https://toolcraft.sh/favicon/toolcraft-favicon-ea3deab0-144x144.png"
+  },
+  "book-of-shaders": {
+    "icon": "https://thebookofshaders.com/favicon.gif",
+    "preview": "https://thebookofshaders.com/",
+    "kind": "screenshot"
+  },
+  "draco": {
+    "icon": "https://google.github.io/draco/artwork/favicon/apple-icon-180x180.png",
+    "preview": "https://google.github.io/draco/",
+    "kind": "screenshot"
+  },
+  "glsl": {
+    "icon": "https://www.khronos.org/assets/uploads/apis/OpenGL-Square.png",
+    "preview": "https://github.com/KhronosGroup/GLSL#readme",
+    "kind": "screenshot"
+  },
+  "ktx2": {
+    "icon": "https://www.khronos.org/assets/uploads/apis/KTX-Square.png",
+    "preview": "https://github.com/KhronosGroup/KTX-Specification#readme",
+    "kind": "screenshot"
+  },
+  "lume": {
+    "icon": "https://lume.io/images/logo-icon.svg",
+    "preview": "https://lume.io/images/LUME5.png",
+    "kind": "social"
+  },
+  "meshy": {
+    "icon": "https://www.meshy.ai/favicon.ico",
+    "preview": "https://docs.meshy.ai/en/api/quick-start",
+    "kind": "screenshot"
+  },
+  "ogl": {
+    "icon": "https://raw.githubusercontent.com/oframe/ogl/master/examples/assets/ogl.png",
+    "preview": "https://repository-images.githubusercontent.com/134879852/56907680-6dbf-11e9-96f5-46b8a7c6ac8a",
+    "kind": "social"
+  },
+  "react-postprocessing": {
+    "icon": "https://react-postprocessing.docs.pmnd.rs/favicon.ico",
+    "preview": "https://github.com/pmndrs/react-postprocessing#readme",
+    "kind": "screenshot"
+  },
+  "tsl": {
+    "icon": "https://simpleicons.org/?q=threedotjs",
+    "preview": "https://github.com/mrdoob/three.js/wiki/Three.js-Shading-Language",
+    "kind": "screenshot"
+  },
+  "wgsl": {
+    "icon": "https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-180.png",
+    "preview": "https://www.w3.org/TR/WGSL/",
+    "kind": "screenshot"
+  },
+  "color-js": {
+    "icon": "https://colorjs.io/logo.svg",
+    "preview": "https://colorjs.io/",
+    "kind": "screenshot"
+  },
+  "hero-patterns": {
+    "icon": "https://raw.githubusercontent.com/sschoger/hero-patterns/HEAD/img/hp-logo.svg",
+    "preview": "https://heropatterns.com/",
+    "kind": "screenshot"
+  },
+  "flowbite": {
+    "icon": "https://raw.githubusercontent.com/themesberg/flowbite/HEAD/static/images/logo.svg",
+    "preview": "https://repository-images.githubusercontent.com/390399065/d5cadbe9-84f4-4335-b1ed-baca939bfa6a",
+    "kind": "social"
+  },
+  "park-ui": {
+    "icon": "https://raw.githubusercontent.com/cschroeter/park-ui/HEAD/website/src/app/icon.svg",
+    "preview": "https://github.com/chakra-ui/park-ui#readme",
+    "kind": "screenshot"
+  },
+  "react-rapier": {
+    "icon": "https://avatars.githubusercontent.com/u/45790596?s=200&v=4",
+    "preview": "https://github.com/pmndrs/react-three-rapier#readme",
+    "kind": "screenshot"
+  },
+  "regl": {
+    "icon": "https://avatars.githubusercontent.com/u/21343594?s=200&v=4",
+    "preview": "https://regl-project.github.io/regl/",
+    "kind": "screenshot"
+  },
+  "tsparticles": {
+    "icon": "https://particles.js.org/tsParticles-64.png",
+    "preview": "https://particles.js.org/images/banner3.png",
+    "kind": "social"
+  },
+  "two-js": {
+    "icon": "https://two.js.org/images/favicon.gif",
+    "preview": "https://two.js.org/",
+    "kind": "screenshot"
+  },
+  "material-symbols": {
+    "icon": "https://simpleicons.org/?q=materialdesign",
+    "preview": "https://developers.google.com/fonts/docs/material_symbols",
+    "kind": "screenshot"
+  },
+  "httpster": {
+    "icon": "https://httpster.net/assets/public/favicon.ZJLjcd.svg",
+    "preview": "https://httpster.net/",
+    "kind": "screenshot"
+  },
+  "made-in-webflow": {
+    "icon": "https://d3e54v103j8qbb.cloudfront.net/static/favicon_default.b10796b955.png",
+    "preview": "https://cdn.prod.website-files.com/6a6cb5445f10599c36ffaad7/6a71d1ca2a84e07274d5d504_sticky-cards-3d-css-1440x960.jpg",
+    "kind": "social"
+  },
+  "siteinspire": {
+    "icon": "https://www.siteinspire.com/",
+    "preview": "https://www.siteinspire.com/",
+    "kind": "screenshot"
+  },
+  "lottie": {
+    "icon": "https://github.com/user-attachments/assets/bddb8715-bbab-49a0-8c35-59b39539ecdd",
+    "preview": "https://lottie.airbnb.tech/#/",
+    "kind": "screenshot"
+  },
+  "ola": {
+    "preview": "https://repository-images.githubusercontent.com/186016586/02bb4280-7687-11e9-8890-e447d35604f8",
+    "kind": "social"
+  },
+  "popmotion": {
+    "icon": "https://raw.githubusercontent.com/Popmotion/popmotion/HEAD/packages/site/public/images/favicon.png",
+    "preview": "https://github.com/Popmotion/popmotion#readme",
+    "kind": "screenshot"
+  },
+  "split-type": {
+    "preview": "https://github.com/lukePeavey/SplitType#readme",
+    "kind": "screenshot"
+  },
+  "apg": {
+    "icon": "https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-180.png",
+    "preview": "https://www.w3.org/WAI/ARIA/apg/patterns/",
+    "kind": "screenshot"
+  },
+  "axe": {
+    "icon": "https://www.deque.com/wp-content/uploads/2025/10/favicon.svg",
+    "preview": "https://www.deque.com/axe/",
+    "kind": "screenshot"
+  },
+  "devtools": {
+    "icon": "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/chrome/images/touchicon-180.png",
+    "preview": "https://developer.chrome.com/docs/devtools/",
+    "kind": "screenshot"
+  },
+  "seo": {
+    "icon": "https://developers.google.com/static/search/images/google-search-central-logo.svg",
+    "preview": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+    "kind": "screenshot"
+  },
+  "wcag": {
+    "icon": "https://www.w3.org/assets/logos/w3c-2025/favicons/favicon-180.png",
+    "preview": "https://www.w3.org/TR/WCAG22/",
+    "kind": "screenshot"
+  },
+  "typographica": {
+    "icon": "https://typographica.org/wp-content/uploads/2016/02/cropped-typo-logo-tissi-stripes-redear-1-192x192.png",
+    "preview": "https://typographica.org/",
+    "kind": "screenshot"
+  },
+  "plot": {
+    "icon": "https://raw.githubusercontent.com/observablehq/plot/HEAD/docs/public/plot.svg",
+    "preview": "https://observablehq.github.io/plot/",
+    "kind": "screenshot"
+  },
+  "recharts": {
+    "icon": "https://recharts.github.io/logo.svg",
+    "preview": "https://recharts.github.io/",
+    "kind": "screenshot"
+  },
+  "aos": {
+    "icon": "https://michalsnik.github.io/aos/",
+    "preview": "https://michalsnik.github.io/aos/",
+    "kind": "screenshot"
+  },
+  "codepen": {
+    "icon": "https://blog.codepen.io/wp-content/themes/codepen-5/images/favicon/logo-pin.svg",
+    "preview": "https://blog.codepen.io/docs/",
+    "kind": "screenshot"
+  },
+  "rich-results": {
+    "icon": "https://www.gstatic.com/search-console/scfe/favicon_128-285675eb17c90afa0fe2fbe32dd956bf.png",
+    "preview": "https://search.google.com/test/rich-results",
+    "kind": "screenshot"
+  },
+  "screaming-frog": {
+    "icon": "https://avatars.githubusercontent.com/u/845549?s=200&v=4",
+    "preview": "https://i.ytimg.com/vi/RJ9MUYQpd60/maxresdefault.jpg",
+    "kind": "screenshot",
+    "previewSource": "https://www.youtube.com/watch?v=RJ9MUYQpd60",
+    "previewNote": "Screaming Frog’s own February 2025 product overview. The screenshot shows version 19.4."
+  },
+  "gifenc": {
+    "preview": "https://github.com/mattdesl/gifenc#readme",
+    "kind": "screenshot"
+  },
+  "midjourney": {
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/2/24/Midjourney_Emblem.svg",
+    "preview": "https://docs.midjourney.com/hc/article_attachments/51032660757773",
+    "kind": "screenshot"
+  },
+  "shadertoy": {
+    "icon": "https://www.shadertoy.com/img/favicon.ico",
+    "iconArchive": "https://raw.githubusercontent.com/xoftware/xoftware.github.io/master/htde.org/global/index.html",
+    "iconNote": "Historic 16 px site favicon archived in a public bookmark. Current brand mark unconfirmed.",
+    "preview": "https://ars.electronica.art/starts-prize/files/2018/06/shadertoy.jpg",
+    "kind": "screenshot",
+    "previewSource": "https://ars.electronica.art/starts-prize/en/shadertoy/",
+    "previewNote": "Historical screenshot from the S+T+ARTS Prize 2018 entry by Pol Jeremias Vila and Iñigo Quilez / Beautypi, published by Ars Electronica."
+  },
+  "webpagetest": {
+    "icon": "https://raw.githubusercontent.com/catchpoint/WebPageTest/HEAD/www/assets/images/favicon/android-chrome-192x192.png",
+    "preview": "https://github.com/catchpoint/WebPageTest#readme",
+    "kind": "screenshot"
+  },
+  "preact": {
+    "icon": "https://preactjs.com/app-icon.png",
+    "preview": "https://preactjs.com/",
+    "kind": "screenshot"
+  },
+  "react-router": {
+    "icon": "https://reactrouter.com/favicon-light.png",
+    "preview": "https://reactrouter.com/",
+    "kind": "screenshot"
+  },
+  "heroui": {
+    "icon": "https://heroui.com/favicon.svg",
+    "preview": "https://heroui.com/images/share-card.jpg",
+    "kind": "social"
+  },
+  "ant-design": {
+    "icon": "https://gw.alipayobjects.com/zos/rmsportal/rlpTLlbMzTNYuZGGCVYM.png",
+    "preview": "https://ant.design/docs/react/introduce",
+    "kind": "screenshot"
+  },
+  "lottiefiles": {
+    "icon": "https://lottiefiles.com/icons/apple-touch-icon.png",
+    "preview": "https://stp-v4-cdn.lottiefiles.com/ogimage_Homepage_b5840ac00c.png",
+    "kind": "social"
+  },
+  "barba": {
+    "icon": "https://barba.js.org/favicons/apple-touch-icon.png?rev=1",
+    "preview": "https://barba.js.org/",
+    "kind": "screenshot"
+  },
+  "swup": {
+    "icon": "https://swup.js.org/assets/images/icon.png",
+    "preview": "https://swup.js.org/",
+    "kind": "screenshot"
+  },
+  "curtains": {
+    "icon": "https://www.curtainsjs.com/images/favicons/apple-touch-icon.png",
+    "preview": "https://www.curtainsjs.com/images/curtains-js-logo.jpg",
+    "kind": "social"
+  },
+  "postprocessing": {
+    "icon": "https://avatars.githubusercontent.com/u/45790596?s=200&v=4",
+    "preview": "https://github.com/pmndrs/postprocessing",
+    "kind": "screenshot"
+  },
+  "tanstack-query": {
+    "icon": "https://tanstack.com/apple-touch-icon.png",
+    "preview": "https://tanstack.com/api/og/query.png?v=2",
+    "kind": "social"
+  },
+  "tanstack-table": {
+    "icon": "https://tanstack.com/apple-touch-icon.png",
+    "preview": "https://tanstack.com/api/og/table.png?v=2",
+    "kind": "social"
+  },
+  "zustand": {
+    "icon": "https://zustand.docs.pmnd.rs/favicon.ico",
+    "preview": "https://zustand.docs.pmnd.rs/",
+    "kind": "screenshot"
+  },
+  "react-hook-form": {
+    "icon": "https://react-hook-form.com/images/logo/react-hook-form-logo-only.png",
+    "preview": "https://react-hook-form.com/images/react-hook-form-og.png",
+    "kind": "social"
+  },
+  "cmdk": {
+    "icon": "https://raw.githubusercontent.com/dip/cmdk/HEAD/website/public/favicon.svg",
+    "preview": "https://repository-images.githubusercontent.com/514395914/6c371328-6c92-4363-a9e0-dd6effe9bd5b",
+    "kind": "social"
+  },
+  "floating-ui": {
+    "icon": "https://floating-ui.com/favicon.ico",
+    "preview": "https://floating-ui.com/",
+    "kind": "screenshot"
+  },
+  "supabase": {
+    "icon": "https://supabase.com/favicon/apple-icon-180x180.png",
+    "preview": "https://supabase.com/images/og/supabase-og.png",
+    "kind": "social"
+  },
+  "firebase": {
+    "icon": "https://www.gstatic.com/devrel-devsite/prod/v44f2b410b630921124fa07b0778c464f7712d8f06e1bd27c873fa41e09eb5079/firebase/images/touchicon-180.png",
+    "preview": "https://firebase.google.com/images/social.png",
+    "kind": "social"
+  },
+  "convex": {
+    "icon": "https://www.convex.dev/favicon.ico?favicon.0-xvzi-2x5h06.ico",
+    "preview": "https://www.convex.dev/og-home.png",
+    "kind": "social"
+  },
+  "prisma": {
+    "icon": "https://www.prisma.io/icon.svg?icon.33jj2rcm8g1fz.svg",
+    "preview": "https://www.prisma.io/og.png",
+    "kind": "social"
+  },
+  "drizzle": {
+    "icon": "https://orm.drizzle.team/favicon.ico",
+    "preview": "https://orm.drizzle.team/",
+    "kind": "screenshot"
+  },
+  "sanity": {
+    "icon": "https://www.sanity.io/_astro/safari-pinned-tab.D2gKSbuw.svg",
+    "preview": "https://cdn.sanity.io/images/3do82whm/next/14dc7b8d081d13f567982f13799e5d9c97522444-1200x630.png",
+    "kind": "social"
+  },
+  "payload": {
+    "icon": "https://payloadcms.com/_next/static/media/payload-favicon.a543d16e.svg",
+    "preview": "https://payloadcms.com/images/og-image.jpg",
+    "kind": "social"
+  },
+  "strapi": {
+    "icon": "https://strapi.io/apple-touch-icon.png",
+    "preview": "https://docs.strapi.io/",
+    "kind": "screenshot"
+  },
+  "hono": {
+    "icon": "https://hono.dev/favicon.ico",
+    "preview": "https://hono.dev/",
+    "kind": "screenshot"
+  },
+  "better-auth": {
+    "icon": "https://better-auth.com/favicon/apple-touch-icon.png",
+    "preview": "https://better-auth.com/og.png",
+    "kind": "social"
+  },
+  "lit": {
+    "icon": "https://lit.dev/images/flame-favicon.svg",
+    "preview": "https://lit.dev/images/logo-whitebg-padded-1600x800.png",
+    "kind": "social"
+  },
+  "alpine": {
+    "icon": "https://alpinejs.dev/favicon.png",
+    "preview": "https://alpinejs.dev/",
+    "kind": "screenshot"
+  },
+  "htmx": {
+    "icon": "https://htmx.org/favicon.svg",
+    "preview": "https://htmx.org/",
+    "kind": "screenshot"
+  },
+  "eleventy": {
+    "icon": "https://www.11ty.dev/img/favicon.png",
+    "preview": "https://www.11ty.dev/img/open-graph.jpg",
+    "kind": "social"
+  },
+  "docusaurus": {
+    "icon": "https://docusaurus.io/img/docusaurus.png",
+    "preview": "https://docusaurus.io/img/docusaurus-social-card.jpg",
+    "kind": "social"
+  },
+  "vitepress": {
+    "icon": "https://vitepress.dev/vitepress-logo-mini.svg",
+    "preview": "https://vitepress.dev/",
+    "kind": "screenshot"
+  },
+  "starlight": {
+    "icon": "https://starlight.astro.build/favicon.svg",
+    "preview": "https://starlight.astro.build/og.jpg?v=1",
+    "kind": "social"
+  },
+  "primevue": {
+    "icon": "https://fqjltiegiezfetthbags.supabase.co/storage/v1/object/public/website.images/favicon/favicon.svg",
+    "preview": "https://fqjltiegiezfetthbags.supabase.co/storage/v1/object/public/common.images/meta/primevue-meta.png",
+    "kind": "social"
+  },
+  "vuetify": {
+    "icon": "https://vuetifyjs.com/favicon.ico",
+    "preview": "https://cdn.vuetifyjs.com/docs/images/graphics/og-image.png",
+    "kind": "social"
+  },
+  "bits-ui": {
+    "icon": "https://bits-ui.com/favicon-light.svg",
+    "preview": "https://bits-ui.com/",
+    "kind": "screenshot"
+  },
+  "skeleton": {
+    "icon": "https://www.skeleton.dev/_astro/favicon.oeNx7Nna.png",
+    "preview": "https://www.skeleton.dev/",
+    "kind": "screenshot"
+  },
+  "tiptap": {
+    "icon": "https://cdn.prod.website-files.com/645a9acecda2e0594fac6126/657b06d9fe0642a8d7efeabc_tiptap_webclip.png",
+    "preview": "https://cdn.prod.website-files.com/645a9acecda2e0594fac6126/6aedf38274ba9e84a9fbf477_tiptap-og.jpg",
+    "kind": "social"
+  },
+  "lexical": {
+    "icon": "https://lexical.dev/img/favicon.ico",
+    "preview": "https://lexical.dev/img/opengraph-image.png",
+    "kind": "social"
+  },
+  "prosemirror": {
+    "icon": "https://prosemirror.net/favicon.ico",
+    "preview": "https://prosemirror.net/",
+    "kind": "screenshot"
+  },
+  "codemirror": {
+    "icon": "https://codemirror.net/style/logo.svg",
+    "preview": "https://codemirror.net/",
+    "kind": "screenshot"
+  },
+  "react-flow": {
+    "icon": "https://reactflow.dev/icon.svg?icon.1sssw7v3qw-65.svg",
+    "preview": "https://reactflow.dev/opengraph-image.jpg?opengraph-image.0-kiwvsvm3hg5.jpg",
+    "kind": "social"
+  },
+  "maplibre": {
+    "icon": "https://maplibre.org/favicon.ico",
+    "preview": "https://maplibre.org/maplibre-gl-js/docs/",
+    "kind": "screenshot"
+  },
+  "leaflet": {
+    "icon": "https://leafletjs.com/docs/images/favicon.svg",
+    "preview": "https://leafletjs.com/examples/quick-start/",
+    "kind": "screenshot"
+  },
+  "deck-gl": {
+    "icon": "https://deck.gl/favicon.png",
+    "preview": "https://deck.gl/",
+    "kind": "screenshot"
+  },
+  "xstate": {
+    "icon": "https://stately.ai/icon.svg?icon.106.vnl~oe34i.svg",
+    "preview": "https://stately.ai/docs/og/xstate/v5/image.png",
+    "kind": "social"
+  },
+  "jotai": {
+    "icon": "https://jotai.org/favicon.svg",
+    "preview": "https://cdn.candycode.com/jotai/jotai-opengraph-v2.png",
+    "kind": "social"
+  },
+  "pinia": {
+    "icon": "https://pinia.vuejs.org/logo.svg",
+    "preview": "https://pinia.vuejs.org/",
+    "kind": "screenshot"
+  },
+  "redux-toolkit": {
+    "icon": "https://redux.js.org/img/favicon/favicon.ico",
+    "preview": "https://redux.js.org/img/redux-logo-landscape.png",
+    "kind": "social"
+  },
+  "swr": {
+    "icon": "https://simpleicons.org/?q=swr",
+    "preview": "https://mxpmvzzjgr9hogon.public.blob.vercel-storage.com/images/oss/swr/og.jpg",
+    "kind": "social"
+  },
+  "valibot": {
+    "icon": "https://valibot.dev/icon-32px.png",
+    "preview": "https://valibot.dev/og/index.png",
+    "kind": "social"
+  },
+  "kysely": {
+    "icon": "https://kysely.dev/img/favicon.ico",
+    "preview": "https://kysely.dev/img/social-card.png",
+    "kind": "social"
+  },
+  "graphql": {
+    "icon": "https://graphql.org/icon.svg",
+    "preview": "https://graphql.org/og/?v=3&path=%2F&title=GraphQL+%7C+The+API+language+for+humans+and+agents",
+    "kind": "social"
+  },
+  "apollo-client": {
+    "icon": "https://www.apollographql.com/docs/favicon.svg",
+    "preview": "https://res.cloudinary.com/apollographql/image/upload/l_docs-og-image_bgfoyk/c_crop,x_60,y_420,w_480,h_130/fl_layer_apply,g_north_west,x_50,y_40/l_docs-og-image_bgfoyk/c_crop,x_60,y_55,w_440,h_110/fl_layer_apply,g_north,y_130/co_rgb:FFEADB,w_600,h_300,c_fit,l_text:odyssey:fonts:AeonikBold.otf_64_center:Introduction%20to%20Apollo%20Client/fl_layer_apply,g_north,y_285/q_auto,f_auto/docs-og-image_bgfoyk",
+    "kind": "social"
+  },
+  "trpc": {
+    "icon": "https://trpc.io/apple-touch-icon.png",
+    "preview": "https://trpc.io/",
+    "kind": "screenshot"
+  },
+  "fastify": {
+    "icon": "https://fastify.dev/apple-touch-icon.png",
+    "preview": "https://fastify.dev/",
+    "kind": "screenshot"
+  },
+  "msw": {
+    "icon": "https://mswjs.io/icon.svg",
+    "preview": "https://mswjs.io/",
+    "kind": "screenshot"
+  },
+  "cypress": {
+    "icon": "https://www.cypress.io/apple-touch-icon.png",
+    "preview": "https://www.cypress.io/og/home.png?v=b3469b8f",
+    "kind": "social"
+  },
+  "esbuild": {
+    "icon": "https://esbuild.github.io/favicon.svg",
+    "preview": "https://esbuild.github.io/",
+    "kind": "screenshot"
+  },
+  "rollup": {
+    "icon": "https://rollupjs.org/favicon.png",
+    "preview": "https://rollupjs.org/",
+    "kind": "screenshot"
+  },
+  "rspack": {
+    "icon": "https://assets.rspack.rs/rspack/favicon-128x128.png",
+    "preview": "https://rspack.rs/",
+    "kind": "screenshot"
+  },
+  "lightning-css": {
+    "icon": "https://lightningcss.dev/favicon.b3fd0060.svg",
+    "preview": "https://lightningcss.dev/",
+    "kind": "screenshot"
+  },
+  "stylelint": {
+    "icon": "https://stylelint.io/img/favicon.svg",
+    "preview": "https://stylelint.io/",
+    "kind": "screenshot"
+  },
+  "sharp": {
+    "icon": "https://sharp.pixelplumbing.com/favicon.svg",
+    "preview": "https://sharp.pixelplumbing.com/",
+    "kind": "screenshot"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "designcore",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:local": "vite --mode localreview --host 127.0.0.1",
+    "build": "npm run build:public",
+    "build:public": "npm run validate && node scripts/public-build.mjs",
+    "media:audit": "node scripts/media-audit.mjs",
+    "check:release": "node scripts/check-release.mjs",
+    "preview": "vite preview --outDir site-public",
+    "validate": "tsc && node scripts/validate.mjs",
+    "test": "npm run validate && node --test tests/directory.test.mjs",
+    "test:browser": "node --test tests/web.test.mjs",
+    "measure": "node scripts/measure.mjs",
+    "check-links": "node scripts/directory-links.mjs",
+    "mcp": "node dist/mcp/directory.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "5.3.1",
+    "@modelcontextprotocol/server": "2.6.0",
+    "fuse.js": "7.5.0",
+    "lucide": "1.94.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "@types/node": "24.19.5",
+    "axe-core": "4.14.1",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
+    "web-vitals": "6.2.3"
+  }
+}

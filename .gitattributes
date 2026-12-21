@@ -1,0 +1,8 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+*.webp binary
+*.mp4 binary
+*.ico binary
+*.woff2 binary
+*.csv text eol=crlf
+public/credits.txt text eol=lf

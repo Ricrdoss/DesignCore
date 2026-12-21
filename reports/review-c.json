@@ -1,0 +1,186 @@
+{
+  "redux-toolkit": {
+    "logo": {
+      "status": "conditional",
+      "source": "https://github.com/reduxjs/redux/blob/master/logo/README.md",
+      "note": "The Redux project dedicates Matthew Johnston's logo to CC0. The favicon matches the official symbol. Keep the artwork intact and identify Redux only. No copyright attribution required.",
+      "candidate": true
+    },
+    "previewImage": {
+      "status": "conditional",
+      "source": "https://github.com/reduxjs/redux/blob/master/logo/README.md",
+      "note": "The Redux project dedicates Matthew Johnston's logo to CC0. The preview shows the official symbol and dark Redux title on white. Keep the artwork intact and identify Redux only. No copyright attribution required.",
+      "candidate": true
+    }
+  },
+  "echarts": {
+    "logo": {
+      "status": "conditional",
+      "source": "https://www.apache.org/foundation/marks/",
+      "note": "ASF licenses graphic logos under Apache 2.0. Use the official https://echarts.apache.org/en/images/favicon.png solely as a direct hyperlink to the project, include license and applicable notices, and credit ASF. The local Simple Icons variant differs in background. Other uses require written approval."
+    },
+    "previewImage": {
+      "status": "permission",
+      "source": "https://www.apache.org/foundation/marks/",
+      "note": "The homepage screenshot includes the Apache ECharts logo. The logo hyperlink exception does not cover reproduction of the whole page. Seek permission for the capture."
+    }
+  },
+  "schema-org": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://schema.org/docs/terms.html",
+      "note": "The sponsors grant CC BY-SA 3.0 for the schema vocabulary. Coverage of the website graphics, favicon and homepage layout remains unverified."
+    },
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://schema.org/docs/terms.html",
+      "note": "The sponsors grant CC BY-SA 3.0 for the schema vocabulary. Coverage of the website graphics, favicon and homepage layout remains unverified."
+    }
+  },
+  "preact": {
+    "logo": {
+      "status": "conditional",
+      "source": "https://preactjs.com/branding/",
+      "note": "Preact offers this purple hexagon symbol for use. Retain the official variant and identify Preact only. The page leaves public repository redistribution unspecified."
+    }
+  },
+  "codepen": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://blog.codepen.io/documentation/logos/",
+      "note": "CodePen provides SVG embedding examples. Confirm separate redistribution rights for the theme favicon or use a separately licensed icon."
+    }
+  },
+  "fastify": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://github.com/fastify/graphics",
+      "note": "The dedicated graphics repository credits Cosmic Fox. No license for redistributing the logo was identified there."
+    }
+  },
+  "maplibre": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://maplibre.org/brand-assets/",
+      "note": "MapLibre supplies official logo downloads. The page gives no express license for redistributing the favicon."
+    }
+  },
+  "vuetify": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://github.com/vuetifyjs/vuetify/blob/master/packages/docs/src/pages/en/resources/brand-kit.md",
+      "note": "The brand kit documents logo variants and palette. Confirm license scope for the site favicon and social graphic with hello@vuetifyjs.com."
+    },
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://github.com/vuetifyjs/vuetify/blob/master/packages/docs/src/pages/en/resources/brand-kit.md",
+      "note": "The brand kit documents logo variants and palette. Confirm license scope for the site favicon and social graphic with hello@vuetifyjs.com."
+    }
+  },
+  "zod": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://github.com/colinhacks/zod/tree/main/logo",
+      "note": "The logo directory contains the white mark used as the basis of the blue Simple Icons version. The software MIT license does not expressly identify logo artwork."
+    }
+  },
+  "bootstrap": {
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://getbootstrap.com/docs/5.3/about/brand/",
+      "note": "Bootstrap permits unaltered logos for references. The gradient background and tilted mark are a separate social graphic. Confirm that documentation CC BY 3.0 covers that artwork."
+    }
+  },
+  "sass": {
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://sass-lang.com/styleguide/brand/",
+      "note": "The Sass brand guide carries CC BY-NC-SA 3.0. This does not establish a general license for the full homepage capture or for commercial reuse."
+    }
+  },
+  "docusaurus": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://github.com/facebook/docusaurus#license",
+      "note": "The documentation license identifies documentation such as Markdown in docs. Verify separate rights to the mascot and social artwork under website/static/img."
+    },
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://github.com/facebook/docusaurus#license",
+      "note": "The documentation license identifies documentation such as Markdown in docs. Verify separate rights to the mascot and social artwork under website/static/img."
+    }
+  },
+  "variable-fonts": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "The screenshot includes MDN branding and site design, expressly excluded from the documentation CC BY-SA grant. Obtain separate clearance or use an attributed article excerpt without site graphics."
+    }
+  },
+  "firebase": {
+    "logo": {
+      "status": "permission",
+      "source": "https://firebase.google.com/brand-guidelines",
+      "note": "Firebase permits lockups in slides and blog posts and limits product use. Confirm permission for the directory and public repository before packaging these assets."
+    },
+    "previewImage": {
+      "status": "permission",
+      "source": "https://firebase.google.com/brand-guidelines",
+      "note": "Firebase permits lockups in slides and blog posts and limits product use. Confirm permission for the directory and public repository before packaging these assets."
+    }
+  },
+  "web-dev": {
+    "logo": {
+      "status": "permission",
+      "source": "https://developers.google.com/terms/site-policies",
+      "note": "Google excludes brand features from its documentation license. Both the favicon and social image feature the web.dev mark. Seek separate clearance."
+    },
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developers.google.com/terms/site-policies",
+      "note": "Google excludes brand features from its documentation license. Both the favicon and social image feature the web.dev mark. Seek separate clearance."
+    }
+  },
+  "search-console": {
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://about.google/brand-resource-center/guidance/",
+      "note": "Google permits product visuals in teaching materials. Confirm a separate grant for redistributing the page screenshot in a public directory repository."
+    }
+  },
+  "rich-results": {
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://about.google/brand-resource-center/guidance/",
+      "note": "Google permits product visuals in teaching materials. Confirm a separate grant for redistributing the page screenshot in a public directory repository."
+    }
+  },
+  "google-fonts": {
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://about.google/brand-resource-center/guidance/",
+      "note": "Google permits product visuals in teaching materials. Confirm a separate grant for redistributing the Google Fonts brand graphic in a public directory repository."
+    }
+  },
+  "plot": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://github.com/observablehq/plot/blob/main/LICENSE",
+      "note": "The source is docs/public/plot.svg in the official repository. Its root ISC license grants software rights. Confirm the scope for this branding asset before redistributing it."
+    }
+  },
+  "visx": {
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://github.com/airbnb/visx/blob/master/LICENSE",
+      "note": "The source is assets/x-hero.png in the official repository. Its root MIT license grants software rights. Confirm the scope for this branding asset before redistributing it."
+    }
+  },
+  "cmdk": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://github.com/dip/cmdk/blob/main/LICENSE.md",
+      "note": "The source is website/public/favicon.svg in the official repository. Its root MIT license grants software rights. Confirm the scope for this branding asset before redistributing it."
+    }
+  }
+}

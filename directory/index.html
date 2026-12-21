@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Search and filter the DesignCore directory. Browse tools by category, find documentation and keep a personal list of favorites."
+    />
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <title>Resource directory — DesignCore</title>
+    <script>
+      try {
+        if (localStorage.getItem("dc.theme") === "dark")
+          document.documentElement.dataset.theme = "dark";
+      } catch {}
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body id="top" class="dashboard">
+    <a class="skip" href="#directory">Skip to resources</a>
+    <!-- shared:header -->
+    <main>
+      <section id="directory" tabindex="-1" aria-labelledby="directory-title">
+        <aside id="rail"></aside>
+        <div id="content" tabindex="-1">
+          <section class="intro">
+            <div class="title-row">
+              <h1 id="directory-title">All resources</h1>
+              <span id="count"></span>
+            </div>
+            <p id="subtitle">
+              The curated resource library for exceptional web design.
+            </p>
+          </section>
+          <div class="controls">
+            <button id="filters" class="control">
+              <span data-icon="SlidersHorizontal"></span>Filters<span
+                id="filter-count"
+                hidden
+              ></span>
+            </button>
+            <button class="control category-shortcut" id="pick-category">
+              Categories
+            </button>
+            <div class="right">
+              <label id="sort-box" class="select"
+                ><span data-icon="ArrowDownWideNarrow"></span
+                ><span id="sort-text">Recommended</span
+                ><span data-icon="ChevronDown"></span
+                ><select id="sort" aria-label="Sort resources">
+                  <option value="recommended">Recommended</option>
+                  <option value="alphabetical">Alphabetical</option>
+                  <option value="recent">Recently added</option>
+                  <option value="relevance">Relevance</option>
+                </select></label
+              >
+              <div class="view" role="group" aria-label="View">
+                <button
+                  data-view="grid"
+                  data-icon="LayoutGrid"
+                  aria-label="Grid view"
+                  aria-pressed="true"
+                  title="Grid view"
+                ></button>
+                <button
+                  data-view="list"
+                  data-icon="List"
+                  aria-label="List view"
+                  aria-pressed="false"
+                  title="List view"
+                ></button>
+              </div>
+            </div>
+          </div>
+          <div id="chips"></div>
+          <div class="sr" id="status" role="status"></div>
+          <div id="collection" class="grid" aria-label="Resources">
+            <p>Loading resources…</p>
+          </div>
+          <button class="control" hidden id="more">Show more</button>
+        </div>
+      </section>
+    </main>
+    <dialog id="filter-panel" aria-label="Filter resources">
+      <form id="filter-form">
+        <div class="dialog-heading">
+          Filters<button
+            class="icon"
+            type="button"
+            data-close
+            data-icon="X"
+            aria-label="Close filters"
+          ></button>
+        </div>
+        <div id="filter-inputs"></div>
+        <div class="filter-actions">
+          <button type="reset">Reset filters</button
+          ><button class="primary">Apply filters</button>
+        </div>
+      </form>
+    </dialog>
+    <!-- shared:footer -->
+  </body>
+</html>

@@ -1,0 +1,80 @@
+<footer>
+  <a href="/" class="brand"
+    ><span class="identity" aria-hidden="true"></span>DesignCore</a
+  >
+  <div class="foot-actions">
+    <button data-info="about">About</button
+    ><button data-info="contribute">Contribute</button
+    ><a href="/llms.txt">Documentation</a>
+    <a href="/credits.txt">Image credits</a>
+  </div>
+  <a
+    class="to-top"
+    href="#top"
+    aria-label="Back to top"
+    data-icon="ArrowUp"
+  ></a>
+</footer>
+<nav class="legal-links" aria-label="Legal">
+  <a href="/content-removal/">Content removal</a>
+  <a href="/privacy/">Privacy policy</a>
+  <a href="/terms/">Terms of use</a>
+</nav>
+<p class="attribution">
+  Independent directory. No endorsement by the listed projects is implied. MDN
+  is a trademark of Mozilla.org in the US and other countries. Wikimedia Commons
+  is a trademark of the Wikimedia Foundation.
+</p>
+<dialog id="picker" aria-labelledby="picker-title">
+  <div class="dialog-heading">
+    <h2 id="picker-title">Browse categories</h2>
+    <button
+      class="icon"
+      data-close
+      data-icon="X"
+      aria-label="Close categories"
+    ></button>
+  </div>
+  <div id="topic-list"></div>
+</dialog>
+<dialog id="categories" aria-label="Categories">
+  <div class="dialog-heading">
+    Browse<button
+      class="icon"
+      data-close
+      data-icon="X"
+      aria-label="Close navigation"
+    ></button>
+  </div>
+  <nav aria-label="Library" id="nav"></nav>
+</dialog>
+<dialog id="palette" aria-label="Search resources">
+  <form id="search-form">
+    <span data-icon="Search"></span
+    ><input
+      id="query"
+      type="search"
+      role="combobox"
+      aria-controls="matches"
+      aria-autocomplete="list"
+      aria-expanded="true"
+      aria-label="Search resources"
+      placeholder="Search resources, categories, tags…"
+      autocomplete="off"
+      maxlength="160"
+      autofocus
+    /><button
+      type="button"
+      class="icon"
+      data-close
+      data-icon="X"
+      aria-label="Close search"
+    ></button>
+  </form>
+  <div id="match-count" role="status"></div>
+  <div id="matches" role="listbox" aria-label="Matching resources"></div>
+  <button id="all-results">View all results</button>
+</dialog>
+<dialog id="detail" aria-labelledby="detail-title"></dialog>
+<dialog id="info" aria-labelledby="info-title"></dialog>
+<div id="toast" role="status" hidden></div>

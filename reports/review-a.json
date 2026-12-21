@@ -1,0 +1,87 @@
+{
+  "commons": {
+    "logo": {
+      "status": "conditional",
+      "source": "https://commons.wikimedia.org/wiki/File:Commons-logo.svg",
+      "note": "The favicon visually matches Commons-logo.svg. Credit Wikimedia Foundation, link the file and https://creativecommons.org/licenses/by-sa/3.0/, disclose resizing and WebP conversion, retain that license for the image. Follow https://foundation.wikimedia.org/wiki/Trademark_Policy including trademark notice, faithful colors and linking only to Commons.",
+      "candidate": true
+    }
+  },
+  "phosphor": {
+    "logo": {
+      "status": "conditional",
+      "source": "https://github.com/phosphor-icons/core/blob/main/assets/regular/phosphor-logo.svg",
+      "note": "The official MIT icon set includes phosphor-logo. The small favicon has a colored background and indistinct details. Prefer the verified vector and include the full Copyright (c) 2023 Phosphor Icons MIT notice from https://github.com/phosphor-icons/core/blob/main/LICENSE."
+    }
+  },
+  "openverse": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://github.com/WordPress/openverse/blob/main/documentation/meta/brand/index.md",
+      "note": "Official icon.svg has specified color combinations. The brand guide does not explicitly authorize public redistribution of the Simple Icons adaptation."
+    }
+  },
+  "svelte": {
+    "logo": {
+      "status": "unverified",
+      "source": "https://svelte.dev/blog/svelte-3-rethinking-reactivity",
+      "note": "Svelte credits Achim Vedam for the logo and website. The software license alone does not establish a grant for this favicon."
+    }
+  },
+  "hero-patterns": {
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://heropatterns.com/",
+      "note": "The capture shows site UI and branding alongside a pattern. Use Jigsaw by Steve Schoger from https://heropatterns.com/svg/jigsaw.zip instead, credit the author, link the source and https://creativecommons.org/licenses/by/4.0/ and identify changes."
+    }
+  },
+  "ambientcg": {
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://docs.ambientcg.com/license/",
+      "note": "The generated montage includes the site logo. Use a CC0 texture such as the Color map from https://ambientcg.com/get?file=PavingStones036_1K-JPG.zip instead."
+    }
+  },
+  "blender": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://docs.blender.org/manual/en/latest/copyright.html",
+      "note": "The capture includes a Blender logo excluded from the manual license. Use the material channels figure at https://docs.blender.org/manual/en/latest/addons/scene_gltf2.html#id5 with credit to Blender Documentation Team, source and CC BY-SA 4.0 links, a change notice and the same license. Microsoft released the pictured Water Bottle sample under CC0."
+    }
+  },
+  "svg-backgrounds": {
+    "previewImage": {
+      "status": "unverified",
+      "source": "https://www.svgbackgrounds.com/license/",
+      "note": "The license prohibits redistribution of the graphics themselves. It does not establish permission to redistribute this promotional image."
+    }
+  },
+  "dialog": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "oklch": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "webgl": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  },
+  "webgpu": {
+    "previewImage": {
+      "status": "permission",
+      "source": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "note": "MDN expressly excludes site design and branding from its article license. Obtain permission for the full screenshot or present a text extract independently with MDN contributor attribution, source and CC BY-SA links, changes noted and the same license."
+    }
+  }
+}

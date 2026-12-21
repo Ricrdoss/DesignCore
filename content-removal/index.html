@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Ask DesignCore to correct a listing, update credit or remove a logo, preview, link or personal information."
+    />
+    <title>Content removal — DesignCore</title>
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/legal.css" />
+    <script>
+      try {
+        if (localStorage.getItem("dc.theme") === "dark")
+          document.documentElement.dataset.theme = "dark";
+      } catch {}
+    </script>
+    <script type="module" src="/src/legal.ts"></script>
+  </head>
+  <body id="top">
+    <!-- shared:legal-header -->
+    <main id="policy" tabindex="-1">
+      <h1>Content removal<span>.</span></h1>
+      <p class="updated">
+        Updated <time datetime="2026-12-21">21 December 2026</time>
+      </p>
+
+      <p class="intro">
+        Found a logo, preview, link or listing that needs to change? Email the
+        maintainer to request a correction, credit or removal.
+      </p>
+      <div class="contact">
+        <p id="resource" hidden></p>
+        <a
+          class="primary"
+          id="request"
+          href="mailto:contact@ricrd.dev?subject=DesignCore%20content%20request"
+          >Draft email <span aria-hidden="true">↗</span></a
+        >
+        <a href="mailto:contact@ricrd.dev">contact@ricrd.dev</a>
+      </div>
+      <p class="note">
+        Review and send the draft in your email app. If it doesn’t open, write
+        to the address above. Keep personal details and evidence out of public
+        GitHub issues.
+      </p>
+      <h2>What to include</h2>
+      <ol>
+        <li>
+          <strong>Identify the item.</strong> Share the DesignCore page,
+          resource name, file path or repository link. For artwork, the
+          <a href="/credits.txt">image credits</a> can help locate the file.
+        </li>
+        <li>
+          <strong>Explain the concern.</strong> Describe what is wrong and how
+          you are connected to the item. For a rights claim, identify the
+          original work or mark, your authority to act and a source that
+          supports the claim.
+        </li>
+        <li>
+          <strong>Tell us what would resolve it.</strong> Specify what to
+          remove, replace or correct and how we can reach you. Include only what
+          is needed. Leave out identity documents and unrelated personal data.
+        </li>
+      </ol>
+      <h2>How review works</h2>
+      <p>
+        The maintainer checks the listing, source and permissions, and may ask
+        for clarification. Depending on the evidence, we may hide an asset
+        during review, update its credit, correct the listing or remove it. You
+        can reply with additional information if you disagree with the outcome.
+      </p>
+      <p>
+        Changes can cover the live site and files maintained in the project.
+        Older commits, downloaded copies, caches and independent forks may still
+        contain earlier versions. For material hosted by a linked site, contact
+        its operator directly.
+      </p>
+      <h2>Personal information</h2>
+      <p>
+        For access, correction or deletion of personal data, use the contact
+        above. The <a href="/privacy/">privacy policy</a> explains how we handle
+        your message and what rights may apply.
+      </p>
+    </main>
+    <footer><a href="/">DesignCore</a><a href="#top">Back to top ↑</a></footer>
+  </body>
+</html>

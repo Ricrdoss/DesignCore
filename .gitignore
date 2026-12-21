@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.work/
+.env*
+.npmrc
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+*.log
+coverage/
+site/
+site-public/
+.vercel/
+reports/*.zip
+reports/films/
+reports/*.png
+# Keep the local review library out of Git, regardless of image format.
+/public/logos/*
+!/public/logos/editorial/
+/public/previews/*
+!/public/previews/editorial/

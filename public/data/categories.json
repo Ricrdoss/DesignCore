@@ -1,0 +1,137 @@
+[
+  {
+    "id": "frameworks",
+    "name": "Frameworks",
+    "description": "Frameworks and foundations for building modern websites."
+  },
+  {
+    "id": "css",
+    "name": "CSS & Styling",
+    "description": "Styling systems, utilities and tools for the cascade."
+  },
+  {
+    "id": "components",
+    "name": "UI Components",
+    "description": "Primitives and ready-made controls for web interfaces."
+  },
+  {
+    "id": "sections",
+    "name": "Website Sections",
+    "description": "Navigation, hero layouts and complete sections for your next page."
+  },
+  {
+    "id": "templates",
+    "name": "Templates",
+    "description": "Starting points for portfolios, landing pages and product sites."
+  },
+  {
+    "id": "animation",
+    "name": "Animation",
+    "description": "Tools for motion, transitions and responsive interactions."
+  },
+  {
+    "id": "scroll",
+    "name": "Scroll Animation",
+    "description": "Create movement and tell stories along the scroll."
+  },
+  {
+    "id": "3d",
+    "name": "3D & WebGL",
+    "description": "Render interactive scenes, materials and models in the browser."
+  },
+  {
+    "id": "shaders",
+    "name": "Shaders",
+    "description": "Explore real-time textures and programmable visual effects."
+  },
+  {
+    "id": "creative",
+    "name": "Creative Coding",
+    "description": "Code-driven graphics, experiments and interactive art."
+  },
+  {
+    "id": "inspiration",
+    "name": "Design Inspiration",
+    "description": "Explore standout websites and the decisions behind them."
+  },
+  {
+    "id": "typography",
+    "name": "Typography",
+    "description": "Find typefaces, pairings and tools for setting type on the web."
+  },
+  {
+    "id": "icons",
+    "name": "Icons",
+    "description": "Consistent symbols and icon families for digital products."
+  },
+  {
+    "id": "colors",
+    "name": "Colors & Gradients",
+    "description": "Build a palette, explore gradients and test color combinations."
+  },
+  {
+    "id": "backgrounds",
+    "name": "Backgrounds & Textures",
+    "description": "Surfaces, textures and patterns for the web."
+  },
+  {
+    "id": "images",
+    "name": "Images & Illustrations",
+    "description": "Photography, illustrations and places to source visual assets."
+  },
+  {
+    "id": "3d-assets",
+    "name": "3D Assets",
+    "description": "Models, materials and environments for interactive scenes."
+  },
+  {
+    "id": "visualization",
+    "name": "Data Visualization",
+    "description": "Chart libraries and tools for communicating data clearly."
+  },
+  {
+    "id": "builders",
+    "name": "Website Builders",
+    "description": "Visual platforms for creating and publishing websites."
+  },
+  {
+    "id": "design-tools",
+    "name": "Design Tools",
+    "description": "Design interfaces, refine details and prototype interactions."
+  },
+  {
+    "id": "developer-tools",
+    "name": "Developer Tools",
+    "description": "Tools for coding, debugging and testing the web."
+  },
+  {
+    "id": "accessibility",
+    "name": "Accessibility",
+    "description": "Guidance and tools for making websites work for everyone."
+  },
+  {
+    "id": "performance",
+    "name": "Performance",
+    "description": "Measure loading, responsiveness and visual stability."
+  },
+  {
+    "id": "seo",
+    "name": "SEO",
+    "description": "Help search engines discover and understand your content."
+  },
+  {
+    "id": "data",
+    "name": "Data & State",
+    "description": "Handle data fetching, client state, forms and validation."
+  },
+  {
+    "id": "backend",
+    "name": "Backend & APIs",
+    "description": "Servers, authentication, databases and APIs for web applications."
+  },
+  {
+    "id": "cms",
+    "name": "Content Management",
+    "description": "Model, edit and publish structured content for websites."
+  }
+]

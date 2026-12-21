@@ -1,0 +1,896 @@
+{
+  "biome": {
+    "logo": {
+      "file": "/logos/editorial/biome.webp",
+      "origin": "https://simpleicons.org/?q=biome",
+      "terms": "https://github.com/biomejs/resources/blob/main/LICENSE.md",
+      "credit": "Blue WebP adaptation via Simple Icons of https://github.com/biomejs/resources/blob/551f36498dfe34b24bc7755fcdd0fa501b757cf4/svg/icon-light-mono.svg . Biome by Alexandru-Ștefan Gârleanu, Biome Core Contributors and Maintainers. Retain the source link and credit, mark changes and distribute the adapted artwork under https://creativecommons.org/licenses/by-sa/4.0/ without implying endorsement.",
+      "kind": "existing",
+      "sha256": "43cb735af0daa05d2a12d14a385efb36c765025bbc8ba8c09ec1f98c0f6646dd"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/biome.webp",
+      "origin": "https://biomejs.dev/img/og.png?v=2",
+      "terms": "https://github.com/biomejs/resources/blob/main/LICENSE.md",
+      "credit": "The resized WebP matches https://github.com/biomejs/resources/blob/8829f6bb708d202ea6e796a0077503a0a35552ff/png/banner-16-9-dark-x1.png . Biome by Alexandru-Ștefan Gârleanu, Biome Core Contributors and Maintainers. Retain the source link and credit, mark changes and distribute the adapted artwork under https://creativecommons.org/licenses/by-sa/4.0/ without implying endorsement.",
+      "kind": "existing",
+      "sha256": "cfa075e615ce49b42a61d69e852eea71543e08c48047f8ac9e17a18a826d711a"
+    }
+  },
+  "postcss": {
+    "logo": {
+      "file": "/logos/editorial/postcss.webp",
+      "origin": "https://simpleicons.org/?q=postcss",
+      "terms": "https://github.com/postcss/brand",
+      "credit": "The Simple Icons rendering matches the PostCSS Brand symbol. Credit PostCSS Brand, link https://github.com/postcss/brand/blob/a07ead1904a641cc06ad233235290de2ecf33ea1/dist/postcss-logo-symbol.svg and https://creativecommons.org/licenses/by/4.0/ and identify the redrawn, recolored and resized WebP. Avoid implying endorsement.",
+      "kind": "existing",
+      "sha256": "0700cfe959128db5732a71c9a314ecde8f7a1e427fdac1b0c13d8f7b347be9ff"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/postcss.webp",
+      "origin": "https://github.com/postcss/brand/blob/a07ead1904a641cc06ad233235290de2ecf33ea1/postcss-brand-spec.png",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "PostCSS Brand. CC BY 4.0. Resized, placed on white and converted to WebP.",
+      "kind": "replacement",
+      "sha256": "a0b619820fb9d6d3af657e650dd923698d02ed1bad4405e89b4d3e48d1e63067"
+    }
+  },
+  "prettier": {
+    "logo": {
+      "file": "/logos/editorial/prettier.webp",
+      "origin": "https://simpleicons.org/?q=prettier",
+      "terms": "https://github.com/prettier/prettier-logo/blob/master/LICENSE",
+      "credit": "Recolored, resized WebP via Simple Icons of https://github.com/prettier/prettier-logo/blob/06997b307e0608ebee2044dafa0b9429d6b5a103/images/prettier-icon-clean-centred.svg . Include Copyright 2017 James Long and the complete MIT notice with both distributions.",
+      "kind": "existing",
+      "sha256": "e2940d01c868149f2a64f5f275718679216f9ea5fdd33b97dd3a7f7345c50ddf"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/prettier.webp",
+      "origin": "https://github.com/prettier/prettier-logo/blob/master/images/prettier-banner-dark.svg",
+      "terms": "/licenses/prettier.txt",
+      "credit": "James Long, 2017. MIT. Rendered with a dark background.",
+      "kind": "replacement",
+      "sha256": "57d97e6f9758edf3ceef02c2c146c8a356bec8329125bda87d01f1c25ef377b5"
+    }
+  },
+  "simple-icons": {
+    "logo": {
+      "file": "/logos/editorial/simple-icons.webp",
+      "origin": "https://simpleicons.org/?q=simpleicons",
+      "terms": "https://github.com/simple-icons/simple-icons/blob/develop/data/simple-icons.json",
+      "credit": "The project lists CC0-1.0 specifically for its own Simple Icons mark, also verified in package 16.41.0. The black WebP matches icons/simpleicons.svg with added padding. Use only to identify the project. This finding excludes third-party icons.",
+      "kind": "existing",
+      "sha256": "0fbfbe724e4e1c7458012b62578305eb382c94acb9b1d90090d6913f503fbd27"
+    }
+  },
+  "open-doodles": {
+    "previewImage": {
+      "file": "/previews/editorial/open-doodles.webp",
+      "origin": "https://cdn.prod.website-files.com/5d5d5904f8a21bfe5ff69367/5da4cb5454976755fcac7930_seo-doodles.jpg",
+      "terms": "https://www.opendoodles.com/about",
+      "credit": "Open Doodles illustrations by Pablo Stanley. CC0. Resized WebP.",
+      "kind": "existing",
+      "sha256": "5db202c5cfd8a91c3b5c6c1b56889495a82421f68ed848f4be8d5c544e9950c6"
+    }
+  },
+  "wcag": {
+    "previewImage": {
+      "file": "/previews/editorial/wcag.webp",
+      "origin": "https://www.w3.org/TR/WCAG22/",
+      "terms": "https://www.w3.org/copyright/intellectual-rights/",
+      "credit": "W3C website screenshot, resized and converted to WebP. W3C has not endorsed this project.",
+      "kind": "existing",
+      "sha256": "e39ed39151769b648e49e1d8f4e2f385ac5bc45b61710832a8cf2f722527d757"
+    }
+  },
+  "apg": {
+    "previewImage": {
+      "file": "/previews/editorial/apg.webp",
+      "origin": "https://www.w3.org/WAI/ARIA/apg/patterns/",
+      "terms": "https://www.w3.org/copyright/intellectual-rights/",
+      "credit": "W3C website screenshot, resized and converted to WebP. W3C has not endorsed this project.",
+      "kind": "existing",
+      "sha256": "f7ce6cb3689d2c30b11aaacb9494922863ab79bed0487a21d9ede77797a7b8b5"
+    }
+  },
+  "wgsl": {
+    "previewImage": {
+      "file": "/previews/editorial/wgsl.webp",
+      "origin": "https://www.w3.org/TR/WGSL/",
+      "terms": "https://www.w3.org/copyright/intellectual-rights/",
+      "credit": "W3C website screenshot, resized and converted to WebP. W3C has not endorsed this project.",
+      "kind": "existing",
+      "sha256": "1ab785a5130a25112ecc9c35e4ce8eea2dc2b57eda60470d0f8377a7579f5d94"
+    }
+  },
+  "redux-toolkit": {
+    "logo": {
+      "file": "/logos/editorial/redux-toolkit.webp",
+      "origin": "https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.png",
+      "terms": "https://github.com/reduxjs/redux/blob/master/logo/README.md",
+      "credit": "Redux logo by Matthew Johnston, CC0. Resized WebP.",
+      "kind": "replacement",
+      "sha256": "6d9dcc27232daedfe0c28d8f1772971aba0bfb6eebaa47ebec9aef1754a4523e"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/redux-toolkit.webp",
+      "origin": "https://redux.js.org/img/redux-logo-landscape.png",
+      "terms": "https://github.com/reduxjs/redux/blob/master/logo/README.md",
+      "credit": "Redux logo by Matthew Johnston, CC0. Resized WebP.",
+      "kind": "existing",
+      "sha256": "174396c3362723271b66e2dacadd0e8b0f3418df195e21aad1b278f939fa5dec"
+    }
+  },
+  "commons": {
+    "logo": {
+      "file": "/logos/editorial/commons.webp",
+      "origin": "https://commons.wikimedia.org/wiki/File:Commons-logo.svg",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": "Wikimedia Foundation. Wikimedia Commons logo, converted to WebP, remains CC BY-SA 3.0. Wikimedia Commons is a trademark of the Wikimedia Foundation. DesignCore is independent of the Foundation.",
+      "kind": "replacement",
+      "sha256": "00999a7c8baf3fc5d151c3f4b7922622652946e55c25e4b6e02535164284fa98"
+    }
+  },
+  "phosphor": {
+    "logo": {
+      "file": "/logos/editorial/phosphor.webp",
+      "origin": "https://github.com/phosphor-icons/core/blob/main/assets/regular/phosphor-logo.svg",
+      "terms": "/licenses/phosphor.txt",
+      "credit": "Phosphor Icons. MIT. Single-color icon rendered as WebP.",
+      "kind": "replacement",
+      "sha256": "6940f155f93ae31aa2e8d9649d86e7252aac0a1a20d0a536b60fa6920879504c"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/phosphor.webp",
+      "origin": "https://github.com/phosphor-icons/core",
+      "terms": "/licenses/phosphor.txt",
+      "credit": "Phosphor Icons. MIT. Original selection, color and layout by DesignCore. Rendered as WebP.",
+      "kind": "replacement",
+      "sha256": "2f05bcfec1fb450c69fec49bc4d741b815bf00f0dfb0cd00b3494b869e16c788"
+    }
+  },
+  "tabler": {
+    "logo": {
+      "file": "/logos/editorial/tabler.webp",
+      "origin": "https://github.com/tabler/tabler-icons/blob/62682a5124e8b38c14378f07d3410b9b59ecda65/icons/filled/brand-tabler.svg",
+      "terms": "/licenses/tabler.txt",
+      "credit": "Paweł Kuna. MIT. Filled Tabler glyph rendered in blue.",
+      "kind": "replacement",
+      "sha256": "bf7ac0937a63afd6765207ac60721116831578ac43f94e2fd7be95bdb54039f6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/tabler.webp",
+      "origin": "https://github.com/tabler/tabler-icons/tree/62682a5124e8b38c14378f07d3410b9b59ecda65/icons/outline",
+      "terms": "/licenses/tabler.txt",
+      "credit": "Sample grid using the MIT icon collection. Colors, scale and layout by DesignCore.",
+      "kind": "replacement",
+      "sha256": "7c9cf8a6b7d8d9a14d01a2853df0bf92e8552ec56823eaace31a147078de76bc"
+    }
+  },
+  "bootstrap-icons": {
+    "logo": {
+      "file": "/logos/editorial/bootstrap-icons.webp",
+      "origin": "https://github.com/twbs/icons/tree/6cfbca3118744b2f112eec7620aaf6fd0ec11465/icons",
+      "terms": "/licenses/bootstrap-icons.txt",
+      "credit": "The Bootstrap Authors. MIT. Monochrome reference glyph.",
+      "kind": "replacement",
+      "sha256": "7cb49528a6c786f3fd3b62c71e39a0d99928276c4d9e338827e773021bdd7799"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/bootstrap-icons.webp",
+      "origin": "https://github.com/twbs/icons/tree/6cfbca3118744b2f112eec7620aaf6fd0ec11465/icons",
+      "terms": "/licenses/bootstrap-icons.txt",
+      "credit": "Sample grid using the MIT icon collection. Colors, scale and layout by DesignCore.",
+      "kind": "replacement",
+      "sha256": "4c65c8e20581d488bf6faeb40ac6ddbe02a6239fa48b8d2547b709ab16cd50f6"
+    }
+  },
+  "ambientcg": {
+    "previewImage": {
+      "file": "/previews/editorial/ambientcg.webp",
+      "origin": "https://ambientcg.com/view?id=PavingStones036",
+      "terms": "https://docs.ambientcg.com/license/",
+      "credit": "Paving Stones 036 by ambientCG, CC0. Cropped color map.",
+      "kind": "replacement",
+      "sha256": "d73bea56ec1ec7a665d068e78d7d48342f966bbae94cae8da3c44498df3dfd60"
+    }
+  },
+  "poly-haven": {
+    "previewImage": {
+      "file": "/previews/editorial/poly-haven.webp",
+      "origin": "https://polyhaven.com/a/rock_face_03",
+      "terms": "https://polyhaven.com/license",
+      "credit": "Rock Face 03, Poly Haven. CC0. Cropped diffuse map.",
+      "kind": "replacement",
+      "sha256": "af09178a3acecfdc4212a5f29c27e2521e1e9f02aa6472b39939ce89498bdbd7"
+    }
+  },
+  "gltf": {
+    "previewImage": {
+      "file": "/previews/editorial/gltf.webp",
+      "origin": "https://github.com/KhronosGroup/glTF-Sample-Models/tree/main/2.0/WaterBottle",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "WaterBottle sample model by Microsoft, CC0. Resized WebP.",
+      "kind": "replacement",
+      "sha256": "d39628170c0f66faa5754190d548d7b44048865bf2268f057104e2bde214cc27"
+    }
+  },
+  "blender": {
+    "previewImage": {
+      "file": "/previews/editorial/blender.webp",
+      "origin": "https://docs.blender.org/manual/en/latest/addons/scene_gltf2.html#id5",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Material channels figure by Blender Documentation Team. CC BY-SA 4.0. Resized to WebP under the same license. https://docs.blender.org/manual/en/latest/copyright.html",
+      "kind": "replacement",
+      "sha256": "3de4eb520c3f84d0987f554b0c1703e377d76f3299b34659ecfb17561806418f"
+    }
+  },
+  "hero-patterns": {
+    "previewImage": {
+      "file": "/previews/editorial/hero-patterns.webp",
+      "origin": "https://heropatterns.com/svg/jigsaw.zip",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Jigsaw by Steve Schoger from https://heropatterns.com/ . CC BY 4.0. Recolored, tiled and converted to WebP.",
+      "kind": "replacement",
+      "sha256": "a7873a19ec3c7296bc4128b5d10036281c863a42e1eee4d56c180c1bfb1034f0"
+    }
+  },
+  "figma": {
+    "logo": {
+      "file": "/logos/editorial/figma.webp",
+      "origin": "https://static.figma.com/app/icon/2/favicon.png",
+      "terms": "https://www.figma.com/using-the-figma-brand/",
+      "credit": "Factual reference to Figma using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.",
+      "kind": "existing",
+      "sha256": "d30a43836ecb31c56a1a29178e19afb28ede04cb84201a36013892b473718f5a"
+    }
+  },
+  "framer": {
+    "logo": {
+      "file": "/logos/editorial/framer.webp",
+      "origin": "https://framerusercontent.com/images/IWSWAkpF5evn8F9z67GntQanjk.png",
+      "terms": "https://www.framer.com/legal/trademark-guidelines",
+      "credit": "Factual reference to Framer using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.",
+      "kind": "existing",
+      "sha256": "b793816d5886d16f232ca9d3611a9f86e26827668c88973743b9f9e2a480a639"
+    }
+  },
+  "tailwind": {
+    "logo": {
+      "file": "/logos/editorial/tailwind.webp",
+      "origin": "https://tailwindcss.com/favicons/apple-touch-icon.png?v=4",
+      "terms": "https://tailwindcss.com/brand",
+      "credit": "Factual reference to Tailwind CSS using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.",
+      "kind": "existing",
+      "sha256": "52a7073fcc620850c4b297ae9c322f06e84519d54609b71da3499bbdc6320e8a"
+    }
+  },
+  "typescript": {
+    "logo": {
+      "file": "/logos/editorial/typescript.webp",
+      "origin": "https://www.typescriptlang.org/favicon.ico",
+      "terms": "https://www.typescriptlang.org/branding/",
+      "credit": "Factual reference to TypeScript using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.",
+      "kind": "existing",
+      "sha256": "e018640c9bb6ed8ba06c7980d0cc88e4437bc6ef7cb74b13dddec9861e08485c"
+    }
+  },
+  "apollo-client": {
+    "logo": {
+      "file": "/logos/editorial/apollo-client.webp",
+      "origin": "https://www.apollographql.com/docs/favicon.svg",
+      "terms": "https://www.apollographql.com/trademarks",
+      "credit": "Factual reference to Apollo Client using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.",
+      "kind": "existing",
+      "sha256": "5bdb7eb77df72c9bea43735055e63142e9031d0cc8d28dde76c5160aa9071de3"
+    }
+  },
+  "supabase": {
+    "logo": {
+      "file": "/logos/editorial/supabase.webp",
+      "origin": "https://supabase.com/favicon/apple-icon-180x180.png",
+      "terms": "https://supabase.com/brand",
+      "credit": "Factual reference to Supabase using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.",
+      "kind": "existing",
+      "sha256": "42b2002c17dacb75d9466d8f19734697009609a810424886356d1b5e19a5cb60"
+    }
+  },
+  "nuxt": {
+    "logo": {
+      "file": "/logos/editorial/nuxt.webp",
+      "origin": "https://simpleicons.org/?q=nuxt",
+      "terms": "https://nuxt.com/design-kit",
+      "credit": "Factual reference to Nuxt using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.",
+      "kind": "existing",
+      "sha256": "d6cb9aeda24351faff433a365ead84b2e5981117ea1e184c042ab132a0296c38"
+    }
+  },
+  "webgl": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    }
+  },
+  "webgpu": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    }
+  },
+  "oklch": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/oklch.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklch",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. A CSS OKLCH palette varying hue and lightness. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "cd1c17e57fb7bd2f698c378922229d2aa8fad40e35e6d5486de4a405dcebcda9"
+    }
+  },
+  "dialog": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/dialog.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. An HTML dialog for archiving a sketch. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "def484229c2573e82d6bd83a755d7719a38df4830d63bd308a7f3a910ccb1577"
+    }
+  },
+  "canvas": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/canvas.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. Phyllotaxis drawn on a 2D canvas. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "4f671a4f71a387a2d01044fd100119d945f3a1f8b46d1f14daf634b551412f20"
+    }
+  },
+  "svg": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/svg.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/SVG",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. Cubic Bézier curves drawn in SVG. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "8123483bd03c93f62889b8bd1664c90259bedc9a6941b68720c971fa915ac8c3"
+    }
+  },
+  "css": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/css.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. A CSS Grid poster assembled from clipped circles. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "ea5a7526a74a24a8185c0178db181ed6ae4ae2b5a25aa082dcc37ce327bfc594"
+    }
+  },
+  "html": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/html.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. A native HTML details and summary disclosure list. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "4ce025827f47f26f46f415e7abe1e1e45232a8c893f076a60da79ca69eba9365"
+    }
+  },
+  "responsive-images": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/responsive-images.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. Art direction through aspect ratios. The same landscape is cropped for three viewport shapes. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "9929097a47872da8766b3e35a707cbc8e23b519f5d34b8b8a5efbbe91ad5a6b9"
+    }
+  },
+  "intersection": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/intersection.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. Viewport intersection illustrated with a clipped target. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "34c33bb26c3f972037cfab8ef90e1e9d8e3820b538faacfd92aca5fc77bcc598"
+    }
+  },
+  "reduced-motion": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/reduced-motion.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. Still and moving states illustrated as a motion trail. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "1d14d3daa79ce3252df8d672422a38af58c6b4db0985b00bdc8ef7bbc9746803"
+    }
+  },
+  "scroll-driven": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/scroll-driven.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. Illustration of the relationship between scroll position and a progress bar. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "a97281684bec089aa94f96ec5ab9b682ed7e1e600eef90f66be5c2786fbf2b01"
+    }
+  },
+  "scroll-snap": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/scroll-snap.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll_snap",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. A horizontal CSS snap carousel. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "f29454213af4169ded74f1d7dc41b20a512c529de68d4e4d61dfe8e65bf03e6a"
+    }
+  },
+  "view-transitions": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/view-transitions.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. Two states of a shared element layout transition. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "f5ba0ae9e79b3fc8409675be474b53c2c4023927ce723d820d4d6ce93a56c6ab"
+    }
+  },
+  "waapi": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/waapi.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. A paused sequence of rotations using the Web Animations API. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "cde987d7cef45c1eba38dc30967503ee87c0bc4bde688d9503f6635f73e4091f"
+    }
+  },
+  "mdn": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    }
+  },
+  "variable-fonts": {
+    "logo": {
+      "file": "/logos/editorial/mdn.ico",
+      "origin": "https://developer.mozilla.org/favicon.ico",
+      "terms": "https://www.mozilla.org/en-US/foundation/trademarks/policy/",
+      "credit": "Unmodified MDN icon. MDN is a trademark of Mozilla.org in the US and other countries. Used solely to identify Mozilla-hosted references.",
+      "kind": "replacement",
+      "sha256": "5a777406a4082a0ae81a657e47cbea57db8d0700ef73106b43c85738b38578a6"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/variable-fonts.webp",
+      "origin": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/Variable_fonts",
+      "terms": "/licenses/designcore.txt",
+      "credit": "Original DesignCore illustration. Geist variable font weight specimen. See /licenses/geist.txt. The linked reference describes the subject.",
+      "kind": "example",
+      "sha256": "b35c769fef282fd3e4d13e7b0cf26e948c381e1dd02a071f47e47ea60b9c5b35"
+    }
+  },
+  "storybook": {
+    "logo": {
+      "file": "/logos/editorial/storybook.webp",
+      "origin": "https://simpleicons.org/?q=storybook",
+      "terms": "https://github.com/storybookjs/brand",
+      "credit": "Storybook brand artwork. MIT, copyright 2017 Storybooks. Via Simple Icons. See /licenses/storybook.txt.",
+      "kind": "existing",
+      "sha256": "6d96b2bbc73e2b1f9fb1d6bfe0f7081fdbe8c4368835c0b9d0de4d70cdff138f"
+    }
+  },
+  "react": {
+    "logo": {
+      "file": "/logos/editorial/react.webp",
+      "origin": "https://github.com/FortAwesome/Font-Awesome/blob/7.3.1/svgs/brands/react.svg",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Font Awesome Free 7.3.1 by @fontawesome, copyright 2026 Fonticons, Inc. CC BY 4.0. Black glyph on white converted to WebP. Product identification only. https://fontawesome.com/license/free",
+      "kind": "replacement",
+      "sha256": "4ce6bb6d6bf786776334a6f9d794371f8e81ab97f8a7299c396304da70635039"
+    }
+  },
+  "codepen": {
+    "logo": {
+      "file": "/logos/editorial/codepen.webp",
+      "origin": "https://github.com/FortAwesome/Font-Awesome/blob/7.3.1/svgs/brands/codepen.svg",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Font Awesome Free 7.3.1 by @fontawesome, copyright 2026 Fonticons, Inc. CC BY 4.0. Black glyph on white converted to WebP. Product identification only. https://fontawesome.com/license/free",
+      "kind": "replacement",
+      "sha256": "9172d4000d60ca9bf93d2cf28d6cc9e21cdf6b35cd6df0990ec89b7af4344120"
+    }
+  },
+  "eleventy": {
+    "logo": {
+      "file": "/logos/editorial/eleventy.webp",
+      "origin": "https://github.com/FortAwesome/Font-Awesome/blob/7.3.1/svgs/brands/eleventy.svg",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Font Awesome Free 7.3.1 by @fontawesome, copyright 2026 Fonticons, Inc. CC BY 4.0. Black glyph on white converted to WebP. Product identification only. https://fontawesome.com/license/free",
+      "kind": "replacement",
+      "sha256": "2803ba11f9da6752f150bacd7b12f8a213e9d6ac2e5a857623511a4ef8333b1f"
+    }
+  },
+  "svelte": {
+    "logo": {
+      "file": "/logos/editorial/svelte.webp",
+      "origin": "https://github.com/FortAwesome/Font-Awesome/blob/7.3.1/svgs/brands/svelte.svg",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "credit": "Font Awesome Free 7.3.1 by @fontawesome, copyright 2026 Fonticons, Inc. CC BY 4.0. Black glyph on white converted to WebP. Product identification only. https://fontawesome.com/license/free",
+      "kind": "replacement",
+      "sha256": "61b1a8a45fe7a7f00f9ff791b146adb3ba694abaeb8b4a901ff7716f3742a6e1"
+    }
+  },
+  "three": {
+    "logo": {
+      "file": "/logos/editorial/three.webp",
+      "origin": "https://github.com/tabler/tabler-icons/blob/v3.60.0/icons/outline/brand-threejs.svg",
+      "terms": "/licenses/tabler.txt",
+      "credit": "Tabler Icons 3.60.0 by Paweł Kuna. MIT. Outline glyph on white. Product identification only.",
+      "kind": "replacement",
+      "sha256": "43a022612a6c67b1cce57a0117cf0fbd7dda90743c4d8043a017fdf48b655795"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/three.webp",
+      "origin": "https://threejs.org/",
+      "terms": "/licenses/designcore.txt",
+      "credit": "DesignCore original example. Torus knot lit by three directional lights in Three.js. Rendered locally. The link identifies the tool.",
+      "kind": "example",
+      "sha256": "ae65bc5b92d5dfae0aa87785e5bc334d25d4d9ce84febfbd296dd642a612abb3"
+    }
+  },
+  "alpine": {
+    "logo": {
+      "file": "/logos/editorial/alpine.webp",
+      "origin": "https://github.com/tabler/tabler-icons/blob/v3.60.0/icons/outline/brand-alpine-js.svg",
+      "terms": "/licenses/tabler.txt",
+      "credit": "Tabler Icons 3.60.0 by Paweł Kuna. MIT. Outline glyph on white. Product identification only.",
+      "kind": "replacement",
+      "sha256": "bdd1398ae3eb9b0e3d5f135630a81a42e7e81c9d3444118557d8592da20ec711"
+    }
+  },
+  "d3": {
+    "logo": {
+      "file": "/logos/editorial/d3.webp",
+      "origin": "https://github.com/tabler/tabler-icons/blob/v3.60.0/icons/outline/brand-d3.svg",
+      "terms": "/licenses/tabler.txt",
+      "credit": "Tabler Icons 3.60.0 by Paweł Kuna. MIT. Outline glyph on white. Product identification only.",
+      "kind": "replacement",
+      "sha256": "2f640431af587405a5d9bfdff91551fef9735eda20fcf888c39e66cdcb999c5b"
+    },
+    "previewImage": {
+      "file": "/previews/editorial/d3.webp",
+      "origin": "https://d3js.org/",
+      "terms": "/licenses/designcore.txt",
+      "credit": "DesignCore original example. An area chart built with D3 scales and basis curves. Data are illustrative. Rendered locally. The link identifies the tool.",
+      "kind": "example",
+      "sha256": "6dba7642c06746aa6d51ea59e546ed386d0a2efeaeff0e005a76f10ac56c9ad5"
+    }
+  },
+  "mantine": {
+    "logo": {
+      "file": "/logos/editorial/mantine.webp",
+      "origin": "https://github.com/tabler/tabler-icons/blob/v3.60.0/icons/outline/brand-mantine.svg",
+      "terms": "/licenses/tabler.txt",
+      "credit": "Tabler Icons 3.60.0 by Paweł Kuna. MIT. Outline glyph on white. Product identification only.",
+      "kind": "replacement",
+      "sha256": "5a96c3c10a37bddaa4391553570ad25f0610615e62c84601c2f14ac1f2a568cd"
+    }
+  },
+  "codesandbox": {
+    "logo": {
+      "file": "/logos/editorial/codesandbox.webp",
+      "origin": "https://github.com/tabler/tabler-icons/blob/v3.60.0/icons/outline/brand-codesandbox.svg",
+      "terms": "/licenses/tabler.txt",
+      "credit": "Tabler Icons 3.60.0 by Paweł Kuna. MIT. Outline glyph on white. Product identification only.",
+      "kind": "replacement",
+      "sha256": "b39f2b63b26b23f8c25f582a7137c4624e130051d0e290bd1823e225a3bbfe58"
+    }
+  },
+  "angular": {
+    "logo": {
+      "file": "/logos/editorial/angular.webp",
+      "origin": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/angular/angular-original.svg",
+      "terms": "/licenses/devicon.txt",
+      "credit": "Devicon 2.17.0 by Konpa and contributors. MIT for the collection. Original symbol resized to WebP for editorial identification. Brand rules https://angular.dev/press-kit Angular by Google, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ .",
+      "kind": "replacement",
+      "sha256": "3f810093ca94f4502a15e26c20968644e8e67fd8dddfaf5995b5e977d733e18e"
+    }
+  },
+  "nextjs": {
+    "logo": {
+      "file": "/logos/editorial/nextjs.webp",
+      "origin": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/nextjs/nextjs-original.svg",
+      "terms": "/licenses/devicon.txt",
+      "credit": "Devicon 2.17.0 by Konpa and contributors. MIT for the collection. Original symbol resized to WebP for editorial identification. Brand rules https://vercel.com/geist/brands",
+      "kind": "replacement",
+      "sha256": "883e8dd24683167d2292384af61edf264fd6107148353fe84d56cba19aaa1824"
+    }
+  },
+  "bootstrap": {
+    "logo": {
+      "file": "/logos/editorial/bootstrap.webp",
+      "origin": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/bootstrap/bootstrap-original.svg",
+      "terms": "/licenses/devicon.txt",
+      "credit": "Devicon 2.17.0 by Konpa and contributors. MIT for the collection. Original symbol resized to WebP for editorial identification. Brand rules https://getbootstrap.com/docs/5.3/about/brand/",
+      "kind": "replacement",
+      "sha256": "194c6c07f0c384e9e83116202000d1af3f1ce863a5153c596296843d58976bdf"
+    }
+  },
+  "pixi": {
+    "logo": {
+      "file": "/logos/editorial/pixi.webp",
+      "origin": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/pixijs/pixijs-original.svg",
+      "terms": "/licenses/devicon.txt",
+      "credit": "Devicon 2.17.0 by Konpa and contributors. MIT for the collection. Original symbol resized to WebP for editorial identification. Brand rules https://pixijs.com/branding",
+      "kind": "replacement",
+      "sha256": "8e23162e8b30e24eae03ee92e7a7e176becd7041bec49ac44a3321d9f6f11368"
+    }
+  },
+  "sveltekit": {
+    "logo": {
+      "file": "/logos/editorial/sveltekit.webp",
+      "origin": "https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/svelte/svelte-original.svg",
+      "terms": "/licenses/devicon.txt",
+      "credit": "Devicon 2.17.0 by Konpa and contributors. MIT for the collection. Original symbol resized to WebP for editorial identification. Brand rules https://github.com/sveltejs/branding",
+      "kind": "replacement",
+      "sha256": "dbdfa70382537859dab8f27aee6077e47c30f8301d362fb9210f9e15d0ce69ea"
+    }
+  },
+  "lit": {
+    "logo": {
+      "file": "/logos/editorial/lit.webp",
+      "origin": "https://github.com/tandpfun/skill-icons",
+      "terms": "/licenses/skill-icons.txt",
+      "credit": "Skill Icons by tandpfun, via @iconify-json/skill-icons 1.2.4, lit-light. MIT. Rendered as WebP for product identification only.",
+      "kind": "replacement",
+      "sha256": "fd64edf549236ffe644ea385dcfe32690e11b34c4f421e2f4f2be7da6415a8b2"
+    }
+  },
+  "htmx": {
+    "logo": {
+      "file": "/logos/editorial/htmx.webp",
+      "origin": "https://github.com/tandpfun/skill-icons",
+      "terms": "/licenses/skill-icons.txt",
+      "credit": "Skill Icons by tandpfun, via @iconify-json/skill-icons 1.2.4, htmx-light. MIT. Rendered as WebP for product identification only.",
+      "kind": "replacement",
+      "sha256": "8296f1a931c351793739762e42d8915dd695c433277f087f16f87cb1e66ced82"
+    }
+  },
+  "pinia": {
+    "logo": {
+      "file": "/logos/editorial/pinia.webp",
+      "origin": "https://github.com/tandpfun/skill-icons",
+      "terms": "/licenses/skill-icons.txt",
+      "credit": "Skill Icons by tandpfun, via @iconify-json/skill-icons 1.2.4, pinia-light. MIT. Rendered as WebP for product identification only.",
+      "kind": "replacement",
+      "sha256": "b45e2faa273ebacad4dd23192990aea35fb420d7c30d59c6687bb6a1b39a1101"
+    }
+  },
+  "vitest": {
+    "logo": {
+      "file": "/logos/editorial/vitest.webp",
+      "origin": "https://github.com/tandpfun/skill-icons",
+      "terms": "/licenses/skill-icons.txt",
+      "credit": "Skill Icons by tandpfun, via @iconify-json/skill-icons 1.2.4, vitest-light. MIT. Rendered as WebP for product identification only.",
+      "kind": "replacement",
+      "sha256": "44f88533b5b1c0ab926d05ca5ec2db4a9689d389e1ed789d71a5c316afa29d2a"
+    }
+  },
+  "heroicons": {
+    "previewImage": {
+      "file": "/previews/editorial/heroicons.webp",
+      "origin": "https://github.com/tailwindlabs/heroicons/tree/v2.2.0/optimized/24/outline",
+      "terms": "/licenses/heroicons.txt",
+      "credit": "Tailwind Labs. MIT. Original selection, color and layout by DesignCore. Rendered as WebP.",
+      "kind": "replacement",
+      "sha256": "3ae7aa1b0203fa61add9f934c1c1afe73bcba11d158aac9a89972064a765c996"
+    }
+  },
+  "radix-icons": {
+    "previewImage": {
+      "file": "/previews/editorial/radix-icons.webp",
+      "origin": "https://github.com/radix-ui/icons",
+      "terms": "/licenses/radix-icons.txt",
+      "credit": "WorkOS. MIT. Original selection, color and layout by DesignCore. Rendered as WebP.",
+      "kind": "replacement",
+      "sha256": "f4ede73ed1b700880e657cb8308362b402a1e3f4a5c8cb81f7bec350792dd68f"
+    }
+  },
+  "lucide": {
+    "previewImage": {
+      "file": "/previews/editorial/lucide.webp",
+      "origin": "https://github.com/lucide-icons/lucide",
+      "terms": "/licenses/lucide.txt",
+      "credit": "Lucide contributors. ISC and MIT. Original selection, color and layout by DesignCore. Rendered as WebP.",
+      "kind": "replacement",
+      "sha256": "83458a8576cac49313edf4c76c2dd396c84b399ed8bcc8802e3976d0a752d3d3"
+    }
+  },
+  "gsap": {
+    "previewImage": {
+      "file": "/previews/editorial/gsap.webp",
+      "origin": "https://gsap.com/",
+      "terms": "/licenses/designcore.txt",
+      "credit": "DesignCore original example. A staggered GSAP timeline with elastic easing. Rendered locally. The link identifies the tool.",
+      "kind": "example",
+      "sha256": "946203fcb36542f6b16469c9230c5ab2366aa7324c46791077cf6e071e767adb"
+    }
+  },
+  "paper-shaders": {
+    "previewImage": {
+      "file": "/previews/editorial/paper-shaders.webp",
+      "origin": "https://shaders.paper.design/",
+      "terms": "/licenses/designcore.txt",
+      "credit": "DesignCore original example. Mesh gradient with custom organic distortion. Powered by Paper Shaders, copyright 2026 Paper. See /licenses/paper.txt. Rendered locally. The link identifies the tool.",
+      "kind": "example",
+      "sha256": "8cc1988d26b4b3eef667c98d6d78d74a14c82f1491a18b0b38df3af2ae9a3316"
+    }
+  },
+  "chartjs": {
+    "previewImage": {
+      "file": "/previews/editorial/chartjs.webp",
+      "origin": "https://www.chartjs.org/",
+      "terms": "/licenses/designcore.txt",
+      "credit": "DesignCore original example. Doughnut series with sample proportions. Rendered locally. The link identifies the tool.",
+      "kind": "example",
+      "sha256": "685ae0d017c76eb6f18e544667d6e517d58940a0ebff970cdb7128a73584716a"
+    }
+  },
+  "echarts": {
+    "previewImage": {
+      "file": "/previews/editorial/echarts.webp",
+      "origin": "https://echarts.apache.org/en/index.html",
+      "terms": "/licenses/designcore.txt",
+      "credit": "DesignCore original example. A radial bar chart in Apache ECharts. Data are illustrative. Rendered locally. The link identifies the tool.",
+      "kind": "example",
+      "sha256": "31c4a90efdfa00ce6bf149374702b85f6d7c6a25620422ca60b8575e987a92c8"
+    }
+  },
+  "matter": {
+    "previewImage": {
+      "file": "/previews/editorial/matter.webp",
+      "origin": "https://brm.io/matter-js/",
+      "terms": "/licenses/designcore.txt",
+      "credit": "DesignCore original example. A gravity simulation of rigid bodies in Matter.js. Rendered locally. The link identifies the tool.",
+      "kind": "example",
+      "sha256": "3c6599934266ae73d1f8e3b308b07673ab1b912102986a5d0a629f6adbd58aca"
+    }
+  },
+  "rough": {
+    "previewImage": {
+      "file": "/previews/editorial/rough.webp",
+      "origin": "https://roughjs.com",
+      "terms": "/licenses/designcore.txt",
+      "credit": "DesignCore original example. A hand-drawn isometric study in Rough.js. Rendered locally. The link identifies the tool.",
+      "kind": "example",
+      "sha256": "077be75d21fc60c2a1ce9e70e810a7ae32a2fe352cb3ddbb0291ca492444278f"
+    }
+  },
+  "framer-gallery": {
+    "logo": {
+      "file": "/logos/editorial/framer.webp",
+      "origin": "https://framerusercontent.com/images/IWSWAkpF5evn8F9z67GntQanjk.png",
+      "terms": "https://www.framer.com/legal/trademark-guidelines",
+      "credit": "Factual reference to Framer using its small mark. WebP conversion for display. See the linked guidelines. No endorsement or general trademark license.",
+      "kind": "replacement",
+      "sha256": "b793816d5886d16f232ca9d3611a9f86e26827668c88973743b9f9e2a480a639"
+    }
+  }
+}

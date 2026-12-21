@@ -1,0 +1,16 @@
+# Contribute to DesignCore
+
+For removal, attribution or privacy concerns, visit /content-removal/ or email contact@ricrd.dev. Include the resource name or file path and the requested change. Keep private details out of public issues and pull requests.
+
+To suggest a resource, send the project maintainer its official HTTPS address, one sentence about its purpose, a practical web use case and a category. Include links to documentation, the repository and evidence for any pricing or license claims. To report an error, include the existing ID and a source for the correction.
+
+## Editing the catalog in a checkout
+
+1. Search public/data/resources.json for the name, website, repository and aliases. Add a useful subpage to additionalLinks on the existing record. Keep a single record for a resource with several categories.
+2. Check the official site and relevant first-party documentation. Confirm the tool has a practical web design or development use. Leave unverifiable suggestions out of the public JSON.
+3. Follow the structure of an existing entry and src/schema.ts. Choose a stable lowercase ID and unique slug with hyphens. Keep description short, explain the workflow in details, list concrete features and make bestFor a practical task. Record known limitations and link the official installation guide when available. Choose a subcategory and use IDs from public/data/categories.json, with the primary category first. Link related records by ID.
+4. Use unknown for unconfirmed pricing, null for an unknown license or openSource value, and an empty array for unconfirmed framework integrations. Record sources and use ISO dates for added and lastVerified. Preserve the original added date when updating a record.
+5. Start with null for both image fields. For cleared media, put the file in public/logos/editorial or public/previews/editorial. In reports/public-media.json record its SHA-256, source, terms, attribution and changes. Include required notices under public/licenses. Run npm run media:audit and review the credits. A code license alone does not establish permission to use a logo or website preview.
+6. Run npm test, npm run build and npm run test:browser with Chrome installed. Review npm run check-links -- RESOURCE-ID and open the official destinations manually. A blocked request alone is inconclusive.
+
+Submit the changes through your project repository, with the evidence used to verify the entry.

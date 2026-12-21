@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="The curated resource library for exceptional web design. Discover frameworks, design references, components, typography, animation and creative development tools."
+    />
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <link
+      rel="preload"
+      href="/fold-0-small.webp"
+      media="(max-width: 760px)"
+      as="image"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      href="/fold-0.webp"
+      media="(min-width: 761px)"
+      as="image"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="/src/discover.css" />
+    <title>DesignCore — Web design resources</title>
+    <script>
+      // Keep old catalog bookmarks and shared searches working.
+      const legacy = new URLSearchParams(location.search);
+      if (
+        location.hash === "#directory" ||
+        legacy.has("category") ||
+        legacy.has("q")
+      ) {
+        location.replace("/directory/" + location.search);
+      }
+      try {
+        if (localStorage.getItem("dc.theme") === "dark")
+          document.documentElement.dataset.theme = "dark";
+      } catch {}
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body id="top" class="landing">
+    <a class="skip" href="/directory/">Skip to directory</a>
+    <!-- shared:header -->
+    <main>
+      <section class="hero" aria-labelledby="headline">
+        <div class="hero-content">
+          <div class="hero-copy">
+            <div class="inventory">
+              <span class="rosette" aria-hidden="true"></span
+              ><span id="inventory">Design &amp; development</span>
+            </div>
+            <h1 id="headline">
+              <span><span>Web design</span></span>
+              <span
+                ><span>resources<span class="stop">.</span></span></span
+              >
+            </h1>
+            <p>
+              A curated library of tools, frameworks and inspiration for
+              designers and developers.
+            </p>
+            <div class="hero-actions">
+              <a class="explore" href="/directory/"
+                >Explore directory <span data-icon="ArrowRight"></span
+              ></a>
+              <button id="surprise">
+                <span data-icon="Shuffle"></span>Surprise me
+              </button>
+            </div>
+          </div>
+          <div class="art" aria-hidden="true">
+            <picture>
+              <source
+                id="mobile-still"
+                media="(max-width: 760px)"
+                srcset="/fold-0-small.webp"
+              />
+              <img
+                id="still"
+                src="/fold-0.webp"
+                alt=""
+                width="1440"
+                height="1440"
+                fetchpriority="high"
+              />
+            </picture>
+            <canvas id="form" width="1" height="1" data-form="0"></canvas>
+          </div>
+        </div>
+        <div class="hero-end">
+          <a class="scroll-link" href="#stacks"
+            ><span class="scroll-tick" aria-hidden="true"></span>Scroll to
+            browse</a
+          >
+          <div class="showcase" aria-label="Featured categories" role="group">
+            <span id="position">01 / 03</span>
+            <a
+              id="feature"
+              data-category="3d"
+              href="/directory/?category=3d"
+              aria-live="polite"
+              >3D &amp; WebGL</a
+            >
+            <div class="stepper">
+              <button
+                data-step="-1"
+                aria-label="Previous featured category"
+                data-icon="ArrowLeft"
+              ></button>
+              <button
+                data-step="1"
+                aria-label="Next featured category"
+                data-icon="ArrowRight"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="shortlist" aria-label="Featured resources">
+        <div id="shortcuts"></div>
+      </section>
+      <section id="stacks" class="chapter" aria-labelledby="stacks-title">
+        <div class="section-head">
+          <div>
+            <p class="folio"><span>01</span> Curated collections</p>
+            <h2 id="stacks-title">Project stacks<span class="stop">.</span></h2>
+          </div>
+          <div class="stack-controls stepper">
+            <span id="stack-count" class="stamp"></span>
+            <button
+              data-stack-step="-1"
+              aria-label="Previous project stack"
+              data-icon="ArrowLeft"
+            ></button>
+            <button
+              data-stack-step="1"
+              aria-label="Next project stack"
+              data-icon="ArrowRight"
+            ></button>
+          </div>
+        </div>
+        <div class="stack-layout">
+          <div id="print" aria-hidden="true"></div>
+          <div class="stack-copy">
+            <h3 id="stack-heading" aria-live="polite"></h3>
+            <p id="stack-story"></p>
+            <div id="stack-resources"></div>
+            <button id="save-stack" class="explore"></button>
+          </div>
+        </div>
+      </section>
+      <section class="chapter lab" id="motion" aria-labelledby="motion-title">
+        <div class="lab-intro">
+          <p class="folio"><span>02</span> Interactive study</p>
+          <h2 id="motion-title">Motion lab<span class="stop">.</span></h2>
+          <p>
+            Try a timing curve on the same sequence of shapes. Copy the CSS to
+            use it in your own transitions.
+          </p>
+          <a class="text-link" href="/directory/?category=animation"
+            >Explore animation tools <span data-icon="ArrowUpRight"></span
+          ></a>
+        </div>
+        <div class="lab-playground">
+          <div class="lab-choices" role="group" aria-label="Timing curve">
+            <button data-ease="0" aria-pressed="true">Smooth</button>
+            <button data-ease="1" aria-pressed="false">Snappy</button>
+            <button data-ease="2" aria-pressed="false">Overshoot</button>
+            <button data-ease="3" aria-pressed="false">Linear</button>
+          </div>
+          <div id="track" aria-hidden="true">
+            <svg viewBox="0 0 200 200" fill="none">
+              <path
+                stroke="currentColor"
+                opacity=".23"
+                d="M10 28H190V172H10ZM10 64H190M10 100H190M10 136H190M55 28V172M100 28V172M145 28V172"
+              />
+              <path id="curve" stroke="currentColor" stroke-width="3" />
+              <circle id="tracer" r="6" fill="currentColor" cx="190" cy="28" />
+            </svg>
+            <div id="spines"></div>
+          </div>
+          <div class="lab-output">
+            <button id="replay" class="text-link">
+              <span data-icon="Play"></span>Replay
+            </button>
+            <button id="copy-ease" title="Copy CSS timing function">
+              <code id="ease-css"></code><span data-icon="Copy"></span>
+            </button>
+          </div>
+          <div role="status" id="lab-status"></div>
+        </div>
+      </section>
+      <section class="chapter" id="areas" aria-labelledby="areas-title">
+        <div class="area-intro">
+          <p class="folio"><span>03</span> Category index</p>
+          <h2 id="areas-title">
+            Explore by<br />discipline<span class="stop">.</span>
+          </h2>
+          <a class="text-link" href="/directory/"
+            >Open the directory <span data-icon="ArrowRight"></span
+          ></a>
+        </div>
+        <div id="disciplines"></div>
+      </section>
+      <section class="chapter" id="picks" aria-labelledby="picks-title">
+        <div class="section-head">
+          <div>
+            <p class="folio"><span>04</span> Editor’s selection</p>
+            <h2 id="picks-title">Worth a look<span class="stop">.</span></h2>
+          </div>
+          <a class="text-link" href="/directory/?category=recent"
+            >Recently added <span data-icon="ArrowUpRight"></span
+          ></a>
+        </div>
+        <div id="pick-grid"></div>
+      </section>
+      <a href="/directory/" class="end-link">
+        <span>Explore the<br />directory.</span>
+        <span data-icon="ArrowUpRight"></span>
+      </a>
+    </main>
+    <div class="sr" id="status" role="status"></div>
+    <!-- shared:footer -->
+  </body>
+</html>
