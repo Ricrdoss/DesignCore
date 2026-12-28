@@ -60,6 +60,72 @@ test("production directory in Chrome", async (t) => {
       assert.deepEqual(issues, []);
     }
     await t.test(
+      "all page shells are readable without JavaScript",
+      async () => {
+        const page = await browser.newPage({ javaScriptEnabled: false });
+        page.setDefaultTimeout(5800);
+        try {
+          for (const [path, selector] of [
+            ["", ".hero .explore"],
+            ["directory/", "#directory-title"],
+            ["privacy/", "#policy a[href^='mailto:']"],
+            ["terms/", "#policy a[href='/licenses/designcore.txt']"],
+            ["content-removal/", "#request[href^='mailto:']"],
+            ["missing-page/", "form[action='/directory/']"],
+          ]) {
+            await page.goto(url + path);
+            await page.locator(selector).first().waitFor();
+            assert.ok(await page.locator("main h1").textContent(), path);
+            if (path === "privacy/")
+              assert.ok(await page.locator("#preferences").isHidden());
+          }
+        } finally {
+          await page.close();
+        }
+      },
+    );
+    await t.test(
+      "history, focus and favorites stay consistent across tabs",
+      async () => {
+        const context = await browser.newContext({ reducedMotion: "reduce" });
+        context.setDefaultTimeout(5800);
+        const first = await context.newPage();
+        const other = await context.newPage();
+        try {
+          await first.goto(url + "directory/?q=gsap");
+          await first.locator("article [data-save=gsap]").click();
+          await other.goto(url + "directory/?category=favorites");
+          await other.locator("article [data-save=gsap]").waitFor();
+          await first.locator("nav [data-category=animation]").click();
+          await first.locator("#content:focus").waitFor();
+          await first.locator("#filters").click();
+          await first.locator("#filter-panel[open]").waitFor();
+          await first.goBack();
+          await first.locator("[data-remove=query]").waitFor();
+          assert.equal(await first.locator("dialog[open]").count(), 0);
+          assert.equal(
+            await first.locator("article h3").first().innerText(),
+            "GSAP",
+          );
+          await first.goForward();
+          await first
+            .locator("nav [data-category=animation][aria-current=page]")
+            .waitFor();
+          await other.locator("article [data-save=gsap]").click();
+          await other.locator("[data-reset]:focus").waitFor();
+          await first.locator("header .badge").waitFor({ state: "hidden" });
+          assert.equal(
+            await first
+              .locator("article [data-save=gsap]")
+              .getAttribute("aria-pressed"),
+            "false",
+          );
+        } finally {
+          await context.close();
+        }
+      },
+    );
+    await t.test(
       "unknown deep links return 404 and search recovers",
       async () => {
         const missing = await browser.newPage({
@@ -413,10 +479,11 @@ test("production directory in Chrome", async (t) => {
       async () => {
         while (await p.locator("#more").isVisible()) await p.click("#more");
         assert.equal(await p.locator("article").count(), rows.length);
-        const values = await p.evaluate(() =>
-          [...document.querySelectorAll("article .open")].map((b) => {
-            b.click();
-            const d = document.querySelector("#detail");
+        const values = [];
+        // Wait for React to mount each dialog before inspecting its destinations.
+        for (const button of await p.locator("article .open").all()) {
+          await button.evaluate((b) => b.click());
+          const entry = await p.locator("#detail[open]").evaluate((d) => {
             const value = [
               d.open,
               d.querySelector("h2").textContent,
@@ -429,10 +496,11 @@ test("production directory in Chrome", async (t) => {
                 ),
               ].sort(),
             ];
-            d.close();
+            d.querySelector("[data-close]").click();
             return value;
-          }),
-        );
+          });
+          values.push(entry);
+        }
         for (const id of ["framer", "framer-gallery", "commons"]) {
           const r = rows.find((row) => row.id === id);
           const logo = p.locator(

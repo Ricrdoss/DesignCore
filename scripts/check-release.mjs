@@ -102,7 +102,10 @@ for (const path of required) {
   if (path.endsWith(".html")) {
     const html = read(join(root, path));
     assert(
-      !html.includes("<!-- shared:") && !html.includes('"/src/'),
+      html.includes("<main") &&
+        html.includes("<h1") &&
+        !html.includes("<!-- react:") &&
+        !html.includes('"/src/'),
       "Uncompiled HTML: " + path,
     );
     for (const [, asset] of html.matchAll(/(?:src|href)="\/(assets\/[^"]+)"/g))
