@@ -6,7 +6,9 @@ import {
   useMemo,
   useRef,
   useState,
+  type Dispatch,
   type ReactNode,
+  type SetStateAction,
 } from "react";
 import type { Category, Resource } from "./schema.js";
 
@@ -62,7 +64,7 @@ interface Catalog {
   saveSelection: (ids: string[]) => void;
   toggleFavorite: (id: string) => void;
   openDetail: (id: string) => void;
-  setPanel: (panel: Panel) => void;
+  setPanel: Dispatch<SetStateAction<Panel>>;
 }
 const CatalogContext = createContext<Catalog | null>(null);
 

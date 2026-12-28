@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useState, type ReactNode } from "react";
 import { CatalogProvider, useCatalog, usePanel } from "./catalog.js";
 import { Detail } from "./Detail.js";
 import { CloseButton, Dialog } from "./Dialog.js";
@@ -136,25 +136,38 @@ function Footer() {
 function Panels() {
   const panel = usePanel();
   const { record, setPanel } = useCatalog();
-  const dismiss = () => setPanel(null);
+  const [searchRun, setSearchRun] = useState(0);
+  const dismiss = useCallback(
+    () => setPanel((current) => (current === panel ? null : current)),
+    [panel, setPanel],
+  );
   useEffect(() => {
     function shortcut(event: KeyboardEvent) {
       if (!(event.ctrlKey || event.metaKey) || event.key.toLowerCase() !== "k")
         return;
       event.preventDefault();
-      if (panel === "search") setPanel(null);
-      else if (!panel) setPanel("search");
+      const open = document.querySelector("dialog[open]");
+      if (open) {
+        if (open.id === "palette") setPanel(null);
+        return;
+      }
+      const stalePalette = document.getElementById("palette") !== null;
+      if (stalePalette) setSearchRun((count) => count + 1);
+      setPanel((current) =>
+        current === "search" && !stalePalette ? null : "search",
+      );
     }
     document.addEventListener("keydown", shortcut);
     return () => document.removeEventListener("keydown", shortcut);
-  }, [panel, setPanel]);
+  }, [setPanel]);
 
   if (!panel || panel === "filters") return null;
   if (typeof panel === "object") {
     const resource = record.get(panel.detail);
     return resource ? <Detail resource={resource} onDismiss={dismiss} /> : null;
   }
-  if (panel === "search") return <Palette onDismiss={dismiss} />;
+  if (panel === "search")
+    return <Palette key={searchRun} onDismiss={dismiss} />;
   if (panel === "categories" || panel === "picker")
     return <Menu picker={panel === "picker"} onDismiss={dismiss} />;
 

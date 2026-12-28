@@ -50,7 +50,8 @@ function FilterForm() {
     pricing: state.pricing,
     openSource: state.openSource,
   });
-  const dismiss = () => setPanel(null);
+  const dismiss = () =>
+    setPanel((current) => (current === "filters" ? null : current));
   const categoryChoices = [category("all"), ...categories];
 
   const facetOptions = useMemo<Record<FacetKey, string[]>>(
