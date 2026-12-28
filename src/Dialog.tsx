@@ -7,17 +7,28 @@ type DialogProps = ComponentPropsWithoutRef<"dialog"> & {
 
 export function Dialog({ onDismiss, ...props }: DialogProps) {
   const ref = useRef<HTMLDialogElement>(null);
+  const dismissed = useRef(false);
+  function dismiss() {
+    if (dismissed.current) return;
+    dismissed.current = true;
+    onDismiss();
+  }
   useLayoutEffect(() => {
     const dialog = ref.current!;
+    dismissed.current = false;
     dialog.showModal();
-    return () => dialog.close();
+    return () => {
+      dismissed.current = true;
+      dialog.close();
+    };
   }, []);
   return (
     <dialog
       {...props}
       ref={ref}
+      onCancel={dismiss}
       onClose={(event) => {
-        if (!event.currentTarget.open) onDismiss();
+        if (!event.currentTarget.open) dismiss();
       }}
       onClick={(event) => {
         const dialog = event.currentTarget;
@@ -29,7 +40,7 @@ export function Dialog({ onDismiss, ...props }: DialogProps) {
           event.clientY < top ||
           event.clientY > bottom
         )
-          onDismiss();
+          dismiss();
       }}
     />
   );
