@@ -12,7 +12,7 @@ import {
 import { mix } from "./motion.js";
 
 export const isolate = (selector) =>
-  `body > :not(main), main > :not(${selector}){display:none!important}`;
+  `#root > :not(main), main > :not(${selector}){display:none!important}`;
 
 export async function ecosystem(parent) {
   const { mount, target, get } = await section(
@@ -76,10 +76,12 @@ export async function ecosystem(parent) {
 
 // Pause the site's actual Replay animations and capture only its tracer's
 // animation-frame callback. Both can now be sampled at the same time.
-function runLab(doc, choice) {
+async function runLab(doc, choice) {
   const win = doc.defaultView;
   const select = (s) => doc.querySelector(s);
   select('[data-ease="' + choice + '"]').click();
+  // Replay must capture the preset committed by React on the preceding click.
+  await new Promise(requestAnimationFrame);
   const saved = win.requestAnimationFrame;
   let tracer;
   const capture = (callback) => {
@@ -160,7 +162,7 @@ export async function motionLab(parent) {
   if (size.bottom > 827) throw Error("Motion controls clipped");
   const trace = get("#tracer");
   let sample, current;
-  return (f) => {
+  return async (f) => {
     const into = beat(f, 584, 626);
     const slide = beat(f, 639, 756);
     const exit = beat(f, 809, 866);
@@ -179,7 +181,7 @@ export async function motionLab(parent) {
     const switchAt = 676;
     const next = f < switchAt ? 0 : 2;
     if (next !== current) {
-      sample = runLab(doc, next);
+      sample = await runLab(doc, next);
       current = next;
     }
     sample((Math.max(0, f - (current === 0 ? 594 : switchAt)) * 1000) / 60);

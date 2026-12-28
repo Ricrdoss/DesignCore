@@ -201,11 +201,13 @@ export async function heroScreen(parent) {
       aperture: 0,
     };
   }
-  return function camera(f) {
+  return async function camera(f) {
     const last = f >= 982,
       step = f >= press && !last ? 1 : 0;
-    if (Number(get("#form").dataset.form) !== step)
+    if (Number(get("#form").dataset.form) !== step) {
       (step === 1 ? next : prev).click();
+      await new Promise(requestAnimationFrame);
+    }
     if (Number(get("#form").dataset.form) !== step)
       throw Error("Hero feature did not advance");
     const q = beat(f, 103, 191);

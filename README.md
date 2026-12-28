@@ -36,6 +36,14 @@ npm run dev
 
 Open [the home page](http://localhost:5173/) or jump straight to [animation tools](http://localhost:5173/directory/?category=animation). If Vite chooses another port, use the address it prints.
 
+## Work on the website
+
+The site uses React 19, TypeScript and Vite. Each URL has an HTML entry with its own metadata. [The prerenderer](src/prerender.tsx) generates the page content from React components. [Client entries](src/entries/) hydrate the interactive pages. The terms and 404 pages are static.
+
+The [home page](src/Home.tsx) and [directory](src/Directory.tsx) share [navigation and dialogs](src/Site.tsx) and [catalog data and favorites](src/catalog.tsx). The catalog loads from the two public JSON files after hydration.
+
+Run `npm test` for TypeScript, catalog and MCP checks. Run `npm run build` to generate the public site, then `npm run check:release` and `npm run test:browser` to verify the output. The browser tests use locally installed Chrome.
+
 ## Explore the directory
 
 <picture>
