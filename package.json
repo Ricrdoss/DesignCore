@@ -26,12 +26,17 @@
     "@fontsource-variable/geist": "5.3.1",
     "@modelcontextprotocol/server": "2.6.0",
     "fuse.js": "7.5.0",
-    "lucide": "1.94.0",
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "zod": "4.6.7"
   },
   "devDependencies": {
     "@modelcontextprotocol/client": "2.6.0",
     "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
     "axe-core": "4.14.1",
     "playwright-core": "1.66.1",
     "prettier": "3.10.3",

@@ -2,18 +2,13 @@
   "compilerOptions": {
     "target": "ES2023",
     "module": "NodeNext",
+    "jsx": "react-jsx",
     "strict": true,
-    "types": [
-      "node",
-      "vite/client"
-    ],
+    "types": ["node", "vite/client"],
     "skipLibCheck": true,
     "rootDir": ".",
     "outDir": "dist",
     "noEmitOnError": true
   },
-  "include": [
-    "mcp/**/*.ts",
-    "src/**/*.ts"
-  ]
+  "include": ["mcp/**/*.ts", "src/**/*.ts", "src/**/*.tsx", "vite.config.ts"]
 }
