@@ -133,13 +133,15 @@ export function sculpture(canvas: HTMLCanvasElement) {
     throw Error(gl.getProgramInfoLog(program) || "Program error");
   gl.useProgram(program);
   const { data, indices } = sheet();
-  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  const vertexBuffer = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, vertexBuffer);
   gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
   for (let i = 0; i < 2; i++) {
     gl.enableVertexAttribArray(i);
     gl.vertexAttribPointer(i, 3, gl.FLOAT, false, 24, i * 12);
   }
-  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
+  const indexBuffer = gl.createBuffer();
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, indexBuffer);
   gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, indices, gl.STATIC_DRAW);
   gl.enable(gl.DEPTH_TEST);
   gl.enable(gl.CULL_FACE);
@@ -161,17 +163,28 @@ export function sculpture(canvas: HTMLCanvasElement) {
     canvas.width = canvas.height = px;
     gl.viewport(0, 0, px, px);
   }
-  return { draw, size };
+  function dispose() {
+    if (gl.isContextLost()) return;
+    gl.deleteBuffer(vertexBuffer);
+    gl.deleteBuffer(indexBuffer);
+    gl.deleteProgram(program);
+  }
+  return { draw, size, dispose };
 }
 
-export function animate(canvas: HTMLCanvasElement) {
+export function animate(canvas: HTMLCanvasElement): () => void {
   const scene = sculpture(canvas);
-  if (!scene) return;
-  const hero = canvas.closest<HTMLElement>(".hero")!;
+  if (!scene) return () => {};
+  const hero = canvas.closest<HTMLElement>(".hero");
+  if (!hero) {
+    scene.dispose();
+    return () => {};
+  }
   const media = matchMedia(
     "(prefers-reduced-motion: reduce), (max-width: 760px)",
   );
-  let live = false,
+  let disposed = false,
+    live = false,
     frame = 0,
     last = 0,
     mode = 0,
@@ -187,22 +200,23 @@ export function animate(canvas: HTMLCanvasElement) {
   let quality = Math.min(1.7, devicePixelRatio),
     slow = 0;
   function resize() {
+    if (disposed) return;
     scene!.size(Math.min(1500, Math.round(canvas.clientWidth * quality)));
     request();
   }
   function request() {
-    if (live && !frame && !document.hidden && !media.matches)
+    if (!disposed && live && !frame && !document.hidden && !media.matches)
       frame = requestAnimationFrame(loop);
   }
   function loop(now: number) {
     frame = 0;
-    if (!live || media.matches || document.hidden) return;
+    if (disposed || !live || media.matches || document.hidden) return;
     const dt = now - last;
     last = now;
     const step = 1 - Math.exp(-Math.min(dt, 64) / 95);
     const scroll = Math.min(
       1,
-      Math.max(0, -hero.getBoundingClientRect().top / hero.offsetHeight),
+      Math.max(0, -hero!.getBoundingClientRect().top / hero!.offsetHeight),
     );
     x += (rx - scroll * 0.41 - x) * step;
     y += (ry + scroll * 0.24 - y) * step;
@@ -224,43 +238,73 @@ export function animate(canvas: HTMLCanvasElement) {
     )
       request();
   }
-  new ResizeObserver(resize).observe(canvas);
-  new IntersectionObserver(([entry]) => {
-    live = entry.isIntersecting;
-    request();
-  }).observe(hero);
-  document.addEventListener("visibilitychange", request);
-  window.addEventListener("scroll", request, { passive: true });
-  hero.addEventListener("pointermove", (e) => {
+  const onPointerMove = (e: PointerEvent) => {
     if (e.pointerType === "touch") return;
     rx = (e.clientY / innerHeight - 0.5) * 0.38;
     ry = (e.clientX / innerWidth - 0.55) * 0.46;
     if (drag !== null) goal = base + (e.clientX - drag) * 0.009;
     request();
-  });
-  hero.addEventListener("pointerleave", () => {
+  };
+  const onPointerLeave = () => {
     rx = ry = 0;
     request();
-  });
-  canvas.addEventListener("pointerdown", (e) => {
+  };
+  const onPointerDown = (e: PointerEvent) => {
     drag = e.clientX;
     base = goal;
     canvas.setPointerCapture(e.pointerId);
-  });
-  canvas.addEventListener("lostpointercapture", () => {
+  };
+  const onLostPointerCapture = () => {
     drag = null;
-  });
-  canvas.addEventListener("webglcontextlost", () => {
+  };
+  const onContextLost = () => {
     live = false;
     canvas.classList.remove("ready");
-  });
-  media.addEventListener("change", () => {
+  };
+  const onMediaChange = () => {
     canvas.classList.remove("ready");
     request();
-  });
-  canvas.addEventListener("change-form", () => {
+  };
+  const onChangeForm = () => {
     targetMode = Number(canvas.dataset.form) || 0;
     request();
+  };
+  const resizeObserver = new ResizeObserver(resize);
+  resizeObserver.observe(canvas);
+  const intersectionObserver = new IntersectionObserver(([entry]) => {
+    live = Boolean(entry?.isIntersecting);
+    request();
   });
+  intersectionObserver.observe(hero);
+  document.addEventListener("visibilitychange", request);
+  window.addEventListener("scroll", request, { passive: true });
+  hero.addEventListener("pointermove", onPointerMove);
+  hero.addEventListener("pointerleave", onPointerLeave);
+  canvas.addEventListener("pointerdown", onPointerDown);
+  canvas.addEventListener("lostpointercapture", onLostPointerCapture);
+  canvas.addEventListener("webglcontextlost", onContextLost);
+  media.addEventListener("change", onMediaChange);
+  canvas.addEventListener("change-form", onChangeForm);
   resize();
+  return () => {
+    disposed = true;
+    live = false;
+    if (frame) {
+      cancelAnimationFrame(frame);
+      frame = 0;
+    }
+    resizeObserver.disconnect();
+    intersectionObserver.disconnect();
+    document.removeEventListener("visibilitychange", request);
+    window.removeEventListener("scroll", request);
+    hero.removeEventListener("pointermove", onPointerMove);
+    hero.removeEventListener("pointerleave", onPointerLeave);
+    canvas.removeEventListener("pointerdown", onPointerDown);
+    canvas.removeEventListener("lostpointercapture", onLostPointerCapture);
+    canvas.removeEventListener("webglcontextlost", onContextLost);
+    media.removeEventListener("change", onMediaChange);
+    canvas.removeEventListener("change-form", onChangeForm);
+    canvas.classList.remove("ready");
+    scene.dispose();
+  };
 }
