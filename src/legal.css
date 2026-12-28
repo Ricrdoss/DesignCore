@@ -1,6 +1,6 @@
 @import "./styles.css";
 
-body {
+#root {
   display: grid;
   grid-template-columns: minmax(185px, 23vw) minmax(0, 1fr);
   align-items: start;
@@ -141,7 +141,7 @@ footer {
   font-weight: 520;
 }
 @media (max-width: 800px) {
-  body {
+  #root {
     display: block;
   }
   .legal-links {

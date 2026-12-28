@@ -1,10 +1,15 @@
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+import { defineConfig, runnerImport } from "vite";
+
+type Renderer = typeof import("./src/prerender.js");
+let renderer: Promise<Renderer> | undefined;
 
 export default defineConfig({
   appType: "mpa",
   plugins: [
+    react(),
     {
       name: "designcore-private-review",
       apply: "serve",
@@ -60,21 +65,22 @@ export default defineConfig({
       },
     },
     {
-      name: "designcore-shared-html",
+      name: "designcore-prerender",
       transformIndexHtml: {
         order: "pre",
-        handler(html) {
-          return html.replace(
-            /<!-- shared:(header|footer|legal-header) -->/g,
-            (_, name) => readFileSync(resolve("src", name + ".html"), "utf8"),
+        async handler(html, { server }) {
+          if (!html.includes("<!-- react:")) return;
+          // Use Vite's live module graph in dev and a single render module per build.
+          const entry = resolve("src/prerender.tsx");
+          const { renderPage } = server
+            ? await server.ssrLoadModule(entry)
+            : await (renderer ??= runnerImport<Renderer>(entry, {
+                configFile: false,
+              }).then(({ module }) => module));
+          return html.replace(/<!-- react:([\w-]+) -->/, (_, page) =>
+            renderPage(page),
           );
         },
-      },
-      handleHotUpdate({ file, server }) {
-        if (/[/\\]src[/\\](header|footer|legal-header)\.html$/.test(file)) {
-          server.ws.send({ type: "full-reload" });
-          return [];
-        }
       },
     },
   ],
